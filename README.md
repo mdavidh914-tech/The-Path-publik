@@ -1,5 +1,7 @@
 # The Path
 
+Bahasa Indonesia | [English](README.en.md)
+
 [![Pemeriksaan](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml)
 
 Tempat belajar membaca Al-Quran dan salat dalam bahasa Indonesia, sedikit demi sedikit. Bisa dibuka di HP, laptop, atau TV, sendiri maupun bersama-sama. Gratis dan tidak perlu mendaftar.
