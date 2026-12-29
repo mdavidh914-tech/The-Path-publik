@@ -1,0 +1,74 @@
+jalur: membaca-al-quran
+urutan: 14
+id: nun
+judul: "Huruf ن"
+huruf: "ن"
+nama_huruf: "Nun"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف النون - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=h59PkWYI0bk"
+    menit_awal: "0:05"
+    menit_akhir: "1:50"
+  - id: "makhraj"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "29:36"
+    menit_akhir: "31:05"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 56–57, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "h59PkWYI0bk"
+  menit_awal: "0:05"
+  menit_akhir: "1:50"
+poin:
+  - teks: "Huruf ن termasuk huruf ujung lidah. Sifat huruf ini meliputi jahr (napas tertahan), bainiyyah (suara mengalir sebagian), istifal (pangkal lidah tidak terangkat sehingga dibaca tipis), infitah (lidah tidak merapat ke langit-langit), izlaq (mudah dan lancar keluar dari ujung lidah), serta ghunnah (dengung melalui rongga hidung). Pada pelafalan ن yang jelas, ujung lidah menyentuh gusi atas dan dengung keluar melalui rongga hidung."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Dua hal membentuk ن: ujung lidah menyentuh gusi atas, sedikit di bawah makhraj (tempat keluar) ل, dan ghunnah keluar melalui rongga hidung."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Bedakan ن dengan ل dan ر: ن memakai ujung lidah dan ghunnah, sedangkan ل memakai ujung tepi lidah. ر berasal dari ujung lidah di dekat makhraj ن serta memiliki takrir (getaran lidah); jangan mengganti dengung ن dengan getaran ر."
+    terjemahan_ai: true
+    sumber: ["makhraj", "pedoman"]
+  - teks: "Untuk ن yang dibaca jelas pada latihan awal ini, bagian lidah dan ghunnah bekerja bersama. Jangan menghilangkan salah satunya; rincian hukum ن sukun dibahas terpisah pada pelajaran lanjutan, bukan disamaratakan pada latihan ini."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Baca نَ نِ نُ dan أَنْ, lalu lanjutkan ke kata serta ayat. Pada ن bertasydid dalam ayat, ikuti contoh ghunnah dari guru dan jangan mengubah ن menjadi ل atau ر."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "نَ"
+  - jenis: "huruf"
+    arab: "نِ"
+  - jenis: "huruf"
+    arab: "نُ"
+  - jenis: "huruf"
+    arab: "أَنْ"
+  - jenis: "huruf"
+    arab: "نَا"
+  - jenis: "huruf"
+    arab: "نُو"
+  - jenis: "huruf"
+    arab: "نِي"
+  - jenis: "kata"
+    arab: "ٱلنَّاسِ"
+  - jenis: "kata"
+    arab: "نَعْبُدُ"
+  - jenis: "kata"
+    arab: "نَسْتَعِينُ"
+  - jenis: "ayat"
+    arab: "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+    rujukan: "114:1"
+    arti: "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan manusia,"
+    arti_terjemahan_ai: false

@@ -1,0 +1,67 @@
+jalur: membaca-al-quran
+urutan: 7
+id: qaf
+judul: "Huruf ق"
+huruf: "ق"
+nama_huruf: "Qaf"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "1:33"
+    menit_akhir: "2:32"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 58–59, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "vwaWWcV0Z5M"
+  menit_awal: "1:33"
+  menit_akhir: "2:32"
+poin:
+  - teks: "Huruf ق keluar dari pangkal lidah yang bertemu langit-langit mulut bagian belakang. Sifat huruf ini meliputi jahr, syiddah, isti’la, infitah, ismat, dan qalqalah."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Letakkan ق pada bagian belakang lidah dengan langit-langit lunak. Syaikh membandingkannya dengan ك yang letaknya lebih ke depan."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Bedakan ق dengan ك: ق bertempat lebih belakang dan memiliki isti’la serta jahr, sedangkan ك berada di depan makhraj ق dan memiliki istifal serta hams. Jangan memindahkan ق menjadi ك."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "ق termasuk huruf qalqalah. Saat latihan ق sukun, mintalah Guru mencontohkan pantulannya; jangan menambahkan harakat atau menjadikannya ك."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Baca قَ قِ قُ dan أَقْ, lalu kata serta ayat. Bandingkan ق dengan ك sambil mempertahankan tempat keluarnya yang lebih belakang."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "قَ"
+  - jenis: "huruf"
+    arab: "قِ"
+  - jenis: "huruf"
+    arab: "قُ"
+  - jenis: "huruf"
+    arab: "أَقْ"
+  - jenis: "huruf"
+    arab: "قَا"
+  - jenis: "huruf"
+    arab: "قُو"
+  - jenis: "huruf"
+    arab: "قِي"
+  - jenis: "kata"
+    arab: "قُلْ"
+  - jenis: "kata"
+    arab: "ٱلْمُسْتَقِيمَ"
+  - jenis: "kata"
+    arab: "لَكَ"
+  - jenis: "ayat"
+    arab: "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+    rujukan: "112:1"
+    arti: "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
+    arti_terjemahan_ai: false

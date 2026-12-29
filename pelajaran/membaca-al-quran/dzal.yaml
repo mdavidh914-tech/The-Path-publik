@@ -1,0 +1,100 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 23
+id: "dzal"
+judul: "Huruf ذ"
+huruf: "ذ"
+nama_huruf: "Żal"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الثاء والذال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8qORFReh9Xk"
+    menit_awal: "0:04"
+    menit_akhir: "2:22"
+  - id: "zai"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الزاي - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=68MLdcrYh88"
+    menit_awal: "0:38"
+    menit_akhir: "1:34"
+  - id: "zha"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الظاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=DDvJKNQaEAI"
+    menit_awal: "0:06"
+    menit_akhir: "1:46"
+  - id: "dal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الدال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=PMroDhynuUY"
+    menit_awal: "0:06"
+    menit_akhir: "1:47"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "52–56, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "8qORFReh9Xk"
+  menit_awal: "0:04"
+  menit_akhir: "2:22"
+poin:
+  - teks: "Untuk ذ, pertemukan ujung lidah dengan ujung dua gigi seri atas. Letakkan ujung pada ujung gigi, bukan pangkal gigi atau gusi."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ذ dibaca tipis dan memiliki jahr: napas tidak mengalir bebas seperti pada ث yang memiliki hams. Suaranya mengalir (rakhawah), bukan tertahan penuh."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan ذ dan ز dari tempat keluarnya. ذ menyentuh ujung gigi seri atas; ز memakai ujung lidah dekat sisi dalam gigi seri bawah dan memiliki desiran khas (safir)."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "zai"
+      - "pedoman"
+  - teks: "ذ dan ظ memiliki tempat keluar yang sama. ذ tetap tipis (istifal dan infitah), sedangkan ظ tebal karena isti’la dan itbaq."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "zha"
+      - "pedoman"
+  - teks: "Bedakan ذ dari د: ذ menyentuh ujung gigi dan suaranya mengalir; د menyentuh pangkal gigi seri atas, menahan suara (syiddah), lalu berqalqalah ketika sukun."
+    terjemahan_ai: true
+    sumber:
+      - "dal"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "ذَ"
+  - jenis: "huruf"
+    arab: "ذِ"
+  - jenis: "huruf"
+    arab: "ذُ"
+  - jenis: "huruf"
+    arab: "أَذْ"
+  - jenis: "kata"
+    arab: "ٱلَّذِينَ"
+  - jenis: "kata"
+    arab: "ذَاتَ"
+  - jenis: "kata"
+    arab: "إِذَا"
+  - jenis: "ayat"
+    arab: "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+    rujukan: "1:7"
+    arti: "(yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat."
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ"
+    rujukan: "111:3"
+    arti: "Kelak dia akan memasuki api yang bergejolak (neraka),"
+    arti_terjemahan_ai: false

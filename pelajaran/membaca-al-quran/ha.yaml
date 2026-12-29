@@ -1,0 +1,61 @@
+jalur: membaca-al-quran
+urutan: 2
+id: ha
+judul: "Huruf ه"
+huruf: "ه"
+nama_huruf: "Ha'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الهاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=Fl3YcQBkWiU"
+    menit_awal: "0:04"
+    menit_akhir: "1:41"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "58, 60"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "Fl3YcQBkWiU"
+  menit_awal: "0:04"
+  menit_akhir: "1:41"
+poin:
+  - teks: "Ucapkan ه dari pangkal tenggorokan, bagian yang paling dalam. Pada ه, napas mengalir (hams) dan suara juga mengalir (rakhawah)."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Saat mengucapkan ه, celah antara kedua pita suara terbuka sebagian. Jaga bunyi ه tetap jelas; hembusan yang berlebihan dapat membuat hurufnya samar."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Bandingkan ه dan ح: ه keluar dari pangkal tenggorokan, sedangkan ح dari pertengahan. Keduanya memiliki hams dan rakhawah, sehingga perbedaan tempat keluar perlu dijaga."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Ucapkan ه dengan jelas dan stabil. Pada ه sukun, jangan mengaburkan bunyinya atau menambahkan getaran seperti pantulan."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Baca هَ هِ هُ dan أَهْ, lalu bandingkan ه pada هُوَ dengan ح pada أَحَدٌ. Lanjutkan ke ayat Latihan sambil menjaga kedua huruf tetap terdengar."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "هَ"
+  - jenis: "huruf"
+    arab: "هِ"
+  - jenis: "huruf"
+    arab: "هُ"
+  - jenis: "huruf"
+    arab: "أَهْ"
+  - jenis: "kata"
+    arab: "هُوَ"
+  - jenis: "kata"
+    arab: "ٱهْدِنَا"
+  - jenis: "kata"
+    arab: "عَلَيْهِمْ"
+  - jenis: "ayat"
+    arab: "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+    rujukan: "112:1"
+    arti: "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
+    arti_terjemahan_ai: false

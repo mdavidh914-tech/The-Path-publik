@@ -1,0 +1,88 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 27
+id: "mim"
+judul: "Huruf م"
+huruf: "م"
+nama_huruf: "Mim"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الميم - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=tWRz4rWPuIM"
+    menit_awal: "0:06"
+    menit_akhir: "1:50"
+  - id: "ba"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الباء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=WGU8Sd6vFKg"
+    menit_awal: "0:05"
+    menit_akhir: "1:34"
+  - id: "nun"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف النون - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=h59PkWYI0bk"
+    menit_awal: "0:05"
+    menit_akhir: "1:48"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "48, 50–51, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "tWRz4rWPuIM"
+  menit_awal: "0:06"
+  menit_akhir: "1:50"
+poin:
+  - teks: "Bunyi م terbentuk dari penutupan dua bibir dan ghunnah dari khaisyum, yaitu rongga hidung. Ketika bibir menutup pada م sukun, suara mengalir melalui khaisyum; jangan menghilangkan bagian dengungnya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Ghunnah tidak terpisah dari م, tetapi panjangnya tidak sama pada setiap keadaan. Bedakan م bertasydid, sukun, dan berharakat; rincian panjang dengung dipelajari bersama hukum bacaannya, bukan dengan memanjangkan setiap م secara sama."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Bedakan م dengan ب: keduanya memakai dua bibir, tetapi م disertai ghunnah dan bersifat bainiyah, sedangkan ب bersifat syiddah serta tidak dibentuk dengan ghunnah م. Jangan mengubah penutupan bibir pada م menjadi pelepasan ب."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "ba"
+      - "pedoman"
+  - teks: "Bedakan م dengan ن: keduanya memiliki ghunnah dari khaisyum, tetapi bagian mulutnya berbeda. م dibentuk dengan dua bibir, sedangkan ن dengan ujung lidah yang bertemu bagian langit-langit atas di hadapannya. Jangan mengganti makhraj bibir م dengan makhraj lidah ن."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "nun"
+latihan:
+  - jenis: "huruf"
+    arab: "مَ"
+  - jenis: "huruf"
+    arab: "مِ"
+  - jenis: "huruf"
+    arab: "مُ"
+  - jenis: "huruf"
+    arab: "أَمْ"
+  - jenis: "kata"
+    arab: "بِسْمِ"
+  - jenis: "kata"
+    arab: "ٱلرَّحْمَٰنِ"
+  - jenis: "kata"
+    arab: "ٱلرَّحِيمِ"
+  - jenis: "kata"
+    arab: "عَلَيْهِمْ"
+  - jenis: "ayat"
+    arab: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    rujukan: "1:1"
+    arti: "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    rujukan: "1:3"
+    arti: "Yang Maha Pengasih lagi Maha Penyayang,"
+    arti_terjemahan_ai: false

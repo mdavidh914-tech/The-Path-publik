@@ -1,0 +1,78 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 26
+id: "ba"
+judul: "Huruf ب"
+huruf: "ب"
+nama_huruf: "Ba'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الباء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=WGU8Sd6vFKg"
+    menit_awal: "0:05"
+    menit_akhir: "1:34"
+  - id: "mim"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الميم - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=tWRz4rWPuIM"
+    menit_awal: "0:06"
+    menit_akhir: "1:50"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "48, 50–51, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "WGU8Sd6vFKg"
+  menit_awal: "0:05"
+  menit_akhir: "1:34"
+poin:
+  - teks: "Bentuk ب dengan mempertemukan bagian dalam kedua bibir. Tutup bibir untuk menahan suara, lalu lepaskan; penahanan suara ini disebut syiddah."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+  - teks: "ب memiliki jahr: aliran napas tertahan saat huruf diucapkan. Jaga agar ب pada pembuka basmalah tidak disertai hembusan yang mengubah bunyinya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Baca ب dengan tipis (istifal dan infitah). Saat sukun, lepaskan dengan qalqalah, yaitu pantulan bunyi tanpa menambahkan harakat."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+  - teks: "Bedakan ب dari م: keduanya memakai dua bibir, tetapi م memiliki dengung (ghunnah) dari rongga hidung (khaisyum). Jangan menambahkan dengung م pada ب ketika membaca basmalah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "mim"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "بَ"
+  - jenis: "huruf"
+    arab: "بِ"
+  - jenis: "huruf"
+    arab: "بُ"
+  - jenis: "huruf"
+    arab: "أَبْ"
+  - jenis: "kata"
+    arab: "بِسْمِ"
+  - jenis: "kata"
+    arab: "نَعْبُدُ"
+  - jenis: "kata"
+    arab: "ٱلْمَغْضُوبِ"
+  - jenis: "ayat"
+    arab: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    rujukan: "1:1"
+    arti: "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+    rujukan: "1:5"
+    arti: "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+    arti_terjemahan_ai: false

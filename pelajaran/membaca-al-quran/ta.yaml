@@ -1,0 +1,94 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 18
+id: "ta"
+judul: "Huruf ت"
+huruf: "ت"
+nama_huruf: "Ta'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف التاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=OEKdyCu5tYI"
+    menit_awal: "0:06"
+    menit_akhir: "2:10"
+  - id: "tha"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الطاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=WykxsArGLqg"
+    menit_awal: "0:05"
+    menit_akhir: "1:23"
+  - id: "dal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الدال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=PMroDhynuUY"
+    menit_awal: "0:06"
+    menit_akhir: "1:47"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "52–53, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "OEKdyCu5tYI"
+  menit_awal: "0:06"
+  menit_akhir: "2:10"
+poin:
+  - teks: "Kenali tempat keluarnya huruf ت: ujung lidah yang bertemu pangkal dua gigi seri atas bagian dalam dan dibaca tipis. Tempat ini juga dipakai ط dan د, sehingga pembedanya harus diperhatikan pada sifat huruf."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ت menggabungkan syiddah dan hams: awalnya suara tertahan ketika makhraj menutup, lalu ada aliran napas ketika makhraj dilepas. Jangan hanya menahan suara sampai bagian hams hilang."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Pada ت sukun, termasuk ketika berhenti di akhir ayat At-Takwir 1 dan 2, jaga agar napas tetap mengalir secukupnya. Jangan memotongnya kaku, tetapi jangan pula melebih-lebihkan hembusannya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Bedakan ت dengan ط: ت ber-istifal dan ber-infitah, sedangkan ط ber-isti’la dan ber-itbaq sehingga tebal. Jangan menebalkan ت atau memindahkan makhrajnya ke belakang."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "tha"
+      - "pedoman"
+  - teks: "Bedakan ت dengan د: ت memiliki hams, sedangkan د bersifat jahr dan memiliki qalqalah ketika sukun. Pada latihan ت, jaga pelepasan napas yang wajar, bukan pantulan qalqalah د."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "dal"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "تَ"
+  - jenis: "huruf"
+    arab: "تِ"
+  - jenis: "huruf"
+    arab: "تُ"
+  - jenis: "huruf"
+    arab: "أَتْ"
+  - jenis: "kata"
+    arab: "كُوِّرَتْ"
+  - jenis: "kata"
+    arab: "ٱنكَدَرَتْ"
+  - jenis: "kata"
+    arab: "أَنْعَمْتَ"
+  - jenis: "kata"
+    arab: "نَسْتَعِينُ"
+  - jenis: "ayat"
+    arab: "إِذَا ٱلشَّمْسُ كُوِّرَتْ"
+    rujukan: "81:1"
+    arti: "Apabila matahari digulung,"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ"
+    rujukan: "81:2"
+    arti: "apabila bintang-bintang berjatuhan,"
+    arti_terjemahan_ai: false

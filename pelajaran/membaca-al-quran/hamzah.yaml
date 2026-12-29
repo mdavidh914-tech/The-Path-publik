@@ -1,0 +1,61 @@
+jalur: membaca-al-quran
+urutan: 1
+id: hamzah
+judul: "Huruf ء"
+huruf: "ء"
+nama_huruf: "Hamzah"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 4 ) || باب مخارج الحروف ـ الحلق ـ  || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=2BFpfzbBBVo"
+    menit_awal: "2:29"
+    menit_akhir: "3:58"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 59–60"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "2BFpfzbBBVo"
+  menit_awal: "2:29"
+  menit_akhir: "3:58"
+poin:
+  - teks: "Ucapkan ء dari pangkal tenggorokan, bagian yang paling dalam. Bedakan tempatnya dari ع yang keluar dari pertengahan tenggorokan."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Pada ء sukun, kedua pita suara menutup sehingga suara tertahan. Pada ء berharakat, penutupan itu diikuti pembukaan untuk mengucapkan harakatnya."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Bedakan ء dan ع dari tempat serta aliran suaranya. ء dari pangkal tenggorokan; ع dari pertengahan dan memiliki bainiyyah, yaitu suara sebagian tertahan dan sebagian mengalir."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Ucapkan ء dengan jelas tanpa memaksa tenggorokan. Tirukan contoh Guru agar ء tidak berubah menjadi ع atau hanya terdengar sebagai aliran udara."
+    terjemahan_ai: true
+    sumber: ["utama", "pedoman"]
+  - teks: "Baca أَ إِ أُ dan أَأْ, kemudian kata dan ayat Latihan. Bandingkan tempat keluar ء dan ع secara perlahan sebelum mempercepat bacaan."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "أَ"
+  - jenis: "huruf"
+    arab: "إِ"
+  - jenis: "huruf"
+    arab: "أُ"
+  - jenis: "huruf"
+    arab: "أَأْ"
+  - jenis: "kata"
+    arab: "أَحَدٌ"
+  - jenis: "kata"
+    arab: "أَعُوذُ"
+  - jenis: "kata"
+    arab: "أَنْعَمْتَ"
+  - jenis: "ayat"
+    arab: "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+    rujukan: "114:1"
+    arti: "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan manusia,"
+    arti_terjemahan_ai: false

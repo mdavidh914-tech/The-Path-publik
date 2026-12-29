@@ -1,0 +1,86 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 20
+id: "sin"
+judul: "Huruf س"
+huruf: "س"
+nama_huruf: "Sin"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف السين - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=0-TVbZ5zZwE"
+    menit_awal: "0:07"
+    menit_akhir: "1:57"
+  - id: "tsa-dzal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الثاء والذال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8qORFReh9Xk"
+    menit_awal: "0:04"
+    menit_akhir: "2:22"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "52–55, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "0-TVbZ5zZwE"
+  menit_awal: "0:07"
+  menit_akhir: "1:57"
+poin:
+  - teks: "Ucapkan س dari ujung lidah yang diletakkan dekat bagian bawah permukaan dalam dua gigi seri bawah, bukan di atas ujung gigi. Suara melewati celah di antara gigi seri atas dan bawah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "س memiliki safir, yaitu desiran khas, serta rakhawah, yaitu suara dapat mengalir. Pada س sukun, berikan kesempatan suara mengalir secara wajar, bukan dipotong seperti huruf syiddah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "س dibaca tipis karena istifal dan infitah. Jaga س sukun tetap tipis pada pembuka Al-Fatihah dan pada kata tentang jalan yang lurus; tirukan contoh Guru."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan س dengan ص: makhraj keduanya sama, tetapi ص ber-isti’la dan ber-itbaq sehingga tebal, sedangkan س tipis. Menebalkan س dapat mengubahnya menjadi ص."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan س dengan ث: س memakai ujung lidah dekat gigi seri bawah dan memiliki safir; ث memakai ujung lidah yang bertemu ujung gigi seri atas. Keduanya memiliki hams, tetapi jangan menggeser ث menjadi س atau sebaliknya."
+    terjemahan_ai: true
+    sumber:
+      - "tsa-dzal"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "سَ"
+  - jenis: "huruf"
+    arab: "سِ"
+  - jenis: "huruf"
+    arab: "سُ"
+  - jenis: "huruf"
+    arab: "أَسْ"
+  - jenis: "kata"
+    arab: "بِسْمِ"
+  - jenis: "kata"
+    arab: "ٱلْمُسْتَقِيمَ"
+  - jenis: "kata"
+    arab: "نَسْتَعِينُ"
+  - jenis: "kata"
+    arab: "سَيَصْلَىٰ"
+  - jenis: "ayat"
+    arab: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    rujukan: "1:1"
+    arti: "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    rujukan: "1:6"
+    arti: "Bimbinglah kami ke jalan yang lurus,"
+    arti_terjemahan_ai: false

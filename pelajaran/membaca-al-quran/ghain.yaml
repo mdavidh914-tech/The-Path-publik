@@ -1,0 +1,59 @@
+jalur: membaca-al-quran
+urutan: 5
+id: ghain
+judul: "Huruf غ"
+huruf: "غ"
+nama_huruf: "Ghain"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 4 ) || باب مخارج الحروف ـ الحلق ـ  || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=2BFpfzbBBVo"
+    menit_awal: "11:00"
+    menit_akhir: "12:46"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "58–59"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "2BFpfzbBBVo"
+  menit_awal: "11:00"
+  menit_akhir: "12:46"
+poin:
+  - teks: "غ keluar dari ujung tenggorokan, yaitu bagian yang paling dekat dengan lidah. Huruf ini memiliki jahr, rakhawah, isti’la, infitah, dan ismat."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Kenali daerah akar lidah dan langit-langit lunak sebagai letak غ dan خ. Keterangan letak ini cukup untuk membantu latihan; jangan mencoba menyentuh bagian dalam tenggorokan."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Bandingkan غ dengan خ: keduanya keluar dari ujung tenggorokan dan memiliki rakhawah serta isti’la. Pada غ, napas tertahan (jahr); pada خ, napas mengalir (hams)."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Pertahankan غ dari ujung tenggorokan agar tidak berubah menjadi خ. Latih perlahan bersama Guru sebelum mempercepat bacaan."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Baca غَ غِ غُ dan أَغْ, lalu غَيْرِ serta ٱلْمَغْضُوبِ. Pertahankan غ pada kedua kata itu saat membaca ayat Latihan."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "غَ"
+  - jenis: "huruf"
+    arab: "غِ"
+  - jenis: "huruf"
+    arab: "غُ"
+  - jenis: "huruf"
+    arab: "أَغْ"
+  - jenis: "kata"
+    arab: "غَيْرِ"
+  - jenis: "kata"
+    arab: "ٱلْمَغْضُوبِ"
+  - jenis: "ayat"
+    arab: "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+    rujukan: "1:7"
+    arti: "(yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat."
+    arti_terjemahan_ai: false

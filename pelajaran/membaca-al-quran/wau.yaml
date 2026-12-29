@@ -1,0 +1,80 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 28
+id: "wau"
+judul: "Huruf و"
+huruf: "و"
+nama_huruf: "Wau"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الواو - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=Rx5fGIsTycg"
+    menit_awal: "0:07"
+    menit_akhir: "1:55"
+  - id: "fa"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الفاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=q4aBMRXCqkU"
+    menit_awal: "0:06"
+    menit_akhir: "2:02"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "48, 51, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "Rx5fGIsTycg"
+  menit_awal: "0:07"
+  menit_akhir: "1:55"
+poin:
+  - teks: "Bentuk و dengan dua bibir yang membulat ke depan dan menyisakan celah di antaranya. Jangan menutup kedua bibir rapat atau mengabaikan pembulatan bibir ketika melafalkan و."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Jaga agar bunyi و tidak bercampur dengan ي karena bagian tengah lidah ikut terangkat. Pertahankan bunyi و yang murni dan pembulatan bibir yang wajar; tirukan contoh Guru."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Pada و yang bukan huruf mad, sifatnya meliputi jahr, rakhawah, istifal, dan infitah. Hurufnya dibaca tipis dan suara dapat mengalir. Bedakan latihan و berharakat dari و mad yang panjang bacaannya mengikuti ketentuan mad."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+  - teks: "Bedakan و dengan ف: و memakai dua bibir yang membulat dan menyisakan celah, sedangkan ف memakai bagian dalam bibir bawah yang bertemu ujung gigi seri atas. و bersifat jahr dan ف memiliki hams; jangan menyentuhkan gigi ke bibir bawah untuk membentuk و."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "fa"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "وَ"
+  - jenis: "huruf"
+    arab: "وِ"
+  - jenis: "huruf"
+    arab: "وُ"
+  - jenis: "huruf"
+    arab: "أَوْ"
+  - jenis: "kata"
+    arab: "وَإِيَّاكَ"
+  - jenis: "kata"
+    arab: "وَلَا"
+  - jenis: "kata"
+    arab: "وَلَمْ"
+  - jenis: "kata"
+    arab: "يُولَدْ"
+  - jenis: "ayat"
+    arab: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+    rujukan: "1:5"
+    arti: "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan."
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+    rujukan: "112:3"
+    arti: "Dia tidak beranak dan tidak pula diperanakkan"
+    arti_terjemahan_ai: false

@@ -1,0 +1,91 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 19
+id: "sad"
+judul: "Huruf ص"
+huruf: "ص"
+nama_huruf: "Ṣad"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 6 ) || باب مخارج الحروف ـ اللسان  ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=8zIZQkaySyQ"
+    menit_awal: "1:58"
+    menit_akhir: "3:43"
+  - id: "sin"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف السين - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=0-TVbZ5zZwE"
+    menit_awal: "0:07"
+    menit_akhir: "1:57"
+  - id: "zai"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الزاي - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=68MLdcrYh88"
+    menit_awal: "0:06"
+    menit_akhir: "2:10"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "53–55, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "8zIZQkaySyQ"
+  menit_awal: "1:58"
+  menit_akhir: "3:43"
+poin:
+  - teks: "Huruf ص, س, dan ز memakai daerah makhraj yang sama: ujung lidah berada dekat bagian bawah permukaan dalam dua gigi seri bawah. Suaranya keluar melalui celah di antara gigi seri atas dan bawah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ص dibaca tebal karena isti’la dan itbaq. Pangkal lidah terangkat pada ص, berbeda dari س dan ز; jangan menipiskan ص sehingga berubah menjadi س."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "sin"
+      - "pedoman"
+  - teks: "ص memiliki hams, rakhawah, dan safir: napas mengalir, suara tidak tertahan penuh, dan terdengar desiran khas. Ketebalan ص tidak berarti menutup makhraj hingga aliran suara terputus."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+  - teks: "Bedakan ص dengan س: keduanya memiliki hams, rakhawah, dan safir, tetapi س ber-istifal dan ber-infitah sehingga tipis. Pertahankan makhraj depan yang sama sambil membedakan sifat tebal dan tipisnya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "sin"
+      - "pedoman"
+  - teks: "Bedakan ص dengan ز: ز bersifat jahr, ber-istifal, dan ber-infitah, sedangkan ص memiliki hams, isti’la, dan itbaq. Keduanya mempunyai safir, tetapi ص bukan ز yang sekadar ditebalkan."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "صَ"
+  - jenis: "huruf"
+    arab: "صِ"
+  - jenis: "huruf"
+    arab: "صُ"
+  - jenis: "huruf"
+    arab: "أَصْ"
+  - jenis: "kata"
+    arab: "ٱلصِّرَٰطَ"
+  - jenis: "kata"
+    arab: "صِرَٰطَ"
+  - jenis: "kata"
+    arab: "سَيَصْلَىٰ"
+  - jenis: "ayat"
+    arab: "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    rujukan: "1:6"
+    arti: "Bimbinglah kami ke jalan yang lurus,"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ"
+    rujukan: "111:3"
+    arti: "Kelak dia akan memasuki api yang bergejolak (neraka),"
+    arti_terjemahan_ai: false
