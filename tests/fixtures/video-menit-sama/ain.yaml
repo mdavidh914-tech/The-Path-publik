@@ -1,0 +1,38 @@
+# Fixture tes pemeriksa, bukan Pelajaran sungguhan.
+jalur: membaca-al-quran
+urutan: 3
+id: ain
+judul: Huruf ع
+huruf: ع
+nama_huruf: "'Ain"
+sumber:
+  - id: utama
+    jenis: video
+    ustadz: Ustadz Contoh
+    judul: Video Contoh
+    url: https://www.youtube.com/watch?v=contoh00000
+    menit_awal: "0:15"
+    menit_akhir: "4:30"
+video:
+  id: contoh00000
+  menit_awal: "0:15"
+  menit_akhir: "0:15"
+poin:
+  - teks: Poin pertama, hasil terjemahan AI dari transkrip Arab.
+    terjemahan_ai: true
+  - teks: Poin kedua, istilahnya belum cocok dengan buku tajwid baku.
+    terjemahan_ai: true
+    perlu_dicek: true
+  - teks: Poin ketiga, ditulis langsung dalam bahasa Indonesia.
+    terjemahan_ai: false
+latihan:
+  - jenis: huruf
+    arab: عَ
+  - jenis: kata
+    arab: عِلْمٌ
+  - jenis: ayat
+    arti_terjemahan_ai: true
+    arab: إِيَّاكَ نَعْبُدُ
+    rujukan: "1:5"
+    arti: Arti contoh.
+    sumber_arti_belum_dicek: true

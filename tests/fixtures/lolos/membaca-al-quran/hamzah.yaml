@@ -1,0 +1,27 @@
+# Fixture tes pemeriksa, bukan Pelajaran sungguhan.
+jalur: membaca-al-quran
+urutan: 1
+id: hamzah
+judul: Huruf ء
+huruf: ء
+nama_huruf: Hamzah
+sumber:
+  - id: utama
+    jenis: kitab
+    ustadz: Ustadz Contoh
+    judul: Kitab Contoh
+    halaman: 12
+poin:
+  - teks: Poin pertama.
+    terjemahan_ai: false
+  - teks: Poin kedua.
+    terjemahan_ai: false
+  - teks: Poin ketiga.
+    terjemahan_ai: false
+  - teks: Poin keempat.
+    terjemahan_ai: false
+  - teks: Poin kelima.
+    terjemahan_ai: false
+latihan:
+  - jenis: huruf
+    arab: أَ
