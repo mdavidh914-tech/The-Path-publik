@@ -1,0 +1,72 @@
+video: 2LRv-JVSQzQ
+potongan:
+  - mulai: 4
+    selesai: 6.957
+    teks: "Banyak yang bertanya tentang huruf ع."
+  - mulai: 7.62
+    selesai: 11.273
+    teks: "ع adalah huruf Arab yang keluar dari pertengahan tenggorokan."
+  - mulai: 11.4
+    selesai: 13.68
+    teks: "أَعْ أَعْ"
+  - mulai: 13.68
+    selesai: 17.3
+    teks: "عَا عُو عِي"
+  - mulai: 17.36
+    selesai: 21.77
+    teks: "Dalam bahasa sehari-hari, banyak orang tidak dapat mengucapkan huruf ini dengan baik."
+  - mulai: 21.851
+    selesai: 24.375
+    teks: "Mereka mengucapkannya sebagai bunyi dari mulut."
+  - mulai: 24.496
+    selesai: 28.844
+    teks: "Misalnya, mereka mengucapkan إِيَّاكَ نَابُدُ, نَابُدُ, seperti ini."
+    contoh_salah: true
+  - mulai: 28.964
+    selesai: 31.529
+    teks: "تَامَلُونَ، تَامَلُونَ"
+    contoh_salah: true
+  - mulai: 32.13
+    selesai: 35.437
+    teks: "Bunyi itu bukan ع; tempat keluarnya lebih tinggi."
+  - mulai: 35.578
+    selesai: 36.701
+    teks: "تَا"
+    contoh_salah: true
+  - mulai: 36.801
+    selesai: 40.17
+    teks: "Yang benar: تَعْ، تَعْمَلُونَ."
+  - mulai: 40.35
+    selesai: 44.34
+    teks: "Jadi, kita harus menurunkan bunyi ke pertengahan tenggorokan."
+  - mulai: 44.44
+    selesai: 46.185
+    teks: "أَعْ أَعْ"
+  - mulai: 46.285
+    selesai: 48.952
+    teks: "Bukan آ آ seperti ini."
+    contoh_salah: true
+  - mulai: 48.952
+    selesai: 52.04
+    teks: "Hanya kepada Engkaulah kami menyembah"
+    ayat:
+      arab: "إِيَّاكَ نَعْبُدُ"
+      rujukan: "1:5"
+  - mulai: 52.14
+    selesai: 53.944
+    teks: "تَعْمَلُونَ"
+  - mulai: 54.085
+    selesai: 58.435
+    teks: "(Karena) perbuatannya sungguh tidak baik."
+    ayat:
+      arab: "إِنَّهُۥ عَمَلٌ غَيْرُ صَٰلِحٍ"
+      rujukan: "11:46"
+  - mulai: 58.516
+    selesai: 63.788
+    teks: "Ucapkan ع dari pertengahan tenggorokan, jangan dari tempat yang lebih tinggi."
+  - mulai: 63.869
+    selesai: 65.633
+    teks: "Hal ini perlu diperhatikan."
+  - mulai: 65.793
+    selesai: 67
+    teks: "Semoga Allah memberkahi kalian."

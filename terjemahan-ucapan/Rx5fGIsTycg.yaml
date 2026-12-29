@@ -1,0 +1,32 @@
+video: Rx5fGIsTycg
+potongan:
+  - mulai: 7
+    selesai: 25.4
+    teks: "و Arab keluar dari antara kedua bibir yang dibulatkan sedikit ke depan. Misalnya قَالُوا. Majukan dan bulatkan bibir, dengan celah di antaranya."
+  - mulai: 25.4
+    selesai: 45.9
+    teks: "Bunyi و Arab sepadan dengan bunyi dalam bahasa Prancis yang dicontohkan. Ada pula bunyi bahasa Inggris yang berbeda dan tidak terdapat dalam bahasa Arab."
+  - mulai: 45.9
+    selesai: 52.3
+    teks: "Sebagian orang mengucapkan تَعْمَلُونَ dan يُوقِنُونَ dengan bunyi itu. Ini tidak benar."
+    contoh_salah: true
+  - mulai: 52.3
+    selesai: 58.2
+    teks: "و Arab: تَعْمَلُونَ، يُوقِنُونَ."
+  - mulai: 58.2
+    selesai: 67.6
+    teks: "Sebagian orang mengangkat lidah ketika mengucapkan و, sehingga bunyinya bercampur dengan ي."
+  - mulai: 67.6
+    selesai: 74.5
+    teks: "إِنَّكُمْ تَعْمَلُونَ. Ini juga tidak benar dalam bahasa Arab."
+    contoh_salah: true
+  - mulai: 74.5
+    selesai: 97
+    teks: "Pada و Arab, tengah lidah tidak diangkat dan tidak ada campuran bunyi ي. Ucapkan و yang murni, bukan gabungan و dan ي."
+  - mulai: 97
+    selesai: 106.1
+    teks: "Sebagian orang sama sekali tidak membulatkan bibir ketika mengucapkan و. Ini juga tidak benar."
+    contoh_salah: true
+  - mulai: 106.1
+    selesai: 115
+    teks: "Kedua bibir harus dibulatkan: setiap huruf berharakat dhammah tidak sempurna kecuali dengan membulatkan kedua bibir, sebagaimana kata Imam Ahmad ath-Thayyibi."
