@@ -10,17 +10,15 @@ Tempat belajar membaca Al-Quran dan salat dalam bahasa Indonesia, sedikit demi s
 
 ## Yang bisa dipelajari
 
-| Materi | Isi | Status |
-| --- | --- | --- |
-| Huruf | 28 huruf hijaiyah: tempat keluarnya, cara membacanya, contoh video, dan latihan | 28 pelajaran |
-| Salat | Wudu langkah demi langkah, lengkap dengan dalil dan perbedaan empat mazhab | 1 pelajaran |
-| Tajwid | Aturan membaca, setelah mengenal huruf | Sedang disusun |
+- **Huruf** (28 pelajaran): tempat keluar tiap huruf hijaiyah, cara membacanya, contoh video, dan latihan.
+- **Salat** (1 pelajaran): wudu langkah demi langkah, lengkap dengan dalil dan perbedaan empat mazhab.
+- **Tajwid** (sedang disusun): aturan membaca, setelah mengenal huruf.
 
 Setiap pelajaran dibagi menjadi slide pendek. Pindah slide dengan tombol, panah di keyboard, atau geseran jari. Untuk TV dan proyektor ada mode layar penuh.
 
 <p>
-  <img src="docs/gambar/wudu.webp" width="68%" alt="Slide wudu di laptop: basuh telapak tangan, tiga kali">
-  <img src="docs/gambar/huruf-hp.webp" width="27%" alt="Slide pertama pelajaran huruf ع di HP">
+  <img src="docs/gambar/wudu.webp" align="top" width="68%" alt="Slide wudu di laptop: basuh telapak tangan, tiga kali">
+  <img src="docs/gambar/huruf-hp.webp" align="top" width="27%" alt="Slide pertama pelajaran huruf ع di HP">
 </p>
 
 ## Dari mana materinya
