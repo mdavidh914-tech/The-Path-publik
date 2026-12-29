@@ -1,0 +1,74 @@
+jalur: membaca-al-quran
+urutan: 10
+id: syin
+judul: "Huruf ش"
+huruf: "ش"
+nama_huruf: "Syin"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الشين - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=Da0nBzRhFTo"
+    menit_awal: "0:06"
+    menit_akhir: "2:15"
+  - id: "makhraj"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "8:50"
+    menit_akhir: "9:49"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 53–54, 61–62"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "Da0nBzRhFTo"
+  menit_awal: "0:06"
+  menit_akhir: "2:15"
+poin:
+  - teks: "Huruf ش keluar dari tengah lidah yang sejajar dengan langit-langit. Sifat huruf ini meliputi hams, rakhawah, istifal, infitah, ismat, dan tafasysyi."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Bandingkan ج yang tempat keluarnya tertutup dengan ش yang tempat keluarnya terbuka. Pada ش, suara mengalir; jangan memutusnya seperti huruf syiddah."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Bedakan ش dengan س: ش berasal dari tengah lidah dan memiliki tafasysyi, yaitu penyebaran suara. س berasal dari ujung lidah di dekat gigi seri bawah dan memiliki safir. Keduanya sama-sama memiliki hams dan rakhawah."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Biarkan suara ش menyebar di dalam mulut. Jangan membentuknya dengan gerakan bibir yang dibuat-buat. Pertahankan ش yang tipis dan aliran suara yang wajar."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Baca شَ شِ شُ dan أَشْ, lalu kata serta ayat. Bandingkan ش dengan س tanpa menghilangkan perbedaan tempat keluarnya."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "شَ"
+  - jenis: "huruf"
+    arab: "شِ"
+  - jenis: "huruf"
+    arab: "شُ"
+  - jenis: "huruf"
+    arab: "أَشْ"
+  - jenis: "huruf"
+    arab: "شَا"
+  - jenis: "huruf"
+    arab: "شُو"
+  - jenis: "huruf"
+    arab: "شِي"
+  - jenis: "kata"
+    arab: "شَرِّ"
+  - jenis: "kata"
+    arab: "نَشْرَحْ"
+  - jenis: "kata"
+    arab: "بِسْمِ"
+  - jenis: "ayat"
+    arab: "مِن شَرِّ مَا خَلَقَ"
+    rujukan: "113:2"
+    arti: "dari kejahatan (makhluk yang) Dia ciptakan,"
+    arti_terjemahan_ai: false

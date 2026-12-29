@@ -1,0 +1,99 @@
+jalur: membaca-al-quran
+urutan: 3
+id: ain
+judul: Huruf ع
+huruf: ع
+nama_huruf: "'Ain"
+sumber:
+  - id: utama
+    jenis: video
+    ustadz: Syaikh Dr. Aiman Rusydi Suwaid
+    judul: سلسلة الحروف العربية - حرف العين - الشيخ أيمن سويد .
+    url: https://www.youtube.com/watch?v=2LRv-JVSQzQ
+    menit_awal: 0:04
+    menit_akhir: 1:07
+  - id: tahsin
+    jenis: video
+    ustadz: Syaikh Dr. Aiman Rusydi Suwaid
+    judul: Latihan Pengucapan Huruf ḥa - ح - dan ai'n - ع - Bersama Asy Syaikh Aiman Rusydi Suwaid
+    url: https://www.youtube.com/watch?v=DFTUoU4ZXmU
+    menit_awal: 0:00
+    menit_akhir: 6:53
+video:
+  id: 2LRv-JVSQzQ
+  menit_awal: 0:04
+  menit_akhir: 1:07
+poin:
+  - teks: "Makhraj (tempat keluar) huruf ع berada di pertengahan tenggorokan. Latih dulu أَعْ, lalu عَا عُو عِي sambil mempertahankan bunyi ع."
+    terjemahan_ai: true
+  - teks: "Jangan menggeser ع ke bagian mulut yang lebih tinggi. Dalam contoh yang diingatkan syaikh, jangan sampai ع pada إِيَّاكَ نَعْبُدُ hilang hingga terdengar seperti إِيَّاكَ نَابُدُ; pada تَعْمَلُونَ, jangan biarkan تَعْ berubah menjadi تَا."
+    terjemahan_ai: true
+  - teks: "Bandingkan ء dan ع pada أَعْ: ء keluar dari pangkal tenggorokan, sedangkan ع dari pertengahan tenggorokan. Ucapkan keduanya dengan jelas agar ع tidak hilang dan tidak terdengar seperti آ."
+    terjemahan_ai: true
+  - teks: "Latih عَا عُو عِي dan أَعْ, lalu baca contoh latihan نَعْبُدُ, يُدَعُّونَ, دَعًّا, يَدُعُّ, فَعَّالٌ, dan سُعِّرَتْ. Pada contoh-contoh itu, ع selain di نَعْبُدُ bertasydid (dibaca ganda)."
+    terjemahan_ai: true
+    sumber:
+      - tahsin
+latihan:
+  - jenis: huruf
+    arab: عَ
+  - jenis: huruf
+    arab: عِ
+  - jenis: huruf
+    arab: عُ
+  - jenis: huruf
+    arab: أَعْ
+  - jenis: huruf
+    arab: عَا
+  - jenis: huruf
+    arab: عُو
+  - jenis: huruf
+    arab: عِي
+  - jenis: kata
+    arab: عِلْمٌ
+  - jenis: kata
+    arab: عَمَلٌ
+  - jenis: kata
+    arab: نَعْبُدُ
+  - jenis: kata
+    arab: تَعْمَلُونَ
+  - jenis: kata
+    arab: سَمِيعٌ
+  - jenis: kata
+    arab: يُدَعُّونَ
+  - jenis: kata
+    arab: يَدُعُّ
+  - jenis: kata
+    arab: فَعَّالٌ
+  - jenis: kata
+    arab: سُعِّرَتْ
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+    rujukan: 1:5
+    arti: Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: إِنَّهُۥ عَمَلٌ غَيْرُ صَٰلِحٍ
+    rujukan: 11:46
+    arti: (Karena) perbuatannya sungguh tidak baik.
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: يَوْمَ يُدَعُّونَ إِلَىٰ نَارِ جَهَنَّمَ دَعًّا
+    rujukan: 52:13
+    arti: (Azab Tuhanmu terjadi) pada hari (ketika) mereka dicampakkan ke neraka Jahanam dengan sekuat-kuatnya.
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ
+    rujukan: 107:2
+    arti: Itulah orang yang menghardik anak yatim
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: فَعَّالٌ لِّمَا يُرِيدُ
+    rujukan: 85:16
+    arti: Maha Kuasa berbuat apa saja yang Dia kehendaki.
+  - jenis: ayat
+    arti_terjemahan_ai: false
+    arab: وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ
+    rujukan: 81:12
+    arti: apabila (neraka) Jahim dinyalakan,

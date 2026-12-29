@@ -1,0 +1,252 @@
+jenis: amalan
+jalur: salat
+urutan: 1
+id: wudu
+judul: Wudu
+ringkasan: Cara berwudu dari niat sampai doa, dan bagian mana yang wajib.
+sumber:
+- id: fiqh-empat-mazhab
+  jenis: kitab
+  ustadz: Abdurrahman Al-Jaziri
+  judul: Al-Fiqh ‘ala al-Madzahib al-Arba‘ah, jilid 1
+  halaman: 53–70
+- id: peragaan
+  jenis: video
+  ustadz: Mohammad AlNaqwi
+  judul: How to Make Wudu
+  url: https://www.youtube.com/watch?v=CO5O3JBjgGI
+  menit_awal: '1:35'
+  menit_akhir: '5:19'
+  keterangan: Bahasa Inggris
+pembuka:
+  teks: Orang yang berhadas kecil, misalnya sehabis buang air, harus berwudu dulu sebelum salat. Lanjutan ayat ini menyebut mandi untuk hadas besar dan tayamum saat tidak ada air.
+  dalil:
+  - jenis: ayat
+    arab: يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ
+    rujukan: '5:6'
+    arti: Wahai orang-orang yang beriman, apabila kamu berdiri hendak melaksanakan salat, maka basuhlah wajahmu dan tanganmu sampai ke siku serta usaplah kepalamu dan (basuh) kedua kakimu sampai kedua mata kaki.
+    sumber: Al-Ma’idah 5:6 (potongan)
+    url: https://quran.kemenag.go.id/quran/per-ayat/surah/5?from=6&to=6
+  - jenis: hadis
+    arab: لَا يَقْبَلُ اللهُ صَلَاةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ
+    arti: Allah tidak akan menerima salat salah seorang kalian jika berhadas hingga ia berwudu.
+    sumber: HR. Bukhari dan Muslim. HadeethEnc 3534
+    url: https://hadeethenc.com/id/browse/hadith/3534
+langkah:
+- judul: Niat dan basmalah
+  teks: Niatkan wudu di dalam hati, lalu ucapkan bismillah.
+  catatan: Mazhab Syafi'i mensyaratkan niat hadir saat mulai membasuh wajah (Al-Jaziri, hlm. 56). Hukum niat dan basmalah menurut empat mazhab ada di bagian Mazhab.
+  dalil:
+  - jenis: hadis
+    arab: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى
+    arti: Sesungguhnya semua amalan itu tergantung niat-niatnya dan sesungguhnya bagi setiap orang (balasan dari) apa yang diniatkannya.
+    sumber: 'HR. Bukhari no. 1. Arti: HadeethEnc 4560'
+    url: https://sunnah.com/bukhari:1
+- judul: Basuh telapak tangan
+  teks: Basuh kedua telapak tangan sampai pergelangan, tiga kali. Ratakan juga ke sela jari.
+  gambar:
+  - berkas: /gambar/wudu/2.webp
+    alt: Dua telapak tangan saling menggosok di bawah air keran, dengan garis batas di pergelangan.
+  catatan: Kalau baru bangun tidur, basuh tangan tiga kali dulu sebelum mencelupkannya ke wadah air (HR. Bukhari dan Muslim; “tiga kali” ada di riwayat Muslim. HadeethEnc 3033).
+- judul: Berkumur dan bersihkan hidung
+  teks: Berkumur, hirup air ke hidung, lalu keluarkan dengan tangan kiri. Lakukan tiga kali.
+  gambar:
+  - berkas: /gambar/wudu/3a.webp
+    alt: Tangan kanan menadah air di depan mulut yang terbuka.
+    keterangan: Berkumur
+  - berkas: /gambar/wudu/3b.webp
+    alt: Tangan kanan menadah air sampai menyentuh ujung hidung.
+    keterangan: Hirup air ke hidung
+  - berkas: /gambar/wudu/3c.webp
+    alt: Tangan kiri memegang hidung dan air keluar dari hidung.
+    keterangan: Keluarkan dengan tangan kiri
+  catatan: 'Saat berpuasa, jangan menghirup air terlalu kuat. Mengeluarkan air dengan tangan kiri: HR. Nasai no. 91, sahih menurut Darussalam.'
+  dalil:
+  - jenis: hadis
+    arab: أَسْبِغِ الْوُضُوءَ، وَخَلِّلْ بَيْنَ الْأَصَابِعِ، وَبَالِغْ فِي الِاسْتِنْشَاقِ إِلَّا أَنْ تَكُونَ صَائِمًا
+    arti: Sempurnakanlah wudu dan sela-selalah antara jari-jemari, serta tariklah air dengan kuat saat istinsyaq (menghirup air ke dalam hidung) kecuali jika engkau sedang puasa!
+    sumber: HR. Abu Daud, Tirmizi, Nasai, dan Ibnu Majah; sahih menurut HadeethEnc 8378
+    url: https://hadeethenc.com/id/browse/hadith/8378
+- judul: Basuh wajah
+  teks: Basuh dari batas tumbuh rambut sampai dagu, dan dari telinga ke telinga, tiga kali. Kalau berjenggot, basuh juga jenggotnya.
+  gambar:
+  - berkas: /gambar/wudu/4.webp
+    alt: Kedua telapak tangan membasuh wajah, dari dahi sampai pipi, dan air menetes dari dagu.
+  catatan: |-
+    Jenggot tipis yang kulitnya terlihat: air wajib sampai ke kulit.
+    Jenggot tebal: cukup bagian luarnya. Mazhab Maliki mewajibkan jenggot tebal digerakkan dengan tangan supaya air masuk ke sela rambut.
+    Mazhab Syafi'i juga mewajibkan membasuh bagian bawah dagu (Al-Jaziri, hlm. 57 dan 59).
+- judul: Basuh tangan sampai siku
+  teks: Basuh tangan kanan dari ujung jari sampai siku, lalu tangan kiri, masing-masing tiga kali. Siku dan sela jari ikut dibasuh.
+  gambar:
+  - berkas: /gambar/wudu/5a.webp
+    alt: Tangan kiri menggosok punggung tangan kanan di bawah air keran.
+    keterangan: Tangan kiri meratakan air
+  - berkas: /gambar/wudu/5b.webp
+    alt: Tangan kiri menggosok siku kanan, dengan panah dari ujung jari ke siku.
+    keterangan: Gosok sampai siku
+  catatan: Disunahkan mendahulukan yang kanan (HR. Abu Daud dan lainnya, HadeethEnc 3356).
+- judul: Usap kepala dan telinga
+  teks: 'Basahi tangan dengan air baru, lalu usap kepala dari depan ke tengkuk dan kembali ke depan, satu kali. Setelah itu usap telinga: telunjuk di bagian dalam, ibu jari di bagian luar.'
+  gambar:
+  - berkas: /gambar/wudu/6a.webp
+    alt: Kepala dilihat dari belakang atas. Kedua tangan di bagian depan rambut, dengan panah ke tengkuk.
+    keterangan: Dari depan ke tengkuk
+  - berkas: /gambar/wudu/6b.webp
+    alt: Kepala dilihat dari belakang. Kedua tangan di atas tengkuk, dengan panah kembali ke depan.
+    keterangan: Kembali ke depan
+  - berkas: /gambar/wudu/6c.webp
+    alt: Ujung telunjuk mengusap bagian dalam telinga.
+    keterangan: Telunjuk di bagian dalam
+  - berkas: /gambar/wudu/6d.webp
+    alt: Ibu jari mengusap bagian belakang daun telinga.
+    keterangan: Ibu jari di bagian luar
+  catatan: |-
+    Air baru, bukan sisa air dari membasuh tangan: HR. Muslim no. 236. Mengusap satu kali: HR. Bukhari dan Muslim, HadeethEnc 3444.
+    Rambut panjang: mazhab Maliki mewajibkan mengusap sampai ujungnya, sedangkan mazhab Hanbali cukup yang di batas kepala, tidak termasuk yang turun ke leher atau bahu (Al-Jaziri, hlm. 55 dan 58).
+  dalil:
+  - jenis: hadis
+    arab: ثُمَّ مَسَحَ رَأْسَهُ بِيَدَيْهِ، فَأَقْبَلَ بِهِمَا وَأَدْبَرَ، بَدَأَ بِمُقَدَّمِ رَأْسِهِ، حَتَّى ذَهَبَ بِهِمَا إِلَى قَفَاهُ، ثُمَّ رَدَّهُمَا إِلَى الْمَكَانِ الَّذِي بَدَأَ مِنْهُ
+    arti: 'Kemudian beliau mengusap kepalanya dengan kedua tangannya, ke belakang dan ke depan: mulai dari bagian depan kepala sampai ke tengkuk, lalu mengembalikan kedua tangannya ke tempat semula.'
+    sumber: HR. Bukhari no. 185
+    url: https://sunnah.com/bukhari:185
+  - jenis: hadis
+    arab: ثُمَّ مَسَحَ بِرَأْسِهِ فَأَدْخَلَ إِصْبَعَيْهِ السَّبَّاحَتَيْنِ فِي أُذُنَيْهِ وَمَسَحَ بِإِبْهَامَيْهِ عَلَى ظَاهِرِ أُذُنَيْهِ وَبِالسَّبَّاحَتَيْنِ بَاطِنَ أُذُنَيْهِ
+    arti: Kemudian beliau mengusap kepalanya, lalu memasukkan kedua jari telunjuknya ke telinganya. Beliau mengusap bagian luar telinga dengan kedua ibu jari, dan bagian dalamnya dengan kedua telunjuk.
+    sumber: HR. Abu Daud no. 135 (potongan); hasan sahih menurut Al-Albani, kecuali kata “atau kurang” di akhir hadis, yang tidak dikutip di sini
+    url: https://sunnah.com/abudawud:135
+- judul: Basuh kaki sampai mata kaki
+  teks: Kaki kanan dulu, lalu kiri, masing-masing tiga kali. Ratakan sampai ke sela jari dan tumit.
+  gambar:
+  - berkas: /gambar/wudu/7.webp
+    alt: Kaki kanan terangkat di bawah air keran dan satu tangan membasuh bawah tumit. Mata kaki dan tumit diberi tanda.
+  dalil:
+  - jenis: hadis
+    arab: وَيْلٌ لِلْأَعْقَابِ مِنَ النَّارِ أَسْبِغُوا الْوُضُوءَ
+    arti: Celakalah dalam neraka bagi tumit-tumit (yang tidak terkena air wudu). Sempurnakanlah wudu kalian.
+    sumber: HR. Bukhari dan Muslim; lafaz lengkapnya di riwayat Muslim. HadeethEnc 66392
+    url: https://hadeethenc.com/id/browse/hadith/66392
+  - jenis: hadis
+    arab: ارْجِعْ فَأَحْسِنْ وُضُوءَكَ
+    arti: Kembalilah dan perbaikilah wudumu.
+    sumber: Sabda Nabi ﷺ kepada orang yang menyisakan bagian seukuran kuku di kakinya. HR. Muslim no. 243. HadeethEnc 8386
+    url: https://hadeethenc.com/id/browse/hadith/8386
+- judul: Baca doa sesudah wudu
+  teks: Setelah selesai, baca syahadat ini. Orang yang menyempurnakan wudu lalu membacanya dibukakan delapan pintu surga, dan boleh masuk dari pintu mana saja.
+  catatan: Setelah itu disunahkan salat dua rakaat dengan khusyuk (HR. Bukhari dan Muslim, HadeethEnc 3313; HR. Muslim, HadeethEnc 8388).
+  dalil:
+  - jenis: hadis
+    arab: أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+    arti: Aku bersaksi bahwa tidak ada tuhan yang berhak disembah selain Allah semata, tidak ada sekutu bagi-Nya. Dan aku bersaksi bahwa Muhammad adalah hamba dan rasul-Nya.
+    sumber: HR. Muslim no. 234; lafaz ini di riwayat kedua, delapan pintu surga di riwayat pertama
+    url: https://sunnah.com/muslim:234b
+urutan_langkah:
+  teks: Urutan ini mengikuti wudu Utsman bin Affan, yang berkata, “Aku melihat Nabi ﷺ berwudu seperti wuduku ini.” Membasuh satu kali sudah cukup asalkan rata, karena Nabi ﷺ juga pernah membasuh tiap anggota wudu satu kali saja (HR. Bukhari, HadeethEnc 65081). Basuhan kedua dan ketiga sunah.
+  dalil:
+  - jenis: hadis
+    arab: دَعَا بِوَضُوءٍ، فَأَفْرَغَ عَلَى يَدَيْهِ مِنْ إِنَائِهِ، فَغَسَلَهُمَا ثَلَاثَ مَرَّاتٍ، ثُمَّ أَدْخَلَ يَمِينَهُ فِي الْوَضُوءِ، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ وَاسْتَنْثَرَ، ثُمَّ غَسَلَ وَجْهَهُ ثَلَاثًا، وَيَدَيْهِ إِلَى الْمِرْفَقَيْنِ ثَلَاثًا، ثُمَّ مَسَحَ بِرَأْسِهِ، ثُمَّ غَسَلَ كُلَّ رِجْلٍ ثَلَاثًا
+    arti: Utsman meminta air untuk wudu. Lantas ia menuangkan air dari wadahnya ke kedua tangannya lalu membasuhnya tiga kali, lalu memasukkan tangan kanannya ke air wudu kemudian berkumur-kumur, memasukkan air ke hidung dan mengeluarkannya. Setelah itu, ia membasuh wajahnya tiga kali dan kedua tangannya sampai siku tiga kali. Lalu ia mengusap kepalanya, kemudian membasuh masing-masing kaki tiga kali.
+    sumber: HR. Bukhari dan Muslim. HadeethEnc 3313
+    url: https://hadeethenc.com/id/browse/hadith/3313
+sunah:
+- judul: Bersiwak
+  teks: Siwak adalah kayu kecil untuk membersihkan gigi. Nabi ﷺ bersabda bahwa beliau akan memerintahkannya setiap kali berwudu, seandainya tidak memberatkan umat.
+  sumber: HR. Nasai, Ahmad, dan Malik; sahih menurut HadeethEnc 8374
+  url: https://hadeethenc.com/id/browse/hadith/8374
+- judul: Menyela jenggot
+  teks: Kalau jenggotnya tebal, ambil air dengan telapak tangan, masukkan dari bawah dagu, lalu sela jenggotnya.
+  sumber: HR. Abu Daud no. 145; sahih menurut Al-Albani
+  url: https://sunnah.com/abudawud:145
+- judul: Menggosok sela jari kaki
+  teks: Sela jari kaki bisa digosok dengan kelingking.
+  sumber: HR. Abu Daud no. 148; sahih menurut Al-Albani
+  url: https://sunnah.com/abudawud:148
+- judul: Menghemat air
+  teks: Nabi ﷺ berwudu dengan satu mud air, takaran yang kira-kira sepenuh dua telapak tangan.
+  sumber: HR. Bukhari dan Muslim. HadeethEnc 8387
+  url: https://hadeethenc.com/id/browse/hadith/8387
+mazhab:
+  pengantar: 'Empat mazhab sepakat pada empat hal yang disebut di ayat: membasuh wajah, membasuh tangan sampai siku, mengusap kepala, dan membasuh kaki sampai mata kaki. Rinciannya dan beberapa bagian lain diperselisihkan.'
+  baris:
+  - bagian: Niat
+    hanafi: Sunah
+    maliki: Wajib, di awal wudu
+    syafii: Wajib, saat mulai membasuh wajah
+    hanbali: Syarat sah, tanpa niat wudunya tidak sah
+    halaman: hlm. 54, 56, 58, 60, 64
+  - bagian: Basmalah
+    hanafi: Sunah
+    maliki: Keutamaan, yaitu anjuran di bawah sunah
+    syafii: Sunah
+    hanbali: 'Ada dua riwayat dari Imam Ahmad: wajib dan sunah'
+    halaman: 'hlm. 62, 66, 69–70; Hanbali: IslamQA 21241'
+  - bagian: Kumur dan hirup air
+    hanafi: Sunah
+    maliki: Sunah
+    syafii: Sunah
+    hanbali: Wajib
+    halaman: hlm. 58, 62–66
+  - bagian: Usap kepala
+    hanafi: Wajib seperempat
+    maliki: Wajib seluruhnya
+    syafii: Wajib sebagian, walau sedikit
+    hanbali: Wajib seluruhnya
+    halaman: hlm. 53, 55, 57, 58
+  - bagian: Usap telinga
+    hanafi: Sunah
+    maliki: Sunah
+    syafii: Sunah
+    hanbali: Wajib
+    halaman: hlm. 58, 63, 65, 68
+  - bagian: Berurutan
+    hanafi: Sunah
+    maliki: Sunah
+    syafii: Wajib
+    hanbali: Wajib
+    halaman: hlm. 58–60, 64
+  - bagian: Tanpa jeda lama
+    hanafi: Sunah
+    maliki: Wajib, gugur kalau lupa atau terhalang bukan karena lalai
+    syafii: Sunah, tetapi wajib bagi orang yang beser
+    hanbali: Wajib
+    halaman: hlm. 56, 59, 60, 64, 68
+  - bagian: Menggosok anggota wudu
+    hanafi: Bukan syarat
+    maliki: Wajib, termasuk menyela jari tangan
+    syafii: Sunah
+    hanbali: Sunah, di bagian yang sulit basah
+    halaman: hlm. 56, 66, 68
+  catatan:
+  - Tabel ini ringkasan. Tiap mazhab masih punya rincian, misalnya soal jenggot, bagian bawah dagu, dan rambut panjang di langkah 4 dan 6. Untuk keadaan khusus, tanyakan kepada guru.
+  - Jeda disebut lama kalau anggota wudu sebelumnya sudah kering dalam cuaca biasa (hlm. 56).
+  - 'Tentang basmalah: ada hadis “tidak ada wudu bagi orang yang tidak menyebut nama Allah”. HadeethEnc 8384 menilai riwayat Abu Hurairah sahih. Menurut IslamQA 21241, Imam Ahmad, Al-Baihaqi, dan An-Nawawi menilai hadis dengan isi ini lemah. IslamQA menyarankan basmalah tetap dibaca demi kehati-hatian.'
+  sumber: Abdurrahman Al-Jaziri, Al-Fiqh ‘ala al-Madzahib al-Arba‘ah, jilid 1, kecuali yang disebut lain.
+latihan:
+- tanya: Setelah membasuh wajah, apa langkah berikutnya?
+  pilihan:
+  - Mengusap kepala
+  - Membasuh tangan sampai siku
+  - Membasuh kaki
+  jawaban: 2
+  penjelasan: Urutannya wajah, tangan sampai siku, kepala, lalu kaki, seperti di Al-Ma’idah ayat 6.
+- tanya: Bagian mana yang diusap, bukan dibasuh?
+  pilihan:
+  - Wajah
+  - Kepala
+  - Kaki
+  jawaban: 2
+  penjelasan: Ayatnya menyebut “usaplah kepalamu”. Wajah, tangan, dan kaki dibasuh.
+- tanya: Kamu selesai wudu, ternyata tumitmu masih kering. Bagaimana?
+  pilihan:
+  - Basuh tumitnya dulu sebelum salat
+  - Tidak apa-apa, tumit tidak termasuk
+  - Cukup membaca doa lagi
+  jawaban: 1
+  penjelasan: Kaki wajib terbasuh sampai mata kaki, termasuk tumit. Kalau jedanya sudah lama, wudunya diulang menurut mazhab yang mewajibkan tanpa jeda (lihat bagian Mazhab).
+- tanya: Kamu sedang puasa. Bagaimana menghirup air ke hidung?
+  pilihan:
+  - Sekuat mungkin
+  - Pelan saja
+  - Air dihirup lalu ditelan
+  jawaban: 2
+  penjelasan: Nabi ﷺ menyuruh menghirup kuat-kuat, kecuali saat puasa.

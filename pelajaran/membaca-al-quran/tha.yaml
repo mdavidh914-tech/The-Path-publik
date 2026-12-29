@@ -1,0 +1,86 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 16
+id: "tha"
+judul: "Huruf ط"
+huruf: "ط"
+nama_huruf: "Ṭa'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الطاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=WykxsArGLqg"
+    menit_awal: "0:05"
+    menit_akhir: "1:23"
+  - id: "dal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الدال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=PMroDhynuUY"
+    menit_awal: "0:06"
+    menit_akhir: "1:47"
+  - id: "ta"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف التاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=OEKdyCu5tYI"
+    menit_awal: "0:06"
+    menit_akhir: "2:10"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "52–53, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "WykxsArGLqg"
+  menit_awal: "0:05"
+  menit_akhir: "1:23"
+poin:
+  - teks: "Ucapkan ط dari ujung lidah yang bertemu pangkal gigi seri atas bagian dalam, yaitu gusi tempat gigi tersebut tumbuh. Makhrajnya di depan mulut; jangan memindahkannya jauh ke belakang."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ط dibaca tebal karena isti’la dan itbaq: pangkal lidah terangkat dan suara terhimpun antara lidah dengan langit-langit. Ketebalan ini tetap dijaga ketika harakat berubah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ط bersifat syiddah, sehingga suara tertahan pada makhraj; ketika sukun, ط memiliki qalqalah. Latih pelepasannya melalui contoh Guru agar tidak berubah menjadi harakat baru."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan ط dengan ت: keduanya berada di daerah makhraj yang sama, tetapi ط ber-isti’la dan ber-itbaq, sedangkan ت ber-istifal dan ber-infitah serta memiliki hams. Menipiskan ط membuatnya mendekati ت."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "ta"
+      - "pedoman"
+  - teks: "Bedakan ط dengan د: د juga memiliki syiddah dan qalqalah, tetapi tidak ber-isti’la dan tidak ber-itbaq; د dibaca tipis. Bandingkan ط dan د tanpa mengubah tempat pertemuan ujung lidah dengan pangkal gigi seri atas."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "dal"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "طَ"
+  - jenis: "huruf"
+    arab: "طِ"
+  - jenis: "huruf"
+    arab: "طُ"
+  - jenis: "huruf"
+    arab: "أَطْ"
+  - jenis: "kata"
+    arab: "ٱلصِّرَٰطَ"
+  - jenis: "kata"
+    arab: "صِرَٰطَ"
+  - jenis: "ayat"
+    arab: "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+    rujukan: "1:6"
+    arti: "Bimbinglah kami ke jalan yang lurus,"
+    arti_terjemahan_ai: false

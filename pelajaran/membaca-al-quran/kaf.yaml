@@ -1,0 +1,74 @@
+jalur: membaca-al-quran
+urutan: 8
+id: kaf
+judul: "Huruf ك"
+huruf: "ك"
+nama_huruf: "Kaf"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الكاف - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=FpKjLAjUXhw"
+    menit_awal: "0:05"
+    menit_akhir: "1:57"
+  - id: "makhraj"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "7:02"
+    menit_akhir: "7:25"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 58–59, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "FpKjLAjUXhw"
+  menit_awal: "0:05"
+  menit_akhir: "1:57"
+poin:
+  - teks: "Huruf ك keluar dari pangkal lidah pada tempat yang lebih ke depan daripada ق. Sifat huruf ini meliputi hams, syiddah, istifal, infitah, dan ismat."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Letakkan ك pada belakang lidah dengan daerah pertemuan langit-langit lunak dan keras. Pertahankan tempat ini saat mengucapkan ك berharakat maupun sukun."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Bedakan ك dengan ق: ك berada di depan makhraj ق dan memiliki hams serta istifal. ق lebih belakang dan memiliki jahr serta isti’la; jangan menebalkan ك hingga berubah menjadi ق."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Hindari dua kekeliruan: menghilangkan hams pada ك sukun atau menghembuskan udara terlalu banyak. Pertahankan penahanan awal suara, kemudian hams secukupnya tanpa hembusan berlebihan."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Baca كَ كِ كُ dan أَكْ, lanjut kata serta ayat. Periksa ك pada kata Latihan dan bandingkan dengan ق."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "كَ"
+  - jenis: "huruf"
+    arab: "كِ"
+  - jenis: "huruf"
+    arab: "كُ"
+  - jenis: "huruf"
+    arab: "أَكْ"
+  - jenis: "huruf"
+    arab: "كَا"
+  - jenis: "huruf"
+    arab: "كُو"
+  - jenis: "huruf"
+    arab: "كِي"
+  - jenis: "kata"
+    arab: "لَكَ"
+  - jenis: "kata"
+    arab: "صَدْرَكَ"
+  - jenis: "kata"
+    arab: "وِزْرَكَ"
+  - jenis: "ayat"
+    arab: "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ"
+    rujukan: "94:1"
+    arti: "Bukankah Kami telah melapangkan dadamu (Nabi Muhammad),"
+    arti_terjemahan_ai: false

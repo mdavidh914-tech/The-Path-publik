@@ -1,0 +1,106 @@
+/* Ditulis dari ukuran ponsel. Titik ubah hanya 640px (tablet) dan 1000px (laptop, TV). */
+
+/* Dasar */
+*, ::before, ::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-base)/1.65 var(--font-body); }
+h1, h2, h3 { font-weight: 600; line-height: 1.4; overflow-wrap: break-word; text-wrap: balance; }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+a { color: var(--color-accent); text-underline-offset: .23em; }
+img { display: block; max-width: 100%; height: auto; }
+[lang="ar"] { font-family: var(--font-arab); font-weight: 400; }
+mark { padding: var(--space-1) var(--space-2); background: var(--color-warning); color: var(--color-ink); }
+[role="alert"] { padding: var(--space-4); border: 1px solid var(--color-danger); border-radius: var(--radius-inner); color: var(--color-danger); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+
+/* Bukan flex: flex menengahkan huruf Arab terpisah dari teksnya, jadi hurufnya melorot. */
+button, .tombol { display: inline-block; min-height: 44px; text-align: center; padding: var(--space-3) var(--space-5); border: 1px solid var(--color-accent); border-radius: var(--radius-inner); background: var(--color-accent); color: var(--color-accent-ink); font: 700 1em/1.4 var(--font-body); text-decoration: none; cursor: pointer; }
+button.sek { border-color: var(--color-muted); background: none; color: var(--color-accent); }
+button:hover:not(:disabled), .tombol:hover { border-color: var(--color-ink); background: var(--color-ink); color: var(--color-accent-ink); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+a:active, button:active { text-decoration: underline; }
+
+/* Kepala dan kaki situs */
+.lewati { position: absolute; z-index: 1; padding: var(--space-3); background: var(--color-screen); transform: translateY(-200%); }
+.lewati:focus { transform: none; }
+.kepala-situs { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-3); padding: var(--space-2) var(--pinggir); background: var(--color-screen); border-bottom: 1px solid var(--color-rule); }
+.merek { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-xl); font-weight: 600; line-height: 1; text-decoration: none; }
+.lambang { width: 1.24em; padding-block: .27em .17em; border: 1px solid var(--color-rule); border-radius: var(--radius-outer); font: 400 1.55em/.96 var(--font-arab); text-align: center; }
+.kepala-situs nav { display: flex; gap: var(--space-5); }
+.kepala-situs nav a { padding-block: var(--space-3); border-bottom: 2px solid transparent; color: var(--color-muted); font-size: var(--text-sm); text-decoration: none; }
+.kepala-situs nav a:hover { border-color: var(--color-rule); color: var(--color-accent); }
+.kepala-situs nav a[aria-current] { border-color: var(--color-accent); color: var(--color-ink); font-weight: 700; }
+
+.kaki-situs { display: grid; gap: var(--space-8); padding: var(--space-10) var(--pinggir); background: var(--color-ink); color: var(--color-rule); line-height: 1.5; }
+.kaki-situs .merek, .kaki-situs h2 { color: var(--color-accent-ink); }
+.kaki-situs .merek { width: fit-content; }
+.kaki-situs p { max-width: 36em; margin: var(--space-3) 0 0; }
+.kaki-situs p a { color: var(--color-accent-ink); }
+.kaki-situs h2 { margin: 0; font-size: var(--text-base); font-weight: 600; }
+
+/* Halaman biasa. Isi mengisi sisa layar, jadi kaki situs selalu di dasar. */
+#konten { flex: 1 0 auto; width: 100%; }
+.halaman-isi { padding: var(--space-6) var(--pinggir) var(--space-9); }
+.judul-halaman { margin-bottom: var(--space-7); }
+.judul-halaman h1 { margin: var(--space-2) 0 var(--space-3); font-size: var(--text-h1); line-height: 1.3; }
+.judul-halaman p { max-width: 46em; margin: var(--space-2) 0; color: var(--color-muted); }
+.judul-halaman a { display: inline-flex; align-items: center; min-height: 44px; }
+.panel { padding: var(--space-5); background: var(--color-screen); border: 1px solid var(--color-rule); border-radius: var(--radius-outer); }
+
+/* Satu kelompok = satu panel putih dengan kepala berlatar soft. Isinya dibatasi garis, bukan kotak lagi. */
+.unit { margin-top: var(--space-6); scroll-margin-top: var(--space-4); overflow: hidden; background: var(--color-screen); border: 1px solid var(--color-rule); border-radius: var(--radius-outer); }
+.kepala-unit { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) var(--space-4); background: var(--color-soft); border-bottom: 1px solid var(--color-rule); }
+.kepala-unit h2 { margin: 0; font-size: var(--text-h3); }
+.kepala-unit p { margin: 0; color: var(--color-muted); white-space: nowrap; }
+.nomor-unit { display: block; color: var(--color-muted); font-size: var(--text-base); font-weight: 400; line-height: 1.5; }
+
+.ubin-huruf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 -1px -1px 0; padding: 0; list-style: none; }
+.ubin-huruf li { border: solid var(--color-rule); border-width: 0 1px 1px 0; }
+.ubin-huruf a { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); height: 100%; padding: var(--space-4) var(--space-2); color: var(--color-ink); text-align: center; text-decoration: none; }
+.ubin-huruf a:hover { background: var(--color-accent); color: var(--color-accent-ink); }
+.ubin-huruf a:focus-visible { background: var(--color-screen); color: var(--color-ink); outline-offset: -4px; }
+/* Garis dasar Scheherazade 0,32em di bawah tengah barisnya. */
+.glif { height: 104px; font-size: var(--text-arab-tile); line-height: 104px; transform: translateY(-.28em); }
+
+/* Beranda: pilihan pelajaran. Seluruh kartu bisa ditekan kalau judulnya tautan. */
+.beranda h1 { margin: 0; font-size: var(--text-hero); font-weight: 700; line-height: 1.08; letter-spacing: -.025em; }
+.beranda > p { max-width: 30em; margin: var(--space-4) 0 var(--space-7); color: var(--color-muted); font-size: var(--text-xl); line-height: 1.5; }
+.pilihan { display: grid; gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+.pilihan li { position: relative; display: flex; align-items: center; gap: var(--space-4); padding: var(--space-4); background: var(--color-screen); border: 1px solid var(--color-rule); border-radius: var(--radius-outer); }
+.pilihan li:has(a) { border-color: var(--color-accent); }
+.pilihan li:has(a):hover { background: var(--color-soft); }
+.pilihan img { flex-shrink: 0; width: 96px; height: 96px; object-fit: cover; border-radius: var(--radius-inner); }
+.pilihan h2, .pilihan p { margin: 0; }
+.pilihan a::after { content: ""; position: absolute; inset: 0; }
+.pilihan p { color: var(--color-muted); line-height: 1.5; }
+.pilihan .status { margin-top: var(--space-2); font-size: var(--text-sm); }
+.pilihan li:has(a) .status { color: var(--color-ink); font-weight: 700; }
+
+/* Daftar pelajaran amalan (seperti Salat). */
+.pengantar-jalur { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; }
+.pengantar-jalur img { width: 120px; height: auto; border-radius: var(--radius-inner); }
+.daftar-amalan { margin: 0; padding: 0; list-style: none; }
+.daftar-amalan li { border-top: 1px solid var(--color-rule); }
+.daftar-amalan li:first-child { border-top: 0; }
+.daftar-amalan a { display: flex; flex-direction: column; gap: var(--space-1); min-height: 44px; padding: var(--space-4); color: var(--color-ink); text-decoration: none; }
+.daftar-amalan a:hover { background: var(--color-soft); }
+.daftar-amalan a:focus-visible { outline-offset: -4px; }
+.daftar-amalan strong { color: var(--color-accent); font-size: var(--text-lg); }
+.daftar-amalan a:hover strong { text-decoration: underline; }
+.daftar-amalan p { margin: 0; color: var(--color-muted); }
+.daftar-amalan .jumlah-langkah { color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; }
+
+@media (min-width: 640px) {
+  .kaki-situs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kepala-situs nav a { font-size: var(--text-base); }
+  .halaman-isi { padding-block: var(--space-9) var(--space-14); }
+  .panel { padding: var(--space-6); }
+  .kepala-unit { padding: var(--space-4) var(--space-6); }
+  .ubin-huruf { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); }
+  .pilihan { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
+  .pilihan li { flex-direction: column; align-items: stretch; padding: var(--space-5); }
+  .pilihan img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .pengantar-jalur { flex-direction: row; align-items: center; gap: var(--space-6); }
+  .daftar-amalan a { padding: var(--space-5) var(--space-6); }
+}

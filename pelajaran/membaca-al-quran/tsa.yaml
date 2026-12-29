@@ -1,0 +1,73 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 24
+id: "tsa"
+judul: "Huruf ث"
+huruf: "ث"
+nama_huruf: "Ṡa'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الثاء والذال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8qORFReh9Xk"
+    menit_awal: "0:04"
+    menit_akhir: "2:22"
+  - id: "sin"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف السين - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=0-TVbZ5zZwE"
+    menit_awal: "0:07"
+    menit_akhir: "1:57"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "52–55, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "8qORFReh9Xk"
+  menit_awal: "0:04"
+  menit_akhir: "2:22"
+poin:
+  - teks: "Ucapkan ث dari ujung lidah yang bertemu ujung dua gigi seri atas. Tempat ini juga dipakai ذ; cukup pertemukan ujung lidah dengan ujung gigi, bukan dengan pangkal gigi atau gusinya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ث dibaca tipis karena istifal dan infitah. Huruf ini bersifat hams dan rakhawah: napas serta suara mengalir ketika makhrajnya dibentuk, tidak ditahan penuh seperti huruf syiddah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan ث dengan س: ث memakai ujung lidah pada ujung gigi seri atas, sedangkan س memakai ujung lidah dekat permukaan dalam gigi seri bawah dan mempunyai safir. Jangan menarik lidah ke dalam sampai ث berubah menjadi س."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "sin"
+      - "pedoman"
+  - teks: "Beda ث dengan ذ: makhrajnya sama dan keduanya tipis, tetapi ث memiliki hams, sedangkan ذ bersifat jahr. Bandingkan pelafalan ذ dan ث dengan contoh Guru sambil menjaga perbedaan aliran napasnya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "ثَ"
+  - jenis: "huruf"
+    arab: "ثِ"
+  - jenis: "huruf"
+    arab: "ثُ"
+  - jenis: "huruf"
+    arab: "أَثْ"
+  - jenis: "kata"
+    arab: "أَثْقَالَهَا"
+  - jenis: "kata"
+    arab: "ٱلْكَوْثَرَ"
+  - jenis: "ayat"
+    arab: "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا"
+    rujukan: "99:2"
+    arti: "bumi mengeluarkan isi perutnya,"
+    arti_terjemahan_ai: false

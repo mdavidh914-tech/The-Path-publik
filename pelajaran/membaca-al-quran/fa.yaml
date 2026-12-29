@@ -1,0 +1,78 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 25
+id: "fa"
+judul: "Huruf ف"
+huruf: "ف"
+nama_huruf: "Fa'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الفاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=q4aBMRXCqkU"
+    menit_awal: "0:06"
+    menit_akhir: "2:02"
+  - id: "tsa-dzal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الثاء والذال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8qORFReh9Xk"
+    menit_awal: "0:04"
+    menit_akhir: "2:22"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "48, 51–52, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "q4aBMRXCqkU"
+  menit_awal: "0:06"
+  menit_akhir: "2:02"
+poin:
+  - teks: "Bentuk ف dengan bagian dalam bibir bawah menyentuh ujung dua gigi seri atas. Gunakan sisi dalam bibir, bukan bagian luarnya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ف memiliki hams dan rakhawah: napas serta suara mengalir saat huruf diucapkan. Jangan menambahkan getaran atau bunyi lain."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Baca فَ، فِ، فُ dan أَفْ dengan bibir bawah menyentuh gigi atas. Pertahankan bunyi tipisnya (istifal dan infitah)."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ف dan ث sama-sama memiliki hams, rakhawah, dan dibaca tipis. Bedanya, ف memakai bibir bawah dan gigi atas, sedangkan ث memakai ujung lidah dan ujung gigi atas."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "tsa-dzal"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "فَ"
+  - jenis: "huruf"
+    arab: "فِ"
+  - jenis: "huruf"
+    arab: "فُ"
+  - jenis: "huruf"
+    arab: "أَفْ"
+  - jenis: "kata"
+    arab: "لِإِيلَٰفِ"
+  - jenis: "kata"
+    arab: "فَلْيَنظُرِ"
+  - jenis: "ayat"
+    arab: "لِإِيلَٰفِ قُرَيْشٍ"
+    rujukan: "106:1"
+    arti: "Disebabkan oleh kebiasaan orang-orang Quraisy,"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "فَلْيَنظُرِ ٱلْإِنسَٰنُ مِمَّ خُلِقَ"
+    rujukan: "86:5"
+    arti: "Hendaklah manusia memperhatikan dari apa dia diciptakan."
+    arti_terjemahan_ai: false

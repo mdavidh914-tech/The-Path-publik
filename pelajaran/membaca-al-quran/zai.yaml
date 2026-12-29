@@ -1,0 +1,94 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 21
+id: "zai"
+judul: "Huruf ز"
+huruf: "ز"
+nama_huruf: "Zai"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الزاي - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=68MLdcrYh88"
+    menit_awal: "0:06"
+    menit_akhir: "2:13"
+  - id: "tsa-dzal"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الثاء والذال - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8qORFReh9Xk"
+    menit_awal: "0:04"
+    menit_akhir: "2:22"
+  - id: "zha"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الظاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=DDvJKNQaEAI"
+    menit_awal: "0:06"
+    menit_akhir: "1:46"
+  - id: "sin"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف السين - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=0-TVbZ5zZwE"
+    menit_awal: "0:07"
+    menit_akhir: "1:57"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "53–56, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "68MLdcrYh88"
+  menit_awal: "0:06"
+  menit_akhir: "2:13"
+poin:
+  - teks: "Ucapkan ز dari ujung lidah yang berada dekat bagian bawah permukaan dalam dua gigi seri bawah. Suara melewati celah di antara gigi seri atas dan bawah; lidah tidak diletakkan pada ujung gigi seri atas."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "ز memiliki jahr dan safir: aliran napas tertahan dan terdengar desiran khas. ز juga bersifat rakhawah sehingga suara mengalir; jangan melemahkannya hingga identitas huruf tidak jelas."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan ز dengan ذ: ز memakai ujung lidah dekat gigi seri bawah dan mempunyai safir, sedangkan ذ memakai ujung lidah yang bertemu ujung dua gigi seri atas. Keduanya tipis dan bersifat jahr, tetapi makhrajnya tidak sama."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "tsa-dzal"
+      - "pedoman"
+  - teks: "Bedakan ز dengan ظ: ظ memakai ujung lidah pada ujung gigi seri atas dan dibaca tebal karena isti’la dan itbaq. ز dibaca tipis karena istifal dan infitah; menebalkan ز bukan cara membentuk ظ."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "zha"
+      - "pedoman"
+  - teks: "Bedakan ز dengan س: daerah makhraj dan sifat safirnya sama, tetapi ز bersifat jahr, sedangkan س memiliki hams. Pertahankan bunyi ز yang jelas, bukan desiran س."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "sin"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "زَ"
+  - jenis: "huruf"
+    arab: "زِ"
+  - jenis: "huruf"
+    arab: "زُ"
+  - jenis: "huruf"
+    arab: "أَزْ"
+  - jenis: "kata"
+    arab: "زُلْزِلَتِ"
+  - jenis: "kata"
+    arab: "زِلْزَالَهَا"
+  - jenis: "ayat"
+    arab: "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا"
+    rujukan: "99:1"
+    arti: "Apabila bumi diguncangkan dengan guncangan yang dahsyat,"
+    arti_terjemahan_ai: false

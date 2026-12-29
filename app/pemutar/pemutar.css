@@ -1,0 +1,133 @@
+/* Layar belajar berupa slide setinggi jendela. Semua ukuran mengikuti font-size .pemutar, jadi layar penuh di TV cukup membesarkan satu angka. */
+.pemutar { display: flex; flex-direction: column; gap: var(--space-3); height: min(100svh, 900px); margin-inline: calc(-1 * var(--pinggir)); padding: var(--space-3) var(--space-4) 0; background: var(--color-screen); border-block: 1px solid var(--color-rule); font-size: var(--text-stage); line-height: 1.6; outline: none; }
+.pemutar.penuh { position: fixed; inset: 0; z-index: 10; height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+html:has(.pemutar.penuh) { overflow: hidden; }
+.pemutar h2, .pemutar h3 { margin: 0; }
+:is(.slide-istilah, .tanpa) h3 { font-size: max(var(--text-h3), 1.15em); }
+.pemutar h2 { flex: 1; min-width: 0; font-size: 1.15em; line-height: 1.3; }
+.pemutar bdi[lang="ar"] { font-size: 1.3em; }
+/* Baris Scheherazade lebih tinggi di atas huruf; tanpa ini judul dan teks tombol terdorong turun. */
+.pemutar :is(h2, .tombol) bdi[lang="ar"] { line-height: 0; }
+.pemutar mark { font-size: .8em; }
+.atas, .kaki { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.atas { padding-bottom: var(--space-3); border-bottom: 1px solid var(--color-rule); }
+.atas select { min-width: 0; min-height: 44px; padding-inline: var(--space-2); border: 1px solid var(--color-muted); border-radius: var(--radius-inner); background: var(--color-screen); color: var(--color-ink); font: inherit; font-size: .85em; }
+.pemutar :is(.atas, .kaki) button { padding-inline: var(--space-3); white-space: nowrap; }
+.atas button { font-size: .85em; }
+/* Menempel di bawah jendela, jadi tombolnya terlihat walau pemutar belum tergulir penuh. */
+.kaki { position: sticky; bottom: 0; padding-block: var(--space-3); border-top: 1px solid var(--color-rule); background: var(--color-screen); }
+.nomor-slide { margin: 0; color: var(--color-muted); font-size: .85em; font-variant-numeric: tabular-nums; }
+.isi { display: flex; flex: 1; flex-direction: column; justify-content: safe center; gap: var(--space-3); min-width: 0; min-height: 0; overflow-y: auto; container-type: size; touch-action: pan-y; }
+
+.huruf { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.huruf > div { max-width: 36em; }
+/* Kotaknya pas dengan tinta Scheherazade: 0,8em di atas garis dasar (kaf) dan 0,55em di bawahnya (ha). */
+.raksasa { display: block; padding-bottom: .4em; font-size: var(--text-arab-stage); line-height: .95; }
+.nama { margin: 0; font-size: 2em; }
+.poin { max-width: 36em; margin: 0 auto; font-size: calc(1.125em * max(.85, var(--muat, 1))); line-height: 1.8; overflow-wrap: break-word; text-wrap: balance; }
+.slide-istilah { width: 100%; max-width: 46em; margin: 0 auto; }
+.arti-istilah { margin: var(--space-3) 0 0; padding-top: var(--space-3); border-top: 1px solid var(--color-rule); line-height: 1.5; }
+/* Harakat menjulang 1,34em di atas garis dasar; tanpa jarak atas, baris pertama terpotong tepi slide. */
+.bacaan { margin: 0; padding-block: .15em .3em; font-size: calc(var(--text-arab-reading) * var(--muat, 1)); line-height: 1.8; overflow-wrap: break-word; text-align: center; text-wrap: balance; }
+.ayat { font-size: calc(var(--text-arab-verse) * var(--muat, 1)); }
+.arti { max-width: 36em; margin: 0 auto; color: var(--color-muted); text-align: center; }
+.tanpa { text-align: center; }
+.hitung, .atribusi { margin: 0; }
+.hitung { text-align: center; }
+figcaption, .hitung, .atribusi { color: var(--color-muted); font-size: .8em; }
+
+.video { display: flex; flex-direction: column; align-items: start; gap: var(--space-3); width: 100%; min-width: 0; max-width: min(50em, max(240px, (100cqh - 13em) * 16 / 9)); margin: 0 auto; }
+.video iframe { flex-shrink: 0; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.terjemahan-ucapan { width: 100%; overflow-wrap: anywhere; }
+.terjemahan-ucapan:empty { display: none; }
+.terjemahan-ucapan p { margin: 0; }
+
+.sumber { margin-block: var(--space-5); padding: var(--space-2) var(--space-4); border: 1px solid var(--color-rule); border-radius: var(--radius-outer); overflow-wrap: anywhere; }
+.sumber summary { padding-block: var(--space-3); font-weight: 700; cursor: pointer; }
+.sumber p { margin: 0 0 var(--space-3); }
+
+/* Layar amalan: satu kolom rata kiri supaya instruksi, arti, dan sumber mudah diikuti; Arab rata kanan. */
+.layar-amalan { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; max-width: 46em; margin: 0 auto; }
+.layar-amalan :is(.poin, .hitung) { max-width: none; margin: 0; text-align: left; text-wrap: pretty; }
+.layar-amalan .bacaan { text-align: start; text-wrap: pretty; }
+.judul-langkah { font-size: 1.35em; }
+/* Tegak: teks di atas gambar. Mendatar: gambar besar di kiri, teks di kanan. */
+.slide-gambar { display: flex; flex-direction: column; gap: var(--space-3); }
+.teks-gambar { display: flex; flex-direction: column; gap: var(--space-2); }
+.slide-gambar figure { width: min(100%, 82cqh); margin: 0 auto; }
+.slide-gambar img { display: block; width: 100%; height: auto; border-radius: var(--radius-outer); }
+.keterangan-gambar { margin: 0; font-size: 1.125em; font-weight: 600; }
+.catatan-amalan { margin: 0; }
+
+.dalil { display: flex; flex-direction: column; gap: var(--space-2); }
+.dalil-arti { margin: 0; }
+.dalil-sumber { margin: 0; color: var(--color-muted); font-size: .8em; overflow-wrap: anywhere; }
+
+.daftar-sunah { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.daftar-sunah li { padding-block: var(--space-4); border-top: 1px solid var(--color-rule); }
+.daftar-sunah li:first-child { padding-top: 0; border-top: 0; }
+.daftar-sunah p { margin: var(--space-1) 0 0; }
+
+.tabel-mazhab { width: 100%; border-collapse: collapse; font-size: .85em; }
+.tabel-mazhab thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tabel-mazhab tbody, .tabel-mazhab tr, .tabel-mazhab th, .tabel-mazhab td { display: block; }
+.tabel-mazhab tbody tr { padding-block: var(--space-3); border-top: 1px solid var(--color-rule); }
+.tabel-mazhab tbody th { margin-bottom: var(--space-2); padding: var(--space-2) var(--space-3); background: var(--color-soft); font-weight: 700; text-align: left; }
+.tabel-mazhab tbody td { display: grid; grid-template-columns: 6em minmax(0, 1fr); gap: var(--space-2); padding: var(--space-1) var(--space-3); overflow-wrap: break-word; }
+.tabel-mazhab tbody td::before { content: attr(data-kolom); color: var(--color-muted); font-weight: 700; }
+.catatan-mazhab { margin: 0; padding-left: var(--space-5); }
+.catatan-mazhab li + li { margin-top: var(--space-2); }
+
+.pilihan-latihan { width: 100%; margin: 0; padding: 0; border: 0; }
+.tanya-latihan { width: 100%; margin-bottom: var(--space-4); font-size: 1.25em; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.daftar-opsi { display: flex; flex-direction: column; gap: var(--space-3); }
+.opsi-latihan { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; padding: var(--space-3) var(--space-4); border: 1px solid var(--color-muted); border-radius: var(--radius-inner); cursor: pointer; }
+.opsi-latihan:hover { border-color: var(--color-accent); background: var(--color-soft); }
+.opsi-latihan:has(input:checked) { border-color: var(--color-accent); background: var(--color-soft); font-weight: 600; }
+.opsi-latihan input { flex-shrink: 0; width: 20px; height: 20px; margin: 0; accent-color: var(--color-accent); }
+.umpan-balik { padding: var(--space-4); border: 1px solid var(--color-accent); border-radius: var(--radius-inner); background: var(--color-soft); }
+.umpan-balik.belum-tepat { border-color: var(--color-clay); background: var(--color-clay-soft); }
+.umpan-balik p { margin: var(--space-2) 0 0; }
+.umpan-balik .status-jawaban { display: flex; align-items: center; gap: var(--space-2); margin: 0; color: var(--color-accent); font-weight: 700; }
+.umpan-balik.belum-tepat .status-jawaban { color: var(--color-clay); }
+.ikon-status { flex-shrink: 0; }
+
+@media (min-width: 640px) {
+  .pemutar { margin-inline: 0; padding-inline: clamp(var(--space-6), 3vw, var(--space-10)); border: 1px solid var(--color-rule); border-radius: var(--radius-outer); }
+  .kaki { border-radius: var(--radius-outer); }
+  .huruf { flex-flow: row wrap; gap: var(--space-12); }
+  .huruf > div { flex: 1 1 20rem; }
+  .nama { margin-bottom: var(--space-3); }
+  .poin { font-size: calc(1.4em * max(.85, var(--muat, 1))); }
+  .sumber { padding-inline: var(--space-6); }
+  .tabel-mazhab thead { display: table-header-group; position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .tabel-mazhab tbody { display: table-row-group; }
+  .tabel-mazhab tr { display: table-row; }
+  .tabel-mazhab tbody tr { padding-block: 0; border-top: 0; }
+  .tabel-mazhab thead th, .tabel-mazhab tbody th, .tabel-mazhab tbody td { display: table-cell; padding: var(--space-3); border-bottom: 1px solid var(--color-rule); text-align: left; vertical-align: top; }
+  .tabel-mazhab thead th { background: var(--color-soft); font-weight: 700; }
+  .tabel-mazhab tbody th { margin-bottom: 0; background: none; }
+  .tabel-mazhab tbody td::before { content: none; }
+}
+@container (min-width: 600px) and (min-aspect-ratio: 5 / 4) {
+  .layar-amalan:has(.slide-gambar) { max-width: none; }
+  .slide-gambar { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: var(--space-8); }
+  .teks-gambar { order: 1; }
+  .slide-gambar figure { width: min(100%, (100cqh - 2.5em) * 1.5); margin: 0; }
+}
+/* Terbaca dari tiga meter: 30px untuk isi, 24px untuk keterangan. */
+@media (min-width: 1000px) {
+  .pemutar.penuh { font-size: var(--text-stage-distance); }
+  .pemutar.penuh :is(mark, .dalil-sumber, .hitung, figcaption) { font-size: var(--text-stage-support); }
+  .pemutar.penuh .video { max-width: max(240px, (100cqh - 13em) * 16 / 9); }
+}
+/* Di HP pemutar mulai di bawah judul halaman; isi rata atas supaya langsung terbaca saat halaman dibuka. */
+@media (max-width: 639px) {
+  .isi { justify-content: flex-start; }
+}
+/* HP yang dimiringkan: bingkai diringkas supaya isi mendapat ruang. */
+@media (max-height: 500px) {
+  .pemutar { gap: var(--space-2); padding-top: var(--space-2); }
+  .atas { padding-bottom: var(--space-2); }
+  .kaki { padding-block: var(--space-2); }
+}

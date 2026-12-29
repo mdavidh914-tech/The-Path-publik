@@ -1,0 +1,69 @@
+jalur: membaca-al-quran
+urutan: 4
+id: ha-tengah
+judul: "Huruf ح"
+huruf: "ح"
+nama_huruf: "Ḥa'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الحاء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=8RC7L5_h278"
+    menit_awal: "0:05"
+    menit_akhir: "1:23"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "58–60"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "8RC7L5_h278"
+  menit_awal: "0:05"
+  menit_akhir: "1:23"
+poin:
+  - teks: "Ucapkan ح dari pertengahan tenggorokan. Huruf ini memiliki hams dan rakhawah: napas serta suara mengalir. Baca tipis sesuai sifat istifal dan infitahnya."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Mulai dengan أَحْ, lalu حَا حُو حِي. Tirukan karakter bunyi ح dari Guru tanpa menekan tenggorokan secara berlebihan."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Bedakan ح, ه, dan خ dari tempat keluarnya: ح dari pertengahan tenggorokan, ه dari pangkal, dan خ dari ujung tenggorokan. خ memiliki isti’la, sedangkan ح dan ه memiliki istifal."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Jaga ح tetap keluar dari pertengahan tenggorokan pada kata Latihan. Jangan menggesernya ke pangkal hingga menjadi ه atau ke ujung hingga menjadi خ."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Baca حَ حِ حُ dan أَحْ, kemudian kata dan ayat Latihan. Bandingkan ح pada أَحَدٌ dengan ه pada هُوَ agar perbedaan tempat keluarnya terdengar."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "حَ"
+  - jenis: "huruf"
+    arab: "حِ"
+  - jenis: "huruf"
+    arab: "حُ"
+  - jenis: "huruf"
+    arab: "أَحْ"
+  - jenis: "huruf"
+    arab: "حَا"
+  - jenis: "huruf"
+    arab: "حُو"
+  - jenis: "huruf"
+    arab: "حِي"
+  - jenis: "kata"
+    arab: "أَحَدٌ"
+  - jenis: "kata"
+    arab: "ٱلرَّحْمَٰنِ"
+  - jenis: "kata"
+    arab: "ٱلرَّحِيمِ"
+  - jenis: "kata"
+    arab: "ٱلْحَمْدُ"
+  - jenis: "ayat"
+    arab: "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+    rujukan: "112:1"
+    arti: "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
+    arti_terjemahan_ai: false

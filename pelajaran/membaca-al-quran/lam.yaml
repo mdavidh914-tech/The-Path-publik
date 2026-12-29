@@ -1,0 +1,74 @@
+jalur: membaca-al-quran
+urutan: 13
+id: lam
+judul: "Huruf ل"
+huruf: "ل"
+nama_huruf: "Lam"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف اللام - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=bNqBT4CIT6I"
+    menit_awal: "0:13"
+    menit_akhir: "2:02"
+  - id: "makhraj"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "25:57"
+    menit_akhir: "27:44"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 56–57, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "bNqBT4CIT6I"
+  menit_awal: "0:13"
+  menit_akhir: "2:02"
+poin:
+  - teks: "Huruf ل keluar dari ujung tepi lidah yang bertemu gusi atas bagian depan, di sisi kiri dan kanan. Sifat huruf ini meliputi jahr, bainiyyah, istifal, infitah, izlaq, dan inhiraf."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Perhatikan bahwa pada ل suara berbelok ke sisi kanan dan kiri ketika bagian depan jalannya tertutup oleh lidah. Inhiraf di sini bukan menggeser lidah atau pipi dengan dibuat-buat."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Bedakan ل dengan ن dan ر: ل memakai ujung tepi lidah; ن memakai ujung lidah serta disertai ghunnah; ر memakai ujung lidah di dekat makhraj ن dan memiliki takrir. Jangan menambahkan dengung ن atau getaran ر pada ل."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Perhatikan bahwa ل pada umumnya dibaca tipis. Dalam bacaan yang sedang dilatih, ل pada lafaz Allah ditebalkan bila didahului fathah atau dammah; jangan menebalkan semua ل."
+    terjemahan_ai: true
+    sumber: ["utama"]
+  - teks: "Baca لَ لِ لُ dan أَلْ, lanjut kata serta ayat. Periksa ل pada setiap kata tanpa mengubahnya menjadi ن atau ر."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "لَ"
+  - jenis: "huruf"
+    arab: "لِ"
+  - jenis: "huruf"
+    arab: "لُ"
+  - jenis: "huruf"
+    arab: "أَلْ"
+  - jenis: "huruf"
+    arab: "لَا"
+  - jenis: "huruf"
+    arab: "لُو"
+  - jenis: "huruf"
+    arab: "لِي"
+  - jenis: "kata"
+    arab: "قُلْ"
+  - jenis: "kata"
+    arab: "لَكَ"
+  - jenis: "kata"
+    arab: "وَلَا"
+  - jenis: "ayat"
+    arab: "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+    rujukan: "112:1"
+    arti: "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa."
+    arti_terjemahan_ai: false

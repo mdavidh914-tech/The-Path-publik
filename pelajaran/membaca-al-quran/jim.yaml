@@ -1,0 +1,74 @@
+jalur: membaca-al-quran
+urutan: 9
+id: jim
+judul: "Huruf ج"
+huruf: "ج"
+nama_huruf: "Jim"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الجيم - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=-T1lUoAC7BE"
+    menit_awal: "0:17"
+    menit_akhir: "2:17"
+  - id: "makhraj"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح كتاب التجويد المصور || الحلقة ( 5 ) || باب مخارج الحروف ـ اللسان ـ || د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=vwaWWcV0Z5M"
+    menit_awal: "7:27"
+    menit_akhir: "9:20"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Tim PDSRW — Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara (2022)"
+    halaman: "48, 54, 57, 61"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "-T1lUoAC7BE"
+  menit_awal: "0:17"
+  menit_akhir: "2:17"
+poin:
+  - teks: "Ucapkan ج dari tengah lidah yang bertemu langit-langit. Huruf ini memiliki jahr, syiddah, istifal, infitah, ismat, dan qalqalah."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Tahan suara ج pada tempat keluarnya yang menutup. Jangan membiarkan bunyinya terus mengalir seperti huruf rakhawah."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Bandingkan ج dengan ش dan ي: ketiganya dari tengah lidah, tetapi ج menahan suara (syiddah), sedangkan ش dan ي mengalirkannya (rakhawah). ش memiliki hams; ج dan ي memiliki jahr."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+  - teks: "Pertahankan ج di tengah lidah dengan penahanan suaranya. Jangan menggesernya ke ujung lidah hingga menyerupai د."
+    terjemahan_ai: true
+    sumber: ["makhraj"]
+  - teks: "Baca جَ جِ جُ dan أَجْ, kemudian kata dan ayat Latihan. Untuk ج sukun, tirukan qalqalah Guru tanpa menambahkan harakat."
+    terjemahan_ai: false
+    sumber: ["pedoman"]
+# Arti dikutip persis dari Kemenag; izin penggunaan publik masih perlu ditinjau.
+latihan:
+  - jenis: "huruf"
+    arab: "جَ"
+  - jenis: "huruf"
+    arab: "جِ"
+  - jenis: "huruf"
+    arab: "جُ"
+  - jenis: "huruf"
+    arab: "أَجْ"
+  - jenis: "huruf"
+    arab: "جَا"
+  - jenis: "huruf"
+    arab: "جُو"
+  - jenis: "huruf"
+    arab: "جِي"
+  - jenis: "kata"
+    arab: "ٱلْجِنَّةِ"
+  - jenis: "kata"
+    arab: "شَرِّ"
+  - jenis: "kata"
+    arab: "يَوْمِ"
+  - jenis: "ayat"
+    arab: "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+    rujukan: "114:6"
+    arti: "dari (golongan) jin dan manusia.”"
+    arti_terjemahan_ai: false

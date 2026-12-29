@@ -1,0 +1,95 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat dipilih penyusun untuk Latihan, bukan klaim semua didemonstrasikan dalam video.
+jalur: "membaca-al-quran"
+urutan: 15
+id: "ra"
+judul: "Huruf ر"
+huruf: "ر"
+nama_huruf: "Ra'"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف الراء - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=lfSnx-3xMv8"
+    menit_awal: "0:06"
+    menit_akhir: "2:18"
+  - id: "lam"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف اللام - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=bNqBT4CIT6I"
+    menit_awal: "0:06"
+    menit_akhir: "1:24"
+  - id: "nun"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "سلسلة الحروف العربية - حرف النون - الشيخ أيمن سويد ."
+    url: "https://www.youtube.com/watch?v=h59PkWYI0bk"
+    menit_awal: "0:05"
+    menit_akhir: "1:48"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an Isyarat bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "48, 56–57, 61–62"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "lfSnx-3xMv8"
+  menit_awal: "0:06"
+  menit_akhir: "2:18"
+poin:
+  - teks: "Ucapkan ر dari ujung lidah dekat bagian punggungnya yang berhadapan dengan langit-langit depan, dekat makhraj ن. Sisi kanan dan kiri daerah ujung lidah menyentuh bagian atas, tetapi di tengah tersisa celah sempit bagi suara."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Sifat tawasut atau bainiyah pada ر berarti suara tidak tertahan penuh dan tidak mengalir sebebas huruf rakhawah. Jangan menutup seluruh celah sampai lidah bergetar berulang-ulang dan terdengar beberapa ر."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Takrir bukan alasan untuk menggulung ر berkali-kali. Hindari getaran yang berlebihan, terutama pada ر bertasydid; Guru perlu mencontohkan batas getaran yang benar."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Bedakan ر dengan ل: ل memakai tepi depan lidah sampai ujungnya; suara menyimpang ke kedua sisi. Pada ر, suara melalui celah sempit di bagian tengah daerah ujung lidah. Jangan mengganti salah satu makhraj dengan yang lain."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "lam"
+      - "pedoman"
+  - teks: "Bedakan ر dengan ن: bagian mulut ن memakai ujung lidah yang menutup daerah makhrajnya dan disertai ghunnah dari khaisyum, yaitu rongga hidung. ر tidak dibentuk dengan ghunnah ن. Mulai perlahan pada huruf berharakat, kemudian kata dan ayat, tanpa menambah pengulangan ر."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "nun"
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "رَ"
+  - jenis: "huruf"
+    arab: "رِ"
+  - jenis: "huruf"
+    arab: "رُ"
+  - jenis: "huruf"
+    arab: "أَرْ"
+  - jenis: "kata"
+    arab: "ٱلرَّحْمَٰنِ"
+  - jenis: "kata"
+    arab: "ٱلرَّحِيمِ"
+  - jenis: "kata"
+    arab: "ٱلصِّرَٰطَ"
+  - jenis: "kata"
+    arab: "شَرِّ"
+  - jenis: "ayat"
+    arab: "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+    rujukan: "1:3"
+    arti: "Yang Maha Pengasih lagi Maha Penyayang,"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "مِن شَرِّ مَا خَلَقَ"
+    rujukan: "113:2"
+    arti: "dari kejahatan (makhluk yang) Dia ciptakan,"
+    arti_terjemahan_ai: false

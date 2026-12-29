@@ -1,0 +1,57 @@
+video: WGU8Sd6vFKg
+potongan:
+  - mulai: 5
+    selesai: 8.505
+    teks: "Hari ini kita membahas huruf ب, salah satu huruf bahasa Arab."
+  - mulai: 9.086
+    selesai: 15.573
+    teks: "Dalam bahasa Arab ada satu huruf ب, diucapkan dengan suara bergetar."
+  - mulai: 15.593
+    selesai: 17.915
+    teks: "بَا بُو بِي"
+  - mulai: 18.015
+    selesai: 25.363
+    teks: "Dalam bahasa lain ada bunyi seperti ب Arab, dan ada pula bunyi yang disertai hembusan napas."
+  - mulai: 25.681
+    selesai: 37.714
+    teks: "Bunyi itu disertai napas. Letakkan tangan di depan mulut dan ucapkan bunyi itu; akan terasa aliran udara, seperti dalam kata Paris."
+  - mulai: 37.734
+    selesai: 45.503
+    teks: "Bunyi itu tidak ada dalam bahasa Arab. Saya mendengar sebagian anak kita mengucapkannya ketika membaca:"
+  - mulai: 45.623
+    selesai: 49.147
+    teks: "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ، بِسْمِ اللهِ"
+    contoh_salah: true
+  - mulai: 49.588
+    selesai: 54.473
+    teks: "Tidak, bukan begitu, anakku."
+  - mulai: 54.942
+    selesai: 59.47
+    teks: "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+    ayat:
+      arab: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      rujukan: "1:1"
+  - mulai: 59.59
+    selesai: 61.754
+    teks: "ب ب ب"
+  - mulai: 61.834
+    selesai: 72.573
+    teks: "Jangan mengucapkannya dengan hembusan seperti bunyi yang tidak ada dalam bahasa Arab."
+    contoh_salah: true
+  - mulai: 72.593
+    selesai: 76.4
+    teks: "Sebagian anak kita mengucapkannya mirip م."
+  - mulai: 76.46
+    selesai: 80.109
+    teks: "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ، بِسْمِ اللهِ"
+    contoh_salah: true
+  - mulai: 80.149
+    selesai: 85.362
+    teks: "Bukan م, melainkan ب: بِسْمِ."
+  - mulai: 85.442
+    selesai: 88.329
+    teks: "Jangan mengucapkan basmalah dengan bunyi itu."
+    contoh_salah: true
+  - mulai: 88.429
+    selesai: 94
+    teks: "Perhatikan rincian sederhana ini. Semoga Allah memberi kita bacaan yang diridai-Nya. Amin."
