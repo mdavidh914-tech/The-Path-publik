@@ -1,0 +1,3 @@
+#!/bin/sh
+# shortcut: memeriksa file di working tree, bukan versi yang di-stage (CI tetap memeriksa isi commit), periksa versi stage kalau commit sebagian file Pelajaran mulai sering.
+exec node scripts/periksa-pelajaran.ts
