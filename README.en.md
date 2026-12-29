@@ -1,0 +1,66 @@
+# The Path
+
+[Bahasa Indonesia](README.md) | English
+
+[![Checks](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml)
+
+Learn to read the Qur'an and pray, one small step at a time. The Path works on a phone, laptop or TV, alone or with others. It is free and needs no account. The lessons are in Indonesian for now, and an English version is planned.
+
+**[Open The Path](https://thepath.davidlab.web.id)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path-publik/issues/new) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
+
+[![The Path home page with three choices: Huruf (letters), Tajwid and Salat (prayer)](docs/gambar/beranda.webp)](https://thepath.davidlab.web.id)
+
+## What you can learn
+
+- **Letters** (28 lessons): where each Arabic letter is pronounced in the mouth or throat, how to read it, a video example and practice.
+- **Prayer** (1 lesson): wudu (washing before prayer) step by step, with the evidence and the differences between the four madhhabs (schools of Islamic law).
+- **Tajwid** (in progress): the rules of recitation, for after you know the letters.
+
+Each lesson is split into short slides. Move between them with the buttons, the arrow keys or a swipe. There is a full-screen mode for TVs and projectors.
+
+<p>
+  <img src="docs/gambar/wudu.webp" align="top" width="68%" alt="Wudu slide on a laptop: wash the hands, three times">
+  <img src="docs/gambar/huruf-hp.webp" align="top" width="27%" alt="First slide of the lesson on the letter ع on a phone">
+</p>
+
+## Where the material comes from
+
+- The letter lessons use videos by Shaykh Dr. Ayman Rushdi Suwayd as reading examples. Every lesson lists its sources, with the video timestamp or book page.
+- Qur'an text is copied from the [Tanzil Project](https://tanzil.net) (Uthmani, [CC BY 3.0](https://tanzil.net/docs/text_license)). `npm run periksa` rejects a verse if even one vowel mark differs from that text.
+- Verse meanings follow the [Indonesian Ministry of Religious Affairs translation](https://quran.kemenag.go.id).
+- Every lesson change is reviewed before it is published.
+
+Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path-publik/issues/new) in English or Indonesian, and mention the lesson and slide number.
+
+## Run it on your computer
+
+You need Node.js 24. There is no database or secret key to set up.
+
+```bash
+git clone https://github.com/mdavidh914-tech/The-Path-publik.git
+cd The-Path-publik
+npm ci
+npm run dev
+```
+
+Then open http://localhost:3000. The site is built with Next.js, and each lesson is one YAML file. The project documents are in Indonesian.
+
+| Folder | Contents |
+| --- | --- |
+| [`pelajaran/`](pelajaran/README.md) | Lessons and the rules for writing them |
+| `app/` | Pages and the slide player |
+| `lib/` | Code that reads and checks the lessons |
+| [`docs/adr/`](docs/adr) | Project decisions and the reasons for them |
+| [`GLOSSARY.md`](GLOSSARY.md) | Meanings of the terms used in the project |
+
+Before you send a change, run `npm run typecheck`, `npm test` and `npm run periksa` (the lesson check).
+
+## Contributing
+
+[The-Path-publik](https://github.com/mdavidh914-tech/The-Path-publik) is an open copy of the development repository. Send corrections and suggestions as an issue or a pull request. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path-publik/security/advisories/new).
+
+## License and credits
+
+There is no license yet. You may read the code, but contact the repository owner before reusing it.
+
+The home page photos are from The Cleveland Museum of Art: a [Kufic Qur'an](https://clevelandart.org/art/1933.493), a [Qur'an from Spain](https://clevelandart.org/art/1933.440) and a [mihrab from Isfahan](https://clevelandart.org/art/1962.23). The wudu illustrations were made with AI.
