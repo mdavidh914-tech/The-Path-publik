@@ -27,8 +27,8 @@ Setiap pelajaran dibagi menjadi slide pendek. Pindah slide dengan tombol, panah 
 
 - Contoh bacaan huruf memakai video Syaikh Dr. Aiman Rusydi Suwaid. Tiap pelajaran mencantumkan sumbernya, dengan menit video atau halaman kitab.
 - Teks ayat disalin dari [Tanzil Project](https://tanzil.net) (Utsmani, [CC BY 3.0](https://tanzil.net/docs/text_license)). `npm run periksa` menolak ayat yang berbeda satu harakat pun dari teks itu.
-- Arti ayat mengikuti [Terjemahan Kemenag](https://quran.kemenag.go.id). Halaman Inggris memakai Saheeh International versi 1.1.2 dari [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh).
-- Sebagian arti hadis berasal dari [HadeethEnc.com](https://hadeethenc.com/id/home).
+- Arti ayat mengikuti [Terjemahan Kemenag](https://quran.kemenag.go.id). Halaman Inggris memakai terjemahan terbitan Noor International Center versi 1.1.2 dari [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh).
+- Sebagian arti hadis berasal dari [HadeethEnc.com](https://hadeethenc.com/id/home) (bahasa Indonesia v1.22.0, bahasa Inggris v1.25.0).
 - Setiap perubahan pelajaran ditinjau sebelum terbit.
 
 Menemukan salah harakat, dalil, atau penjelasan? [Buka issue](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) dan sebutkan pelajaran serta nomor slidenya.

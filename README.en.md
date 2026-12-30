@@ -27,8 +27,8 @@ Each lesson is split into short slides. Move between them with the buttons, the 
 
 - The letter lessons use videos by Shaykh Dr. Ayman Rushdi Suwayd as reading examples. Every lesson lists its sources, with the video timestamp or book page.
 - Qur'an text is copied from the [Tanzil Project](https://tanzil.net) (Uthmani, [CC BY 3.0](https://tanzil.net/docs/text_license)). `npm run periksa` rejects a verse if even one vowel mark differs from that text.
-- Verse meanings in English are Saheeh International, version 1.1.2, from [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh). The Indonesian pages use the [Indonesian Ministry of Religious Affairs translation](https://quran.kemenag.go.id).
-- Hadith translations come from [HadeethEnc.com](https://hadeethenc.com/en/home) or are our own. Ours are marked "Our translation".
+- Verse meanings in English are published by Noor International Center, version 1.1.2, from [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh). The Indonesian pages use the [Indonesian Ministry of Religious Affairs translation](https://quran.kemenag.go.id).
+- Hadith translations come from [HadeethEnc.com](https://hadeethenc.com/en/home) (English v1.25.0, Indonesian v1.22.0) or are our own. Ours are marked "Our translation".
 - Every lesson change is reviewed before it is published.
 
 Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) in English or Indonesian, and mention the lesson and slide number.

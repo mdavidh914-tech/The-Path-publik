@@ -30,7 +30,7 @@ pembuka:
   - jenis: hadis
     arab: لَا يَقْبَلُ اللهُ صَلَاةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ
     arti: Allah tidak akan menerima salat salah seorang kalian jika berhadas hingga ia berwudu.
-    sumber: HR. Bukhari dan Muslim. HadeethEnc 3534
+    sumber: HR. Bukhari dan Muslim. HadeethEnc.com 3534
     url: https://hadeethenc.com/id/browse/hadith/3534
 langkah:
 - judul: Niat dan basmalah
@@ -40,14 +40,14 @@ langkah:
   - jenis: hadis
     arab: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى
     arti: Sesungguhnya semua amalan itu tergantung niat-niatnya dan sesungguhnya bagi setiap orang (balasan dari) apa yang diniatkannya.
-    sumber: 'HR. Bukhari no. 1. Arti: HadeethEnc 4560'
+    sumber: 'HR. Bukhari no. 1. Arti: HadeethEnc.com 4560'
     url: https://sunnah.com/bukhari:1
 - judul: Basuh telapak tangan
   teks: Basuh kedua telapak tangan sampai pergelangan, tiga kali. Ratakan juga ke sela jari.
   gambar:
   - berkas: /gambar/wudu/2.webp
     alt: Dua telapak tangan saling menggosok di bawah air keran, dengan garis batas di pergelangan.
-  catatan: Kalau baru bangun tidur, basuh tangan tiga kali dulu sebelum mencelupkannya ke wadah air (HR. Bukhari dan Muslim; “tiga kali” ada di riwayat Muslim. HadeethEnc 3033).
+  catatan: Kalau baru bangun tidur, basuh tangan tiga kali dulu sebelum mencelupkannya ke wadah air (HR. Bukhari dan Muslim; “tiga kali” ada di riwayat Muslim. HadeethEnc.com 3033).
 - judul: Berkumur dan bersihkan hidung
   teks: Berkumur, hirup air ke hidung, lalu keluarkan dengan tangan kiri. Lakukan tiga kali.
   gambar:
@@ -65,7 +65,7 @@ langkah:
   - jenis: hadis
     arab: أَسْبِغِ الْوُضُوءَ، وَخَلِّلْ بَيْنَ الْأَصَابِعِ، وَبَالِغْ فِي الِاسْتِنْشَاقِ إِلَّا أَنْ تَكُونَ صَائِمًا
     arti: Sempurnakanlah wudu dan sela-selalah antara jari-jemari, serta tariklah air dengan kuat saat istinsyaq (menghirup air ke dalam hidung) kecuali jika engkau sedang puasa!
-    sumber: HR. Abu Daud, Tirmizi, Nasai, dan Ibnu Majah; sahih menurut HadeethEnc 8378
+    sumber: HR. Abu Daud, Tirmizi, Nasai, dan Ibnu Majah; sahih menurut HadeethEnc.com 8378
     url: https://hadeethenc.com/id/browse/hadith/8378
 - judul: Basuh wajah
   teks: Basuh dari batas tumbuh rambut sampai dagu, dan dari telinga ke telinga, tiga kali. Kalau berjenggot, basuh juga jenggotnya.
@@ -85,7 +85,7 @@ langkah:
   - berkas: /gambar/wudu/5b.webp
     alt: Tangan kiri menggosok siku kanan, dengan panah dari ujung jari ke siku.
     keterangan: Gosok sampai siku
-  catatan: Disunahkan mendahulukan yang kanan (HR. Abu Daud dan lainnya, HadeethEnc 3356).
+  catatan: Disunahkan mendahulukan yang kanan (HR. Abu Daud dan lainnya, HadeethEnc.com 3356).
 - judul: Usap kepala dan telinga
   teks: 'Basahi tangan dengan air baru, lalu usap kepala dari depan ke tengkuk dan kembali ke depan, satu kali. Setelah itu usap telinga: telunjuk di bagian dalam, ibu jari di bagian luar.'
   gambar:
@@ -102,7 +102,7 @@ langkah:
     alt: Ibu jari mengusap bagian belakang daun telinga.
     keterangan: Ibu jari di bagian luar
   catatan: |-
-    Air baru, bukan sisa air dari membasuh tangan: HR. Muslim no. 236. Mengusap satu kali: HR. Bukhari dan Muslim, HadeethEnc 3444.
+    Air baru, bukan sisa air dari membasuh tangan: HR. Muslim no. 236. Mengusap satu kali: HR. Bukhari dan Muslim, HadeethEnc.com 3444.
     Rambut panjang: mazhab Maliki mewajibkan mengusap sampai ujungnya, sedangkan mazhab Hanbali cukup yang di batas kepala, tidak termasuk yang turun ke leher atau bahu (Al-Jaziri, hlm. 55 dan 58).
   dalil:
   - jenis: hadis
@@ -124,16 +124,16 @@ langkah:
   - jenis: hadis
     arab: وَيْلٌ لِلْأَعْقَابِ مِنَ النَّارِ أَسْبِغُوا الْوُضُوءَ
     arti: Celakalah dalam neraka bagi tumit-tumit (yang tidak terkena air wudu). Sempurnakanlah wudu kalian.
-    sumber: HR. Bukhari dan Muslim; lafaz lengkapnya di riwayat Muslim. HadeethEnc 66392
+    sumber: HR. Bukhari dan Muslim; lafaz lengkapnya di riwayat Muslim. HadeethEnc.com 66392
     url: https://hadeethenc.com/id/browse/hadith/66392
   - jenis: hadis
     arab: ارْجِعْ فَأَحْسِنْ وُضُوءَكَ
     arti: Kembalilah dan perbaikilah wudumu.
-    sumber: Sabda Nabi ﷺ kepada orang yang menyisakan bagian seukuran kuku di kakinya. HR. Muslim no. 243. HadeethEnc 8386
+    sumber: Sabda Nabi ﷺ kepada orang yang menyisakan bagian seukuran kuku di kakinya. HR. Muslim no. 243. HadeethEnc.com 8386
     url: https://hadeethenc.com/id/browse/hadith/8386
 - judul: Baca doa sesudah wudu
   teks: Setelah selesai, baca syahadat ini. Orang yang menyempurnakan wudu lalu membacanya dibukakan delapan pintu surga, dan boleh masuk dari pintu mana saja.
-  catatan: Setelah itu disunahkan salat dua rakaat dengan khusyuk (HR. Bukhari dan Muslim, HadeethEnc 3313; HR. Muslim, HadeethEnc 8388).
+  catatan: Setelah itu disunahkan salat dua rakaat dengan khusyuk (HR. Bukhari dan Muslim, HadeethEnc.com 3313; HR. Muslim, HadeethEnc.com 8388).
   dalil:
   - jenis: hadis
     arab: أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
@@ -141,17 +141,17 @@ langkah:
     sumber: HR. Muslim no. 234; lafaz ini di riwayat kedua, delapan pintu surga di riwayat pertama
     url: https://sunnah.com/muslim:234b
 urutan_langkah:
-  teks: Urutan ini mengikuti wudu Utsman bin Affan, yang berkata, “Aku melihat Nabi ﷺ berwudu seperti wuduku ini.” Membasuh satu kali sudah cukup asalkan rata, karena Nabi ﷺ juga pernah membasuh tiap anggota wudu satu kali saja (HR. Bukhari, HadeethEnc 65081). Basuhan kedua dan ketiga sunah.
+  teks: Urutan ini mengikuti wudu Utsman bin Affan, yang berkata, “Aku melihat Nabi ﷺ berwudu seperti wuduku ini.” Membasuh satu kali sudah cukup asalkan rata, karena Nabi ﷺ juga pernah membasuh tiap anggota wudu satu kali saja (HR. Bukhari, HadeethEnc.com 65081). Basuhan kedua dan ketiga sunah.
   dalil:
   - jenis: hadis
     arab: دَعَا بِوَضُوءٍ، فَأَفْرَغَ عَلَى يَدَيْهِ مِنْ إِنَائِهِ، فَغَسَلَهُمَا ثَلَاثَ مَرَّاتٍ، ثُمَّ أَدْخَلَ يَمِينَهُ فِي الْوَضُوءِ، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ وَاسْتَنْثَرَ، ثُمَّ غَسَلَ وَجْهَهُ ثَلَاثًا، وَيَدَيْهِ إِلَى الْمِرْفَقَيْنِ ثَلَاثًا، ثُمَّ مَسَحَ بِرَأْسِهِ، ثُمَّ غَسَلَ كُلَّ رِجْلٍ ثَلَاثًا
-    arti: Utsman meminta air untuk wudu. Lantas ia menuangkan air dari wadahnya ke kedua tangannya lalu membasuhnya tiga kali, lalu memasukkan tangan kanannya ke air wudu kemudian berkumur-kumur, memasukkan air ke hidung dan mengeluarkannya. Setelah itu, ia membasuh wajahnya tiga kali dan kedua tangannya sampai siku tiga kali. Lalu ia mengusap kepalanya, kemudian membasuh masing-masing kaki tiga kali.
-    sumber: HR. Bukhari dan Muslim. HadeethEnc 3313
+    arti: "[Utsman] meminta air untuk wudu. Lantas ia menuangkan air dari wadahnya ke kedua tangannya lalu membasuhnya tiga kali, lalu memasukkan tangan kanannya ke air wudu kemudian berkumur-kumur, memasukkan air ke hidung dan mengeluarkannya. Setelah itu, ia membasuh wajahnya tiga kali dan kedua tangannya sampai siku tiga kali. Lalu ia mengusap kepalanya, kemudian membasuh masing-masing kaki tiga kali."
+    sumber: HR. Bukhari dan Muslim. HadeethEnc.com 3313 (potongan)
     url: https://hadeethenc.com/id/browse/hadith/3313
 sunah:
 - judul: Bersiwak
   teks: Siwak adalah kayu kecil untuk membersihkan gigi. Nabi ﷺ bersabda bahwa beliau akan memerintahkannya setiap kali berwudu, seandainya tidak memberatkan umat.
-  sumber: HR. Nasai, Ahmad, dan Malik; sahih menurut HadeethEnc 8374
+  sumber: HR. Nasai, Ahmad, dan Malik; sahih menurut HadeethEnc.com 8374
   url: https://hadeethenc.com/id/browse/hadith/8374
 - judul: Menyela jenggot
   teks: Kalau jenggotnya tebal, ambil air dengan telapak tangan, masukkan dari bawah dagu, lalu sela jenggotnya.
@@ -163,7 +163,7 @@ sunah:
   url: https://sunnah.com/abudawud:148
 - judul: Menghemat air
   teks: Nabi ﷺ berwudu dengan satu mud air, takaran yang kira-kira sepenuh dua telapak tangan.
-  sumber: HR. Bukhari dan Muslim. HadeethEnc 8387
+  sumber: HR. Bukhari dan Muslim. HadeethEnc.com 8387
   url: https://hadeethenc.com/id/browse/hadith/8387
 mazhab:
   pengantar: 'Empat mazhab sepakat pada empat hal yang disebut di ayat: membasuh wajah, membasuh tangan sampai siku, mengusap kepala, dan membasuh kaki sampai mata kaki. Rinciannya dan beberapa bagian lain diperselisihkan.'
@@ -219,7 +219,7 @@ mazhab:
   catatan:
   - Tabel ini ringkasan. Tiap mazhab masih punya rincian, misalnya soal jenggot, bagian bawah dagu, dan rambut panjang di langkah 4 dan 6. Untuk keadaan khusus, tanyakan kepada guru.
   - Jeda disebut lama kalau anggota wudu sebelumnya sudah kering dalam cuaca biasa (hlm. 56).
-  - 'Tentang basmalah: ada hadis “tidak ada wudu bagi orang yang tidak menyebut nama Allah”. HadeethEnc 8384 menilai riwayat Abu Hurairah sahih. Menurut IslamQA 21241, Imam Ahmad, Al-Baihaqi, dan An-Nawawi menilai hadis dengan isi ini lemah. IslamQA menyarankan basmalah tetap dibaca demi kehati-hatian.'
+  - 'Tentang basmalah: ada hadis “tidak ada wudu bagi orang yang tidak menyebut nama Allah”. HadeethEnc.com 8384 menilai riwayat Abu Hurairah sahih. Menurut IslamQA 21241, Imam Ahmad, Al-Baihaqi, dan An-Nawawi menilai hadis dengan isi ini lemah. IslamQA menyarankan basmalah tetap dibaca demi kehati-hatian.'
   sumber: Abdurrahman Al-Jaziri, Al-Fiqh ‘ala al-Madzahib al-Arba‘ah, jilid 1, kecuali yang disebut lain.
 latihan:
 - tanya: Setelah membasuh wajah, apa langkah berikutnya?

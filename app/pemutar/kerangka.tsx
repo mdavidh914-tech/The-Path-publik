@@ -163,7 +163,7 @@ export function KerangkaPemutar({ bahasa, judul, bagian, posisi, terakhir, pinda
       </details>
       <p className="atribusi">{t("Teks ayat", "Qur'an text")}: <a href="https://tanzil.net" target="_blank" rel="noreferrer">Tanzil Project</a>, {t("Utsmani", "Uthmani")}, <a href="https://tanzil.net/docs/text_license" target="_blank" rel="noreferrer">CC BY 3.0</a>. {t(
         <>Disalin tanpa perubahan. Arti ayat mengikuti <a href="https://quran.kemenag.go.id" target="_blank" rel="noreferrer">Terjemahan Kemenag</a>.</>,
-        <>Copied without changes. Verse translations: Saheeh International, version 1.1.2, from <a href="https://quranenc.com/en/browse/english_saheeh" target="_blank" rel="noreferrer">QuranEnc.com</a>.</>,
+        <>Copied without changes. Verse translations: Noor International Center, version 1.1.2, from <a href="https://quranenc.com/en/browse/english_saheeh" target="_blank" rel="noreferrer">QuranEnc.com</a>.</>,
       )}</p>
     </>
   );
