@@ -8,7 +8,7 @@ Learn to read the Qur'an and pray, one small step at a time. The Path works on a
 
 **[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
 
-[![The Path home page with three choices: Huruf (letters), Tajwid and Salat (prayer)](docs/gambar/beranda.webp)](https://thepath.davidlab.web.id)
+[![The Path home page with three choices: Letters, Tajwid and Prayer](docs/gambar/beranda-en.webp)](https://thepath.davidlab.web.id/en)
 
 ## What you can learn
 
@@ -19,8 +19,8 @@ Learn to read the Qur'an and pray, one small step at a time. The Path works on a
 Each lesson is split into short slides. Move between them with the buttons, the arrow keys or a swipe. There is a full-screen mode for TVs and projectors.
 
 <p>
-  <img src="docs/gambar/wudu.webp" align="top" width="68%" alt="Wudu slide on a laptop: wash the hands, three times">
-  <img src="docs/gambar/huruf-hp.webp" align="top" width="27%" alt="First slide of the lesson on the letter ع on a phone">
+  <img src="docs/gambar/wudu-en.webp" align="top" width="68%" alt="Wudu slide on a laptop: wash the hands, three times">
+  <img src="docs/gambar/huruf-hp-en.webp" align="top" width="27%" alt="First slide of the lesson on the letter ع on a phone">
 </p>
 
 ## Where the material comes from
