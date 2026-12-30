@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { potonganUntukWaktu, type TerjemahanUcapan, type RentangVideo } from "../../lib/terjemahan-ucapan.ts";
+import { pilih, type Bahasa } from "../../lib/bahasa.ts";
 import { TeksCampur } from "../teks-campur.tsx";
 
 type PemutarYouTube = { getIframe(): HTMLIFrameElement; getCurrentTime(): number; getPlayerState(): number; destroy(): void };
@@ -20,14 +21,14 @@ function muatAPI() {
   });
 }
 
-export function PanelUcapan({ terjemahan, waktu, rentang }: { terjemahan: TerjemahanUcapan; waktu: number; rentang: RentangVideo }) {
+export function PanelUcapan({ bahasa = "id", terjemahan, waktu, rentang }: { bahasa?: Bahasa; terjemahan: TerjemahanUcapan; waktu: number; rentang: RentangVideo }) {
   const potongan = potonganUntukWaktu(terjemahan, waktu, rentang);
   return <div className="terjemahan-ucapan" aria-live="polite" aria-atomic="true">
-    {potongan && <>{potongan.ayat && <p><bdi lang="ar" dir="rtl">{potongan.ayat.arab}</bdi></p>}<p><TeksCampur teks={potongan.teks} /></p>{potongan.contoh_salah && <mark>contoh salah</mark>}</>}
+    {potongan && <>{potongan.ayat && <p><bdi lang="ar" dir="rtl">{potongan.ayat.arab}</bdi></p>}<p><TeksCampur teks={potongan.teks} /></p>{potongan.contoh_salah && <mark>{pilih(bahasa)("contoh salah", "wrong example")}</mark>}</>}
   </div>;
 }
 
-export function Video({ id, judul, rentang, ulangan, terjemahan }: { id: string; judul: string; rentang: RentangVideo; ulangan: number; terjemahan?: TerjemahanUcapan }) {
+export function Video({ bahasa, id, judul, rentang, ulangan, terjemahan }: { bahasa: Bahasa; id: string; judul: string; rentang: RentangVideo; ulangan: number; terjemahan?: TerjemahanUcapan }) {
   const iframe = useRef<HTMLIFrameElement>(null);
   const [waktu, setWaktu] = useState(Number.NaN);
   useEffect(() => {
@@ -58,6 +59,6 @@ export function Video({ id, judul, rentang, ulangan, terjemahan }: { id: string;
   return <>
     <iframe ref={iframe} title={`Video ${judul}`} referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture"
       src={`https://www.youtube.com/embed/${encodeURIComponent(id)}?start=${rentang.mulai}&end=${rentang.selesai}&rel=0&playsinline=1&enablejsapi=1&fs=0${ulangan > 0 ? "&autoplay=1" : ""}`} />
-    {terjemahan && <PanelUcapan terjemahan={terjemahan} waktu={waktu} rentang={rentang} />}
+    {terjemahan && <PanelUcapan bahasa={bahasa} terjemahan={terjemahan} waktu={waktu} rentang={rentang} />}
   </>;
 }

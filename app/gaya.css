@@ -27,9 +27,11 @@ a:active, button:active { text-decoration: underline; }
 .kepala-situs { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-3); padding: var(--space-2) var(--pinggir); background: var(--color-screen); border-bottom: 1px solid var(--color-rule); }
 .merek { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-xl); font-weight: 600; line-height: 1; text-decoration: none; }
 .lambang { width: 1.24em; padding-block: .27em .17em; border: 1px solid var(--color-rule); border-radius: var(--radius-outer); font: 400 1.55em/.96 var(--font-arab); text-align: center; }
-.kepala-situs nav { display: flex; gap: var(--space-5); }
+.kepala-situs nav { display: flex; gap: var(--space-5); margin-left: auto; }
 .kepala-situs nav a { padding-block: var(--space-3); border-bottom: 2px solid transparent; color: var(--color-muted); font-size: var(--text-sm); text-decoration: none; }
 .kepala-situs nav a:hover { border-color: var(--color-rule); color: var(--color-accent); }
+.alih-bahasa { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-size: var(--text-sm); }
+.alih-bahasa .panjang { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .kepala-situs nav a[aria-current] { border-color: var(--color-accent); color: var(--color-ink); font-weight: 700; }
 
 .kaki-situs { display: grid; gap: var(--space-8); padding: var(--space-10) var(--pinggir); background: var(--color-ink); color: var(--color-rule); line-height: 1.5; }
@@ -93,7 +95,9 @@ a:active, button:active { text-decoration: underline; }
 
 @media (min-width: 640px) {
   .kaki-situs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .kepala-situs nav a { font-size: var(--text-base); }
+  .kepala-situs nav a, .alih-bahasa { font-size: var(--text-base); }
+  .alih-bahasa .pendek { display: none; }
+  .alih-bahasa .panjang { position: static; width: auto; height: auto; clip-path: none; }
   .halaman-isi { padding-block: var(--space-9) var(--space-14); }
   .panel { padding: var(--space-6); }
   .kepala-unit { padding: var(--space-4) var(--space-6); }

@@ -7,11 +7,9 @@ import "./gaya.css";
 const atkinson = Atkinson_Hyperlegible_Next({ subsets: ["latin"], variable: "--font-atkinson" });
 const scheherazade = Scheherazade_New({ weight: "400", subsets: ["arabic"], variable: "--font-scheherazade" });
 
-export const metadata = { title: "The Path" };
-
-export default function TataLetak({ children }: { children: ReactNode }) {
+export function Dokumen({ bahasa, children }: { bahasa: string; children: ReactNode }) {
   return (
-    <html lang="id" className={`${atkinson.variable} ${scheherazade.variable}`}>
+    <html lang={bahasa} className={`${atkinson.variable} ${scheherazade.variable}`}>
       <body>{children}</body>
     </html>
   );

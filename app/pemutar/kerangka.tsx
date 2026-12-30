@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
+import { pilih, type Bahasa } from "../../lib/bahasa.ts";
 import { TeksCampur } from "../teks-campur.tsx";
 import "./pemutar.css";
 
@@ -17,6 +18,7 @@ export type SumberPemutar = {
 };
 
 type Props = {
+  bahasa: Bahasa;
   judul: string;
   bagian: { nama: string; mulai: number }[]; // mulai: nomor slide pertamanya
   posisi: number;
@@ -30,7 +32,8 @@ export const daftarBagian = (slide: { bagian: string }[]) => slide.flatMap((s, m
 
 const ARAH: Record<string, number> = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 };
 
-export function KerangkaPemutar({ judul, bagian, posisi, terakhir, pindah, sumber, children }: Props) {
+export function KerangkaPemutar({ bahasa, judul, bagian, posisi, terakhir, pindah, sumber, children }: Props) {
+  const t = pilih(bahasa);
   const [penuh, setPenuh] = useState(false);
   const layar = useRef<HTMLDivElement>(null);
   const isi = useRef<HTMLDivElement>(null);
@@ -74,9 +77,16 @@ export function KerangkaPemutar({ judul, bagian, posisi, terakhir, pindah, sumbe
     };
   }, []);
 
+  // Nomor slide ada di alamat (#5), supaya ganti bahasa tetap di slide yang sama.
+  useEffect(() => {
+    const nomor = Number(location.hash.slice(1));
+    if (Number.isInteger(nomor) && nomor > 1 && nomor <= terakhir + 1) pindah(nomor - 1);
+  }, []);
+
   useEffect(() => {
     if (posisiLama.current === posisi) return;
     posisiLama.current = posisi;
+    history.replaceState(history.state, "", `#${posisi + 1}`);
     isi.current!.scrollTop = 0;
     const kotak = layar.current!.getBoundingClientRect();
     if (kotak.top < 0 || kotak.bottom > innerHeight) layar.current!.scrollIntoView();
@@ -113,17 +123,17 @@ export function KerangkaPemutar({ judul, bagian, posisi, terakhir, pindah, sumbe
 
   return (
     <>
-      <div className={penuh ? "pemutar penuh" : "pemutar"} ref={layar} tabIndex={-1} role="group" aria-label="Pemutar pelajaran"
+      <div className={penuh ? "pemutar penuh" : "pemutar"} ref={layar} tabIndex={-1} role="group" aria-label={t("Pemutar pelajaran", "Lesson player")}
         // Setelah video diklik, tombol remote masuk ke YouTube; ambil lagi begitu tetikus keluar dari video.
         onPointerMove={() => { if (document.activeElement?.tagName === "IFRAME") layar.current?.focus(); }}>
         <header className="atas">
           <h2><TeksCampur teks={judul} /></h2>
-          <select aria-label="Pindah ke bagian" value={aktif} onChange={(e) => { pindah(bagian[+e.target.value].mulai); if (penuh) layar.current?.focus(); }}>
+          <select aria-label={t("Pindah ke bagian", "Go to section")} value={aktif} onChange={(e) => { pindah(bagian[+e.target.value].mulai); if (penuh) layar.current?.focus(); }}>
             {bagian.map((b, i) => <option key={b.nama} value={i}>{b.nama}</option>)}
           </select>
-          <button className="sek" onClick={layarPenuh}>{penuh ? "Keluar" : "Layar penuh"}</button>
+          <button className="sek" onClick={layarPenuh}>{penuh ? t("Keluar", "Exit") : t("Layar penuh", "Full screen")}</button>
         </header>
-        <div className="isi" ref={isi} tabIndex={0} role="region" aria-label="Isi slide" aria-live="polite"
+        <div className="isi" ref={isi} tabIndex={0} role="region" aria-label={t("Isi slide", "Slide content")} aria-live="polite"
           onTouchStart={(e) => { sentuh.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }}
           onTouchEnd={(e) => {
             if (!sentuh.current || (e.target as HTMLElement).closest("button, a, input, iframe")) return;
@@ -135,23 +145,26 @@ export function KerangkaPemutar({ judul, bagian, posisi, terakhir, pindah, sumbe
           {children}
         </div>
         <footer className="kaki">
-          <button className="sek" onClick={mundur} disabled={posisi === 0}>Sebelumnya</button>
+          <button className="sek" onClick={mundur} disabled={posisi === 0}>{t("Sebelumnya", "Previous")}</button>
           <p className="nomor-slide">{posisi + 1}/{terakhir + 1}</p>
-          <button onClick={maju} disabled={posisi === terakhir}>Berikutnya</button>
+          <button onClick={maju} disabled={posisi === terakhir}>{t("Berikutnya", "Next")}</button>
         </footer>
       </div>
       <details className="sumber">
-        <summary>Sumber pelajaran</summary>
+        <summary>{t("Sumber pelajaran", "Lesson sources")}</summary>
         <ul>
           {sumber.map((s) => (
             <li key={s.id}>
               {s.url ? <a href={s.url} target="_blank" rel="noreferrer"><TeksCampur teks={s.judul} /></a> : <TeksCampur teks={s.judul} />}
-              <p>{s.ustadz}{s.menit_awal && `, menit ${s.menit_awal} sampai ${s.menit_akhir}`}{s.halaman && `, halaman ${s.halaman}`}{s.keterangan && `, ${s.keterangan}`}</p>
+              <p>{s.ustadz}{s.menit_awal && t(`, menit ${s.menit_awal} sampai ${s.menit_akhir}`, `, ${s.menit_awal} to ${s.menit_akhir}`)}{s.halaman && `, ${t("halaman", /^\d+$/.test(String(s.halaman)) ? "page" : "pages")} ${s.halaman}`}{s.keterangan && `, ${s.keterangan}`}</p>
             </li>
           ))}
         </ul>
       </details>
-      <p className="atribusi">Teks ayat: <a href="https://tanzil.net" target="_blank" rel="noreferrer">Tanzil Project</a>, Utsmani, <a href="https://tanzil.net/docs/text_license" target="_blank" rel="noreferrer">CC BY 3.0</a>. Disalin tanpa perubahan. Arti ayat mengikuti <a href="https://quran.kemenag.go.id" target="_blank" rel="noreferrer">Terjemahan Kemenag</a>.</p>
+      <p className="atribusi">{t("Teks ayat", "Qur'an text")}: <a href="https://tanzil.net" target="_blank" rel="noreferrer">Tanzil Project</a>, {t("Utsmani", "Uthmani")}, <a href="https://tanzil.net/docs/text_license" target="_blank" rel="noreferrer">CC BY 3.0</a>. {t(
+        <>Disalin tanpa perubahan. Arti ayat mengikuti <a href="https://quran.kemenag.go.id" target="_blank" rel="noreferrer">Terjemahan Kemenag</a>.</>,
+        <>Copied without changes. Verse translations: Saheeh International, version 1.1.2, from <a href="https://quranenc.com/en/browse/english_saheeh" target="_blank" rel="noreferrer">QuranEnc.com</a>.</>,
+      )}</p>
     </>
   );
 }
