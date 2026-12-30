@@ -328,6 +328,7 @@ Pakai kelas dan komponen yang ada sebelum membuat yang baru.
 | Kerangka halaman | `app/bingkai.tsx` | Dipakai semua halaman. Kepala: merek ke beranda dan menu yang hanya memuat pelajaran yang sudah bisa dibuka, satu baris. Kaki: penjelasan singkat dan sumber isi situs |
 | Tombol utama | `.tombol`, `button` | Satu per layar, tinggi minimal 44px |
 | Tombol kedua | `button.sek` | Transparan, teks `accent`, garis `muted` |
+| Alih bahasa | `app/alih-bahasa.tsx` | Satu tautan di kanan atas ke halaman dan slide yang sama. EN/ID di HP, English/Indonesia mulai 768px. Tanpa bendera, tidak ada di layar penuh |
 | Panel Unit | `.unit`, `.kepala-unit` | Nomor, nama, dan jumlah huruf di kepala; daftarnya di bawah |
 | Ubin huruf | `.ubin-huruf` | Kotak dalam panel Unit yang dibatasi garis. Seluruhnya bisa ditekan, huruf di atas nama |
 | Pilihan di beranda | `.pilihan` | Huruf, Tajwid, Salat setara. Kartu yang bisa dibuka bergaris `accent` dan judulnya tautan; sisanya bertulis "Sedang disusun" |
