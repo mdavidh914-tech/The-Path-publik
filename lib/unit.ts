@@ -1,10 +1,13 @@
-// Pembagian mengikuti tempat keluar huruf di poin tiap Pelajaran; `sampai` adalah urutan huruf terakhirnya.
+export const JUMLAH_HURUF = 28;
+
+// Unit 1 sampai 5 mengikuti tempat keluar huruf di poin tiap Pelajaran, Unit sesudahnya mengikuti tahap membaca; `sampai` adalah urutan Pelajaran terakhirnya.
 export const unitHuruf = [
   { nama: "Tenggorokan", inggris: "Throat", sampai: 6 },
   { nama: "Pangkal dan tengah lidah", inggris: "Back and middle of the tongue", sampai: 11 },
   { nama: "Tepi dan ujung lidah", inggris: "Sides and tip of the tongue", sampai: 15 },
   { nama: "Ujung lidah dan gigi seri", inggris: "Tip of the tongue and front teeth", sampai: 24 },
   { nama: "Bibir", inggris: "Lips", sampai: 28 },
+  { nama: "Harakat", inggris: "Vowel marks", sampai: 32 },
 ];
 
 /** Unit yang belum punya Pelajaran tidak ikut; nomornya tetap. */

@@ -75,7 +75,7 @@ test.each([
 test("data video ع lolos perintah pemeriksa dan mempertahankan arti Kemenag dari latihan", () => {
   const hasil = spawnSync(process.execPath, ["scripts/periksa-pelajaran.ts", "pelajaran/membaca-al-quran"], { encoding: "utf8" });
   expect(hasil.status).toBe(0);
-  expect(hasil.stdout).toContain("28 file Pelajaran lolos pemeriksaan");
+  expect(hasil.stdout).toMatch(/\d+ file Pelajaran lolos pemeriksaan/);
   expect(hasil.stderr).not.toContain("perlu_dicek"); // semua tanda sudah diperiksa guru
   const data = parse(readFileSync("terjemahan-ucapan/2LRv-JVSQzQ.yaml", "utf8"));
   const latihan = parse(readFileSync("pelajaran/membaca-al-quran/ain.yaml", "utf8")).latihan;

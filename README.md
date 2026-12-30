@@ -13,6 +13,7 @@ Tempat belajar membaca Al-Quran dan salat dalam bahasa Indonesia dan Inggris, se
 ## Yang bisa dipelajari
 
 - **Huruf** (28 pelajaran): tempat keluar tiap huruf hijaiyah, cara membacanya, contoh video, dan latihan.
+- **Harakat** (1 pelajaran): membaca fathah, kasrah, dan dammah dengan bunyi yang tepat.
 - **Salat** (1 pelajaran): wudu langkah demi langkah, lengkap dengan dalil dan perbedaan empat mazhab.
 - **Tajwid** (sedang disusun): aturan membaca, setelah mengenal huruf.
 

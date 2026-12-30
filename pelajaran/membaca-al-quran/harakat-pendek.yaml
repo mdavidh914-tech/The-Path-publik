@@ -1,0 +1,80 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat Latihan sengaja hanya memakai fathah, kasrah, dan dammah, karena tanda lain belum diajarkan.
+# Pembanding bunyi e dan o dalam bahasa Indonesia ditulis penyusun; di video pengajar memperagakannya langsung.
+jalur: "membaca-al-quran"
+urutan: 29
+id: "harakat-pendek"
+judul: "Fathah, kasrah, dan dammah"
+huruf: "بَ بِ بُ"
+nama_huruf: "Harakat pendek"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "برنامج دقائق في التجويد - الحلقة 20 - إتمام الحركات - د. أيمن سويد"
+    url: "https://www.youtube.com/watch?v=jm_BpZIDyMM"
+    menit_awal: "0:43"
+    menit_akhir: "3:32"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "62"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+video:
+  id: "jm_BpZIDyMM"
+  menit_awal: "0:43"
+  menit_akhir: "2:33"
+poin:
+  - teks: "Baca dari kanan. بَ memakai fathah, bunyinya a pendek. بِ memakai kasrah, bunyinya i pendek. بُ memakai dammah, bunyinya u pendek. Ketiga tanda ini disebut harakat."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+  - teks: "Untuk fathah, buka mulut. Untuk kasrah, rendahkan mulut dan tarik kedua bibir. Untuk dammah, majukan kedua bibir sampai membulat; kalau bibir tidak maju, bunyinya belum sempurna."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Huruf mad adalah ا, ي, dan و yang dibaca panjang. Bunyi fathah sama dengan ا, kasrah sama dengan ي, dan dammah sama dengan و, tetapi lamanya hanya setengah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Untuk memeriksa kasrah, panjangkan bunyinya. Kalau yang keluar ي yang panjang, kasrahnya sudah benar. Kalau bunyinya condong ke e seperti pada kata \"sate\", ulangi. Coba pada رِ di kata وَٱلطَّارِقِ. Saat membaca, kasrahnya tetap pendek."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Dammah diperiksa dengan cara yang sama: kalau dipanjangkan, yang keluar harus و yang panjang. Jangan sampai terdengar seperti o pada kata \"toko\", misalnya ketika membaca كُ pada إِنَّكُمْ."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+latihan:
+  - jenis: "huruf"
+    arab: "بَ بِ بُ"
+  - jenis: "huruf"
+    arab: "دَ دِ دُ"
+  - jenis: "huruf"
+    arab: "رَ رِ رُ"
+  - jenis: "huruf"
+    arab: "مَ مِ مُ"
+  - jenis: "kata"
+    arab: "كَتَبَ"
+  - jenis: "kata"
+    arab: "خَلَقَ"
+  - jenis: "kata"
+    arab: "عَلِمَ"
+  - jenis: "kata"
+    arab: "عَمِلَ"
+  - jenis: "kata"
+    arab: "كُتِبَ"
+  - jenis: "kata"
+    arab: "خُلِقَ"
+  - jenis: "ayat"
+    arab: "صَبَرَ وَغَفَرَ"
+    rujukan: "42:43"
+    arti: "bersabar dan memaafkan"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "عَبَسَ وَبَسَرَ"
+    rujukan: "74:22"
+    arti: "berwajah masam dan cemberut"
+    arti_terjemahan_ai: false

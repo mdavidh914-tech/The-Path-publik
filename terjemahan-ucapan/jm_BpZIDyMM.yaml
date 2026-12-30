@@ -1,0 +1,46 @@
+video: jm_BpZIDyMM
+potongan:
+  - mulai: 43
+    selesai: 49
+    teks: "Yang kita sebut harakat sebenarnya adalah huruf yang pendek."
+  - mulai: 49
+    selesai: 60
+    teks: "Fathah adalah ا, dammah adalah و, dan kasrah adalah ي. Bedanya hanya waktunya yang pendek,"
+  - mulai: 60
+    selesai: 68
+    teks: "yaitu setengah waktu hurufnya. Kalau harakat dipanjangkan dua kali lipat, ia menjadi huruf."
+  - mulai: 68
+    selesai: 76
+    teks: "Mad thabi'i sendiri didefinisikan sebagai waktu yang dibutuhkan untuk mengucapkan dua huruf berharakat secara berurutan."
+  - mulai: 76
+    selesai: 80
+    teks: "Penulis kitab Nihayatul Qaulil Mufid mencontohkannya dengan \"ba-ba\"."
+  - mulai: 80
+    selesai: 93
+    teks: "Jadi, bunyi fathah harus sama dengan bunyi ا, dammah sama dengan و, dan kasrah sama dengan ي."
+  - mulai: 93
+    selesai: 100
+    teks: "Karena itu, jangan memiringkan kasrah huruf ر pada وَٱلطَّارِقِ."
+  - mulai: 100
+    selesai: 107
+    teks: "Bagaimana mengetahui kasrah saya sudah sempurna atau justru imalah (condong ke e)? Saya panjangkan."
+  - mulai: 107
+    selesai: 115
+    teks: "Kalau yang keluar ي, kasrahnya benar. Kalau yang keluar imalah, kasrahnya belum benar."
+  - mulai: 115
+    selesai: 123
+    teks: "Contohnya وَٱلسَّمَآءِ وَٱلطَّارِقِ. Ketika dipanjangkan keluar ي, berarti kasrahnya benar."
+  - mulai: 123
+    selesai: 133
+    teks: "وَٱلسَّمَآءِ وَٱلطَّارِقِ. Yang ini imalah, seperti pada وَٱلضُّحَىٰ [dalam qiraat yang memakai imalah]."
+    contoh_salah: true
+  - mulai: 133
+    selesai: 140
+    teks: "إِنَّكُمْ: apakah yang keluar و? Ya, و."
+  - mulai: 140
+    selesai: 148
+    teks: "إِنَّكُمْ, dengan bunyi o. Bunyi o tidak ada dalam bahasa Arab."
+    contoh_salah: true
+  - mulai: 148
+    selesai: 153
+    teks: "Jadi, bunyi dammah sama dengan bunyi و, hanya waktunya lebih pendek."

@@ -243,7 +243,7 @@ Bagian ini tidak boleh ditawar.
 - Harakat ditampilkan persis seperti di file pelajaran. Jangan menormalkan, memotong, memberi jarak antarhuruf, menebalkan, atau memiringkannya.
 - Tidak ada tulisan latin untuk bacaan (ADR 0002). Nama huruf seperti "Ain" boleh.
 - Beri ruang vertikal. Garis dasar Scheherazade New jatuh 0,32em di bawah tengah barisnya, jadi ubin memakai `translateY(-.28em)`. Setelah mengubah ukuran, periksa titik ب, ي dan ekor ع, ح dengan mata.
-- Jangan memakai `overflow: hidden` pada wadah yang memuat harakat. `.unit` memakainya untuk sudut membulat; isinya hanya huruf tanpa harakat yang sudah diperiksa.
+- Jangan memakai `overflow: hidden` pada wadah yang memuat harakat. `.unit` memakainya untuk sudut membulat; isinya huruf tanpa harakat, dan ubin harakat pendek (`.ubin-tahap`) yang sudah diperiksa di 390 dan 1440 px.
 
 | Tempat | Token |
 |---|---|
@@ -265,7 +265,7 @@ Rancang di 390px dulu, lalu lebarkan.
 | Bagian | Ponsel | Laptop dan TV |
 |---|---|---|
 | Pilihan di beranda | Kartu mendatar, bertumpuk | Tiga kolom |
-| Lima Unit | Satu panel, baris dibatasi garis | Satu panel, lima kolom dibatasi garis |
+| Unit | Satu panel, baris dibatasi garis | Satu panel, lima kolom dibatasi garis |
 | Ubin huruf | Tiga kolom | Mengisi baris, minimal 136px |
 | Layar belajar | Slide setinggi jendela, tombol di bawah | Slide setinggi jendela; "Layar penuh" memenuhi layar dengan teks 30px, gambar di kiri dan teks di kanan |
 

@@ -13,6 +13,7 @@ Learn to read the Qur'an and pray, one small step at a time. The Path works on a
 ## What you can learn
 
 - **Letters** (28 lessons): where each Arabic letter is pronounced in the mouth or throat, how to read it, a video example and practice.
+- **Vowel marks** (1 lesson): how to read fathah, kasrah and dammah with the right sound.
 - **Prayer** (1 lesson): wudu (washing before prayer) step by step, with the evidence and the differences between the four madhhabs (schools of Islamic law).
 - **Tajwid** (in progress): the rules of recitation, for after you know the letters.
 

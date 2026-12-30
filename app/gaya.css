@@ -60,6 +60,9 @@ a:active, button:active { text-decoration: underline; }
 .ubin-huruf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 -1px -1px 0; padding: 0; list-style: none; }
 .ubin-huruf li { border: solid var(--color-rule); border-width: 0 1px 1px 0; }
 .ubin-huruf a { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); height: 100%; padding: var(--space-4) var(--space-2); color: var(--color-ink); text-align: center; text-decoration: none; }
+/* Pelajaran sesudah 28 huruf: contohnya beberapa huruf berharakat, jadi ubinnya lebih lebar dan hurufnya lebih kecil. */
+.ubin-tahap { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.ubin-tahap .glif { font-size: calc(var(--text-arab-tile) * .7); white-space: nowrap; }
 .ubin-huruf a:hover { background: var(--color-accent); color: var(--color-accent-ink); }
 .ubin-huruf a:focus-visible { background: var(--color-screen); color: var(--color-ink); outline-offset: -4px; }
 /* Garis dasar Scheherazade 0,32em di bawah tengah barisnya. */
@@ -101,7 +104,7 @@ a:active, button:active { text-decoration: underline; }
   .halaman-isi { padding-block: var(--space-9) var(--space-14); }
   .panel { padding: var(--space-6); }
   .kepala-unit { padding: var(--space-4) var(--space-6); }
-  .ubin-huruf { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); }
+  .ubin-huruf:not(.ubin-tahap) { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); }
   .pilihan { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
   .pilihan li { flex-direction: column; align-items: stretch; padding: var(--space-5); }
   .pilihan img { width: 100%; height: auto; aspect-ratio: 4 / 3; }

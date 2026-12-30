@@ -6,13 +6,14 @@ import { TeksCampur } from "../teks-campur.tsx";
 import { PenjelasanIstilah } from "../istilah.tsx";
 import { pilih, type Bahasa } from "../../lib/bahasa.ts";
 import { istilahDalam } from "../../lib/istilah.ts";
+import { JUMLAH_HURUF } from "../../lib/unit.ts";
 import { detik } from "../../lib/detik.ts";
 import { daftarBagian, KerangkaPemutar, type SumberPemutar } from "./kerangka.tsx";
 import { Video } from "./video.tsx";
 import type { TerjemahanUcapan } from "../../lib/terjemahan-ucapan.ts";
 
 export type IsiPelajaran = {
-  judul: string; huruf: string; nama_huruf: string;
+  urutan: number; judul: string; huruf: string; nama_huruf: string;
   video?: { id: string; menit_awal: string; menit_akhir: string };
   sumber: SumberPemutar[];
   poin: { teks: string; istilah?: [string, string][] }[]; // istilah: hanya di versi Inggris;
@@ -40,8 +41,9 @@ export function Pemutar({ bahasa = "id", isi, akhir, terjemahan }: { bahasa?: Ba
 
   // Poin pertama tampil bersama hurufnya, jadi Penjelasan mulai dari poin kedua.
   const [pembuka, ...penjelasan] = isi.poin;
-  tambah(t("Huruf", "Letter"), <div className="huruf"><span className="ar raksasa" lang="ar" dir="rtl">{isi.huruf}</span><div><p className="nama">{isi.nama_huruf}</p>{pembuka && <p className="poin"><TeksCampur teks={pembuka.teks} /></p>}</div></div>);
-  if (pembuka) tambahIstilah(t("Huruf", "Letter"), pembuka);
+  const bagianPembuka = isi.urutan > JUMLAH_HURUF ? t("Pembuka", "Opening") : t("Huruf", "Letter");
+  tambah(bagianPembuka, <div className="huruf"><span className={isi.urutan > JUMLAH_HURUF ? "ar bacaan" : "ar raksasa"} lang="ar" dir="rtl">{isi.huruf}</span><div><p className="nama">{isi.nama_huruf}</p>{pembuka && <p className="poin"><TeksCampur teks={pembuka.teks} /></p>}</div></div>);
+  if (pembuka) tambahIstilah(bagianPembuka, pembuka);
 
   tambah(t("Contoh", "Example"), isi.video ? <figure className="video">
         <Video bahasa={bahasa} key={ulangan} id={isi.video.id} judul={isi.judul} rentang={{ mulai: detik(isi.video.menit_awal), selesai: detik(isi.video.menit_akhir) }} ulangan={ulangan} terjemahan={terjemahan} />

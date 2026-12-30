@@ -35,7 +35,7 @@ try {
       });
       for (const t of temuan) masalah.add(`${width}px ${nama} ${t}`);
     };
-    for (const alamat of ["/", "/pelajaran", "/pelajaran/salat", "/tidak-ada", "/pelajaran/membaca-al-quran/ain", "/pelajaran/salat/wudu", "/en", "/en/pelajaran", "/en/pelajaran/salat", "/en/pelajaran/membaca-al-quran/ain", "/en/pelajaran/salat/wudu"]) {
+    for (const alamat of ["/", "/pelajaran", "/pelajaran/salat", "/tidak-ada", "/pelajaran/membaca-al-quran/ain", "/pelajaran/membaca-al-quran/harakat-pendek", "/pelajaran/salat/wudu", "/en", "/en/pelajaran", "/en/pelajaran/salat", "/en/pelajaran/membaca-al-quran/ain", "/en/pelajaran/membaca-al-quran/harakat-pendek", "/en/pelajaran/salat/wudu"]) {
       const status = (await page.goto(situs + alamat))!.status();
       if (status !== (alamat === "/tidak-ada" ? 404 : 200)) masalah.add(`${alamat}: status ${status}`);
       await page.addScriptTag({ path: axe });
