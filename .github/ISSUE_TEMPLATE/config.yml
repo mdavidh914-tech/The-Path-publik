@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Celah keamanan / Security problem
+    url: https://github.com/mdavidh914-tech/The-Path/security/advisories/new
+    about: Laporkan secara tertutup, jangan lewat issue / Report it privately, not in an issue

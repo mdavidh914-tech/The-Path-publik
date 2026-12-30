@@ -1,0 +1,21 @@
+name: Laporkan kesalahan / Report a mistake
+description: Salah harakat, dalil, arti, penjelasan, atau tampilan / A wrong vowel mark, evidence, meaning, explanation or display problem
+body:
+  - type: input
+    id: slide
+    attributes:
+      label: Pelajaran dan nomor slide / Lesson and slide number
+      placeholder: "Huruf ع, slide 3"
+    validations:
+      required: true
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Apa yang salah? / What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: sumber
+    attributes:
+      label: Yang benar dan sumbernya, kalau tahu / The correct version and its source, if you know it
+      placeholder: Surat dan ayat, kitab dan halaman, atau video dan menitnya / Surah and verse, book and page, or video and timestamp

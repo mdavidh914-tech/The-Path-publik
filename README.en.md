@@ -6,7 +6,7 @@
 
 Learn to read the Qur'an and pray, one small step at a time. The Path works on a phone, laptop or TV, alone or with others. It is free and needs no account. Every lesson is available in English and Indonesian.
 
-**[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
+**[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
 
 [![The Path home page with three choices: Letters, Tajwid and Prayer](docs/gambar/beranda-en.webp)](https://thepath.davidlab.web.id/en)
 
@@ -31,7 +31,7 @@ Each lesson is split into short slides. Move between them with the buttons, the 
 - Hadith translations come from [HadeethEnc.com](https://hadeethenc.com/en/home) or are our own. Ours are marked "Our translation".
 - Every lesson change is reviewed before it is published.
 
-Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path/issues/new) in English or Indonesian, and mention the lesson and slide number.
+Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) in English or Indonesian, and mention the lesson and slide number.
 
 ## Run it on your computer
 
@@ -58,7 +58,7 @@ Before you send a change, run `npm run typecheck`, `npm test` and `npm run perik
 
 ## Contributing
 
-Send corrections and suggestions as an issue or a pull request. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
+Send corrections and suggestions as an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#contributing) explains how. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## License and credits
 
