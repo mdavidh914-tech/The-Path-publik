@@ -1,0 +1,130 @@
+{
+  "makhraj": [
+    "makhraj",
+    "The place where a letter is pronounced."
+  ],
+  "jahr": [
+    "jahr",
+    "The flow of breath is held back because the letter presses firmly on its makhraj. It does not mean raising your voice."
+  ],
+  "hams": [
+    "hams",
+    "Breath flows as you say the letter, because it presses less firmly on its makhraj than a jahr letter does."
+  ],
+  "syiddah": [
+    "shiddah",
+    "The flow of sound is held because the makhraj is closed."
+  ],
+  "rakhawah": [
+    "rakhawah",
+    "Sound flows as you say the letter; the makhraj does not hold it completely."
+  ],
+  "bainiyyah": [
+    "bayniyyah",
+    "The flow of sound is between shiddah and rakhawah: part of it is held and part of it keeps flowing."
+  ],
+  "bainiyah": [
+    "bayniyyah",
+    "The flow of sound is between shiddah and rakhawah: part of it is held and part of it keeps flowing."
+  ],
+  "tawasut": [
+    "tawassut",
+    "Another name for bayniyyah: the flow of sound is between fully held and freely flowing."
+  ],
+  "isti’la": [
+    "isti'la",
+    "The back of the tongue rises towards the palate as you say the letter. This quality is linked to a heavy sound."
+  ],
+  "isti'la": [
+    "isti'la",
+    "The back of the tongue rises towards the palate as you say the letter. This quality is linked to a heavy sound."
+  ],
+  "istifal": [
+    "istifal",
+    "The back of the tongue does not rise as it does for isti'la letters. These letters are usually light; ل and ر have their own rules."
+  ],
+  "itbaq": [
+    "itbaq",
+    "Part of the tongue comes close against the palate, so the sound is gathered between them. This happens with ص، ض، ط، ظ."
+  ],
+  "infitah": [
+    "infitah",
+    "The space between the tongue and the palate stays open, so the sound is not gathered as it is with itbaq letters."
+  ],
+  "izlaq": [
+    "idhlaq",
+    "The group of letters ف، ر، م، ن، ل، ب, which rely on the tip of the tongue or the lips. It is the name of a group, not an extra movement when you read."
+  ],
+  "idzlaq": [
+    "idhlaq",
+    "The group of letters ف، ر، م، ن، ل، ب, which rely on the tip of the tongue or the lips. It is the name of a group, not an extra movement when you read."
+  ],
+  "ismat": [
+    "ismat",
+    "The group of all letters that are not idhlaq letters. The grouping is about how Arabic words are built; it does not tell you to hold your breath or press your mouth."
+  ],
+  "qalqalah": [
+    "qalqalah",
+    "A bounce of the sound on ق، ط، ب، ج، د when they have a sukun. Release the letter clearly without adding a vowel."
+  ],
+  "ghunnah": [
+    "ghunnah",
+    "A nasal sound from the nasal cavity that comes with ن and م. Its length depends on the state of the letter and the rule of recitation."
+  ],
+  "khaisyum": [
+    "khayshum",
+    "The nasal cavity, where ghunnah comes from."
+  ],
+  "takrir": [
+    "takrir",
+    "The tendency of the tip of the tongue to vibrate on ر. Know this quality so that you do not repeat the vibration until it sounds like several ر."
+  ],
+  "safir": [
+    "safir",
+    "The distinct whistling sound of ص، س، ز, which comes out through the gap near the front teeth."
+  ],
+  "istitalah": [
+    "istitalah",
+    "The sound of ض extends along the side of the tongue from back to front. It does not mean making the vowel longer."
+  ],
+  "inhiraf": [
+    "inhiraf",
+    "The sound turns away from the path of the makhraj on ل and ر. There is no need to move the cheeks or shift the tongue too much."
+  ],
+  "tafasysyi": [
+    "tafashshi",
+    "The sound of ش spreads inside the mouth when you say it."
+  ],
+  "tafkhim": [
+    "tafkhim",
+    "Reading a letter with a heavy sound, according to its qualities and the rules of recitation, without making your voice louder."
+  ],
+  "tarqiq": [
+    "tarqiq",
+    "Reading a letter with a light sound, according to its qualities and the rules of recitation."
+  ],
+  "mad": [
+    "madd",
+    "Lengthening the sound on a madd letter (ا، و، ي) according to the rules of recitation."
+  ],
+  "sukun": [
+    "sukun",
+    "A mark showing that a letter has no vowel. The letter is still pronounced from its makhraj and with its qualities."
+  ],
+  "tasydid": [
+    "shaddah",
+    "A mark that doubles a letter: the first has a sukun (no vowel) and the second has a vowel, and they are read as one."
+  ],
+  "fathah": [
+    "fathah",
+    "A vowel mark above the letter, read with the mouth open, following the sound of the letter."
+  ],
+  "kasrah": [
+    "kasrah",
+    "A vowel mark below the letter that sounds like a short \"ee\". Copy a teacher's pronunciation without changing whether the letter is light or heavy."
+  ],
+  "dammah": [
+    "dammah",
+    "A vowel mark above the letter, read with the lips rounded forward."
+  ]
+}
