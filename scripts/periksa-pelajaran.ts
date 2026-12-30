@@ -1,5 +1,7 @@
+import { existsSync } from "node:fs";
 import { periksaAmalan } from "../lib/periksa-amalan.ts";
 import { periksaTerjemahanUcapan } from "../lib/periksa-terjemahan-ucapan.ts";
+import { bacaInggris, bacaUcapanInggris, istilahInggris, periksaInggris } from "../lib/inggris.ts";
 import { bacaPelajaran } from "../lib/pelajaran.ts";
 import { detik } from "../lib/detik.ts";
 import { bacaTanzil, cocokDenganTanzil, type Tanzil } from "../lib/tanzil.ts";
@@ -104,6 +106,24 @@ try {
   }
 } catch (e) {
   salah.push(`${folderTerjemahan}: ${(e as Error).message}`);
+}
+
+// Versi Inggris hanya untuk isi situs yang sebenarnya, bukan folder uji.
+if (!process.argv[2] && !salah.length) {
+  let belum = 0;
+  const bandingkan = (file: string, inggris: ReturnType<typeof bacaInggris>, asli: Parameters<typeof periksaInggris>[0]) => {
+    if (inggris === undefined) belum++;
+    else salah.push(...periksaInggris(asli, inggris).map((pesan) => `inggris, ${file}: ${pesan}`));
+    return !!inggris;
+  };
+  for (const { file, versi, pelajaran } of daftar) {
+    if (!bandingkan(file, bacaInggris(pelajaran.jalur, pelajaran.id), { versi, isi: pelajaran })) continue;
+    const video = pelajaran.video?.id;
+    if (video && existsSync(`${folderTerjemahan}/${video}.yaml`) && !bacaUcapanInggris(video)) salah.push(`inggris, ${file}: inggris/ucapan/${video}.yaml belum ada`);
+    for (const p of pelajaran.poin ?? []) try { istilahInggris(p.teks); } catch (e) { salah.push(`inggris, ${file}: ${(e as Error).message}`); }
+  }
+  for (const { file, versi, pelajaran } of bacaPelajaran(folderTerjemahan)) bandingkan(file, bacaUcapanInggris(pelajaran.video), { versi, isi: pelajaran });
+  if (belum) peringatan.push(`${belum} file belum punya versi Inggris`);
 }
 
 if (peringatan.length) console.error(peringatan.map((x) => `Peringatan: ${x}`).join("\n"));

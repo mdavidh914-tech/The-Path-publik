@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
-import { PenjelasanIstilah, istilahDalam } from "../app/istilah.tsx";
+import { PenjelasanIstilah } from "../app/istilah.tsx";
+import { istilahDalam } from "../lib/istilah.ts";
 
 test("Arti sifat tajwid dijelaskan dengan bahasa Indonesia sederhana", () => {
   const html = renderToStaticMarkup(<PenjelasanIstilah istilah={istilahDalam("Huruf ini memiliki jahr dan syiddah.")} />);

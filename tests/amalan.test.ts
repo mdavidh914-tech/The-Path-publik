@@ -62,7 +62,7 @@ test.each([
 
 test("wudu terbit tanpa catatan dan seluruh teks Arab tetap sama", () => {
   const asli = wudu();
-  const terbit = diFolder(beriCatatan, (folder) => pelajaranTerbit(folder))[0].isi;
+  const terbit = diFolder(beriCatatan, (folder) => pelajaranTerbit("id", folder))[0].isi;
   const arab = (x: any): string[] => x && typeof x === "object" ? Object.entries(x).flatMap(([k, v]) => k === "arab" ? [v as string] : arab(v)) : [];
   expect(arab(asli).length).toBeGreaterThan(0);
   expect(arab(terbit)).toEqual(arab(asli));

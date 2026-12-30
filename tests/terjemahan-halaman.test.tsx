@@ -8,7 +8,7 @@ vi.mock("../lib/terbit.ts", () => ({ pelajaranTerbit }));
 vi.mock("../lib/baca-terjemahan-ucapan.ts", () => ({ bacaTerjemahanUcapan: baca }));
 vi.mock("next/navigation", () => ({ notFound: () => { throw new Error("404"); } }));
 vi.mock("../app/pemutar/pemutar.tsx", () => ({ Pemutar: (props: unknown) => { pemutar(props); return null; } }));
-import HalamanPelajaran from "../app/pelajaran/[jalur]/[id]/page.tsx";
+import HalamanPelajaran from "../app/[bahasa]/pelajaran/[jalur]/[id]/page.tsx";
 
 test("hanya potongan terjemahan yang pasti yang dikirim ke browser", async () => {
   const isi = parse(readFileSync("tests/fixtures/lolos/membaca-al-quran/ain.yaml", "utf8"));
@@ -18,7 +18,7 @@ test("hanya potongan terjemahan yang pasti yang dikirim ke browser", async () =>
   const terjemahan = { video: isi.video.id, potongan: [pasti, ragu, kosong] };
   baca.mockReturnValue(terjemahan);
   pelajaranTerbit.mockReturnValue([{ jalur: isi.jalur, id: isi.id, isi }]);
-  const buka = async () => renderToStaticMarkup(await HalamanPelajaran({ params: Promise.resolve({ jalur: isi.jalur, id: isi.id }) }));
+  const buka = async () => renderToStaticMarkup(await HalamanPelajaran({ params: Promise.resolve({ bahasa: "id", jalur: isi.jalur, id: isi.id }) }));
 
   await buka();
   expect(pemutar.mock.lastCall![0].terjemahan).toEqual({ video: isi.video.id, potongan: [pasti] });

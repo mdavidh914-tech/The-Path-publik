@@ -14,12 +14,12 @@ vi.mock("../app/pemutar/pemutar-amalan.tsx", async (importOriginal) => {
   const { PemutarAmalan } = await importOriginal<typeof import("../app/pemutar/pemutar-amalan.tsx")>();
   return { PemutarAmalan: (props: Parameters<typeof PemutarAmalan>[0]) => <><PemutarAmalan {...props} />{props.akhir}</> };
 });
-import HalamanPelajaran from "../app/pelajaran/[jalur]/[id]/page.tsx";
-import DaftarPelajaran from "../app/pelajaran/page.tsx";
-import DaftarSalat from "../app/pelajaran/salat/page.tsx";
+import HalamanPelajaran from "../app/[bahasa]/pelajaran/[jalur]/[id]/page.tsx";
+import DaftarPelajaran from "../app/[bahasa]/pelajaran/page.tsx";
+import DaftarSalat from "../app/[bahasa]/pelajaran/salat/page.tsx";
 
 const buka = async (jalur: string, id: string) =>
-  renderToStaticMarkup(await HalamanPelajaran({ params: Promise.resolve({ jalur, id }) }));
+  renderToStaticMarkup(await HalamanPelajaran({ params: Promise.resolve({ bahasa: "id", jalur, id }) }));
 
 test("Pengunjung membuka pelajaran langsung, dengan atribusi Kemenag", async () => {
   const isi = parse(readFileSync("tests/fixtures/lolos/membaca-al-quran/ain.yaml", "utf8"));
@@ -39,7 +39,7 @@ test("daftar Huruf hanya menampilkan jalur membaca-al-quran sesuai urutan", asyn
     { jalur: "membaca-al-quran", id: "ba", isi: { huruf: "ب", nama_huruf: "Ba", urutan: 26 } },
     { jalur: "membaca-al-quran", id: "mim", isi: { huruf: "م", nama_huruf: "Mim", urutan: 27 } },
   ]);
-  const html = renderToStaticMarkup(DaftarPelajaran());
+  const html = renderToStaticMarkup(await DaftarPelajaran({ params: Promise.resolve({ bahasa: "id" as const }) }));
   expect(html).toContain('href="/pelajaran/membaca-al-quran/ba"');
   expect(html).toContain('href="/pelajaran/membaca-al-quran/mim"');
   expect(html).not.toContain('href="/pelajaran/salat/wudu"');
@@ -47,10 +47,10 @@ test("daftar Huruf hanya menampilkan jalur membaca-al-quran sesuai urutan", asyn
   expect(html.match(/class="ubin-huruf"/g)).toHaveLength(1);
 });
 
-test("daftar Salat menampilkan pelajaran salat dan keadaan kosong bila belum ada", () => {
+test("daftar Salat menampilkan pelajaran salat dan keadaan kosong bila belum ada", async () => {
   const wudu = parse(readFileSync("pelajaran/salat/wudu.yaml", "utf8"));
   pelajaranTerbit.mockReturnValue([{ jalur: wudu.jalur, id: wudu.id, isi: wudu }]);
-  const html = renderToStaticMarkup(DaftarSalat());
+  const html = renderToStaticMarkup(await DaftarSalat({ params: Promise.resolve({ bahasa: "id" as const }) }));
   expect(html).toContain('src="/gambar/salat.webp"');
   expect(html).toContain('href="/pelajaran/salat/wudu"');
   expect(html).toContain(wudu.judul);
@@ -58,7 +58,7 @@ test("daftar Salat menampilkan pelajaran salat dan keadaan kosong bila belum ada
   expect(html).toContain(`${wudu.langkah.length} langkah`);
 
   pelajaranTerbit.mockReturnValue([]);
-  const kosong = renderToStaticMarkup(DaftarSalat());
+  const kosong = renderToStaticMarkup(await DaftarSalat({ params: Promise.resolve({ bahasa: "id" as const }) }));
   expect(kosong).toContain("Pelajaran sedang disiapkan. Silakan kembali lagi nanti.");
 });
 

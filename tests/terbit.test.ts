@@ -20,7 +20,7 @@ test("semua Pelajaran terbit sesuai urutan, isinya sama dengan file tanpa catata
 
 test("situs hanya berisi halaman belajar yang terbuka untuk semua orang", () => {
   const halaman = readdirSync("app", { recursive: true, encoding: "utf8" }).map((f) => f.replaceAll("\\", "/")).filter((f) => /(^|\/)(page|route)\.[jt]sx?$/.test(f)).sort();
-  expect(halaman).toEqual(["page.tsx", "pelajaran/[jalur]/[id]/page.tsx", "pelajaran/page.tsx", "pelajaran/salat/page.tsx"]);
+  expect(halaman).toEqual(["page.tsx", "pelajaran/[jalur]/[id]/page.tsx", "pelajaran/page.tsx", "pelajaran/salat/page.tsx"].map((h) => `[bahasa]/${h}`));
 });
 
 test("alamat lama diarahkan, termasuk /api yang diperiksa deploy.sh", async () => {

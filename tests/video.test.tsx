@@ -31,7 +31,7 @@ test("terjemahan mengikuti pemutaran dan geser waktu saat jeda", async () => {
     { mulai: 9, selesai: 12, teks: "Potongan ketiga." },
   ] };
   try {
-    await act(async () => { root.render(<Video id="contoh00000" judul="uji" rentang={{ mulai: 4, selesai: 11 }} ulangan={0} terjemahan={terjemahan} />); });
+    await act(async () => { root.render(<Video bahasa="id" id="contoh00000" judul="uji" rentang={{ mulai: 4, selesai: 11 }} ulangan={0} terjemahan={terjemahan} />); });
     const panel = wadah.querySelector('[aria-live="polite"]')!;
     const iframe = wadah.querySelector("iframe")!;
     const pesan = (detik: number, origin = "https://www.youtube.com", source = iframe.contentWindow) => window.dispatchEvent(new MessageEvent("message", { origin, source, data: JSON.stringify({ event: "infoDelivery", info: { currentTime: detik } }) }));

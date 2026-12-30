@@ -2,6 +2,7 @@
 import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
 import { chromium } from "playwright-core";
+import { pelajaranTerbit } from "../lib/terbit.ts";
 
 const port = "3178";
 const situs = `http://127.0.0.1:${port}`;
@@ -17,6 +18,12 @@ try {
     if (i === 60 || server.exitCode !== null) throw new Error("Server tidak menyala. Sudah `npm run build`?");
     await new Promise((r) => setTimeout(r, 500));
   }
+  // Tautan bahasa di setiap pelajaran harus membuka halaman yang ada.
+  for (const { jalur, id } of pelajaranTerbit()) {
+    const html = await (await fetch(`${situs}/pelajaran/${jalur}/${id}`)).text();
+    const tujuan = html.match(/<a class="alih-bahasa"[^>]*href="([^"]+)"/)?.[1];
+    if (!tujuan || !(await fetch(situs + tujuan)).ok) masalah.add(`${jalur}/${id}: tautan bahasa buntu (${tujuan})`);
+  }
   for (const width of [390, 1440]) {
     const page = await browser.newPage({ viewport: { width, height: 900 } });
     await page.route(/youtube|ytimg/, (r) => r.abort());
@@ -28,12 +35,13 @@ try {
       });
       for (const t of temuan) masalah.add(`${width}px ${nama} ${t}`);
     };
-    for (const alamat of ["/", "/pelajaran", "/pelajaran/salat", "/tidak-ada", "/pelajaran/membaca-al-quran/ain", "/pelajaran/salat/wudu"]) {
-      await page.goto(situs + alamat);
+    for (const alamat of ["/", "/pelajaran", "/pelajaran/salat", "/tidak-ada", "/pelajaran/membaca-al-quran/ain", "/pelajaran/salat/wudu", "/en", "/en/pelajaran", "/en/pelajaran/salat", "/en/pelajaran/membaca-al-quran/ain", "/en/pelajaran/salat/wudu"]) {
+      const status = (await page.goto(situs + alamat))!.status();
+      if (status !== (alamat === "/tidak-ada" ? 404 : 200)) masalah.add(`${alamat}: status ${status}`);
       await page.addScriptTag({ path: axe });
       await periksa(alamat);
       // Halaman pemutar: periksa setiap langkahnya sampai selesai.
-      const maju = page.getByRole("button", { name: "Berikutnya", exact: true });
+      const maju = page.getByRole("button", { name: /^(Berikutnya|Next)$/ });
       while (await maju.count() && await maju.isEnabled()) {
         await maju.click();
         // Pilih satu jawaban supaya layar umpan baliknya ikut diperiksa.

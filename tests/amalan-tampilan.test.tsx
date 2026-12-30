@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test, vi } from "vitest";
 import { parse } from "yaml";
 import type { IsiAmalan } from "../lib/amalan.ts";
+import { pelajaranTerbit } from "../lib/terbit.ts";
 import { PemutarAmalan } from "../app/pemutar/pemutar-amalan.tsx";
 
 const wudu = parse(readFileSync("pelajaran/salat/wudu.yaml", "utf8")) as IsiAmalan;
@@ -15,7 +16,8 @@ function bagianAktif(wadah: HTMLElement) {
   return pilih.options[pilih.selectedIndex].textContent!;
 }
 
-async function pasang(isi: IsiAmalan) {
+async function pasang(isi: IsiAmalan, slide = "") {
+  history.replaceState(null, "", `/${slide}`);
   vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
   const wadah = document.createElement("div");
   const root = createRoot(wadah);
@@ -198,4 +200,21 @@ test("remote presentasi memindah slide, dan pilihan bagian melompat", async () =
   expect(bagianAktif(wadah)).toBe("Mazhab");
   await act(async () => root.unmount());
   wadah.remove();
+});
+
+test("nomor slide di alamat membuka slide yang sama, jadi ganti bahasa tidak mengulang dari awal", async () => {
+  const { wadah, root, maju } = await pasang(wudu, "#5");
+  expect(wadah.querySelector(".nomor-slide")!.textContent).toMatch(/^5\//);
+  await act(async () => maju().click());
+  expect(location.hash).toBe("#6");
+  await act(async () => root.unmount());
+});
+
+test("versi Inggris wudu punya jumlah slide yang sama", async () => {
+  const jumlah = (html: string) => html.match(/class="nomor-slide">1\/(\d+)/)![1];
+  const inggris = pelajaranTerbit("en").find((p) => p.id === "wudu")!.isi;
+  const html = renderToStaticMarkup(<PemutarAmalan bahasa="en" isi={inggris} />);
+  expect(jumlah(html)).toBe(jumlah(renderToStaticMarkup(<PemutarAmalan isi={wudu} />)));
+  expect(html).toContain(">Next<");
+  expect(inggris.langkah[4].gambar.map((g: { berkas: string }) => g.berkas)).toEqual(["/gambar/wudu/5a.webp", "/gambar/wudu/5b-en.webp"]);
 });
