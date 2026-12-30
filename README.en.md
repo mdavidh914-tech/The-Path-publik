@@ -58,10 +58,10 @@ Before you send a change, run `npm run typecheck`, `npm test` and `npm run perik
 
 ## Contributing
 
-Send corrections and suggestions as an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#contributing) explains how. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
+Send corrections and suggestions as an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#contributing) explains how. Questions and ideas are welcome in the [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## License and credits
 
-There is no license yet. You may read the code, but contact the repository owner before reusing it.
+The code is under the [MIT license](LICENSE). That license does not cover the contents of `pelajaran/`, `inggris/`, `terjemahan-ucapan/`, `data/` and `public/gambar/`. Qur'an text, translations, hadiths and videos stay under their owners' terms, so check those before reusing them.
 
 The home page photos are from The Cleveland Museum of Art: a [Kufic Qur'an](https://clevelandart.org/art/1933.493), a [Qur'an from Spain](https://clevelandart.org/art/1933.440) and a [mihrab from Isfahan](https://clevelandart.org/art/1962.23). The wudu illustrations were made with AI.

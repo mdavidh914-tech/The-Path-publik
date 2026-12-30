@@ -58,10 +58,10 @@ Sebelum mengirim perubahan, jalankan `npm run typecheck`, `npm test`, dan `npm r
 
 ## Ikut membantu
 
-Koreksi dan saran boleh dikirim lewat issue atau pull request. Caranya ada di [CONTRIBUTING.md](CONTRIBUTING.md). Celah keamanan dilaporkan [secara tertutup](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
+Koreksi dan saran boleh dikirim lewat issue atau pull request. Caranya ada di [CONTRIBUTING.md](CONTRIBUTING.md). Pertanyaan dan ide boleh dibuka di [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Celah keamanan dilaporkan [secara tertutup](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## Lisensi dan kredit
 
-Belum ada lisensi. Kodenya boleh dibaca, tetapi hubungi pemilik repo sebelum memakainya ulang.
+Kodenya berlisensi [MIT](LICENSE). Lisensi itu tidak mencakup isi `pelajaran/`, `inggris/`, `terjemahan-ucapan/`, `data/`, dan `public/gambar/`. Teks ayat, terjemahan, hadis, dan video mengikuti ketentuan pemiliknya masing-masing, jadi periksa izinnya sebelum memakai ulang.
 
 Foto beranda berasal dari koleksi The Cleveland Museum of Art: [mushaf Kufi](https://clevelandart.org/art/1933.493), [mushaf Spanyol](https://clevelandart.org/art/1933.440), dan [mihrab Isfahan](https://clevelandart.org/art/1962.23). Ilustrasi wudu dibuat dengan AI.
