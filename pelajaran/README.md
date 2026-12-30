@@ -63,3 +63,7 @@ Pelajaran berlangkah seperti wudu memakai `jenis: amalan` (ADR 0009). Bentuk len
 - `perlu_dicek` pada dalil berisi catatan untuk Peninjau, misalnya arti yang disusun sendiri. Tetap lolos dengan peringatan, dan tidak tampil di situs.
 - `mazhab.baris` mengisi keempat mazhab dan `halaman` kitabnya. Jangan menulis baris yang salah satu mazhabnya belum ada sumbernya.
 - Latihan: `tanya`, `pilihan` (2–4), `jawaban` (nomor pilihan yang tepat, dihitung dari 1), `penjelasan`.
+
+## Versi Inggris
+
+Kalimat Inggris ada di `inggris/pelajaran/<jalur>/<id>.yaml` dan `inggris/ucapan/<video>.yaml` (ADR 0010). Kuncinya alamat teks di file Indonesia, dihitung dari 1, misalnya `poin.1.teks`. Kata Arab di dalamnya harus sama dengan kalimat Indonesianya. Gambar yang memuat tulisan punya kembaran berakhiran `-en.webp` di folder yang sama. Setelah file Indonesia berubah, periksa lagi teks Inggrisnya, lalu ganti `asal` dengan versi yang disebut `npm run periksa`.
