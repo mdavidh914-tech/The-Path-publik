@@ -2,11 +2,11 @@
 
 [Bahasa Indonesia](README.md) | English
 
-[![Checks](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mdavidh914-tech/The-Path-publik/actions/workflows/ci.yml)
+[![Checks](https://github.com/mdavidh914-tech/The-Path/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mdavidh914-tech/The-Path/actions/workflows/ci.yml)
 
-Learn to read the Qur'an and pray, one small step at a time. The Path works on a phone, laptop or TV, alone or with others. It is free and needs no account. The lessons are in Indonesian for now, and an English version is planned.
+Learn to read the Qur'an and pray, one small step at a time. The Path works on a phone, laptop or TV, alone or with others. It is free and needs no account. Every lesson is available in English and Indonesian.
 
-**[Open The Path](https://thepath.davidlab.web.id)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path-publik/issues/new) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
+**[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
 
 [![The Path home page with three choices: Huruf (letters), Tajwid and Salat (prayer)](docs/gambar/beranda.webp)](https://thepath.davidlab.web.id)
 
@@ -27,18 +27,19 @@ Each lesson is split into short slides. Move between them with the buttons, the 
 
 - The letter lessons use videos by Shaykh Dr. Ayman Rushdi Suwayd as reading examples. Every lesson lists its sources, with the video timestamp or book page.
 - Qur'an text is copied from the [Tanzil Project](https://tanzil.net) (Uthmani, [CC BY 3.0](https://tanzil.net/docs/text_license)). `npm run periksa` rejects a verse if even one vowel mark differs from that text.
-- Verse meanings follow the [Indonesian Ministry of Religious Affairs translation](https://quran.kemenag.go.id).
+- Verse meanings in English are Saheeh International, version 1.1.2, from [QuranEnc.com](https://quranenc.com/en/browse/english_saheeh). The Indonesian pages use the [Indonesian Ministry of Religious Affairs translation](https://quran.kemenag.go.id).
+- Hadith translations come from [HadeethEnc.com](https://hadeethenc.com/en/home) or are our own. Ours are marked "Our translation".
 - Every lesson change is reviewed before it is published.
 
-Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path-publik/issues/new) in English or Indonesian, and mention the lesson and slide number.
+Found a wrong vowel mark, a problem with the evidence or an unclear explanation? [Open an issue](https://github.com/mdavidh914-tech/The-Path/issues/new) in English or Indonesian, and mention the lesson and slide number.
 
 ## Run it on your computer
 
 You need Node.js 24. There is no database or secret key to set up.
 
 ```bash
-git clone https://github.com/mdavidh914-tech/The-Path-publik.git
-cd The-Path-publik
+git clone https://github.com/mdavidh914-tech/The-Path.git
+cd The-Path
 npm ci
 npm run dev
 ```
@@ -57,7 +58,7 @@ Before you send a change, run `npm run typecheck`, `npm test` and `npm run perik
 
 ## Contributing
 
-[The-Path-publik](https://github.com/mdavidh914-tech/The-Path-publik) is an open copy of the development repository. Send corrections and suggestions as an issue or a pull request. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path-publik/security/advisories/new).
+Send corrections and suggestions as an issue or a pull request. Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## License and credits
 
