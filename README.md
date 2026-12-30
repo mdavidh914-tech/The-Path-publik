@@ -6,7 +6,7 @@ Bahasa Indonesia | [English](README.en.md)
 
 Tempat belajar membaca Al-Quran dan salat dalam bahasa Indonesia dan Inggris, sedikit demi sedikit. Bisa dibuka di HP, laptop, atau TV, sendiri maupun bersama-sama. Gratis dan tidak perlu mendaftar.
 
-**[Buka The Path](https://thepath.davidlab.web.id)** · [Laporkan kesalahan](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) · [Panduan menulis pelajaran](pelajaran/README.md)
+**[Buka The Path](https://thepath.davidlab.web.id)** · [Laporkan kesalahan](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) · [Panduan menulis pelajaran](pelajaran/README.md) · [Riwayat versi](CHANGELOG.md)
 
 [![Beranda The Path dengan tiga pilihan: Huruf, Tajwid, dan Salat](docs/gambar/beranda.webp)](https://thepath.davidlab.web.id)
 
@@ -59,7 +59,7 @@ Sebelum mengirim perubahan, jalankan `npm run typecheck`, `npm test`, dan `npm r
 
 ## Ikut membantu
 
-Koreksi dan saran boleh dikirim lewat issue atau pull request. Caranya ada di [CONTRIBUTING.md](CONTRIBUTING.md). Pertanyaan dan ide boleh dibuka di [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Celah keamanan dilaporkan [secara tertutup](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
+Koreksi dan saran boleh dikirim lewat issue atau pull request. Caranya ada di [CONTRIBUTING.md](CONTRIBUTING.md), dan [aturan perilaku](CODE_OF_CONDUCT.md) berlaku untuk semua. Pertanyaan dan ide boleh dibuka di [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Celah keamanan dilaporkan [secara tertutup](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## Lisensi dan kredit
 

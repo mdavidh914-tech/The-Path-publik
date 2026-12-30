@@ -6,7 +6,7 @@
 
 Learn to read the Qur'an and pray, one small step at a time. The Path works on a phone, laptop or TV, alone or with others. It is free and needs no account. Every lesson is available in English and Indonesian.
 
-**[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) · [Lesson writing guide (Indonesian)](pelajaran/README.md)
+**[Open The Path in English](https://thepath.davidlab.web.id/en)** · [Report a mistake](https://github.com/mdavidh914-tech/The-Path/issues/new?template=koreksi.yml) · [Lesson writing guide (Indonesian)](pelajaran/README.md) · [Changelog](CHANGELOG.md#changelog)
 
 [![The Path home page with three choices: Letters, Tajwid and Prayer](docs/gambar/beranda-en.webp)](https://thepath.davidlab.web.id/en)
 
@@ -59,7 +59,7 @@ Before you send a change, run `npm run typecheck`, `npm test` and `npm run perik
 
 ## Contributing
 
-Send corrections and suggestions as an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#contributing) explains how. Questions and ideas are welcome in the [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
+Send corrections and suggestions as an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#contributing) explains how, and the [code of conduct](CODE_OF_CONDUCT.md#code-of-conduct) applies to everyone. Questions and ideas are welcome in the [forum](https://github.com/mdavidh914-tech/The-Path/discussions). Please report security problems [privately](https://github.com/mdavidh914-tech/The-Path/security/advisories/new).
 
 ## License and credits
 
