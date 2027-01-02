@@ -48,7 +48,7 @@ poin:
     sumber:
       - "utama"
       - "pedoman"
-  - teks: "Untuk melatihnya, pisahkan dulu huruf bertasydid menjadi dua, lalu sambungkan tanpa jeda. Pada kata وَعَلَّمَ, kamu membaca لْ lalu لَ secara menyatu. Coba juga pada كَذَّبَ dengan menyambungkan ذْ dan ذَ. Di Latihan, tetap bunyikan harakat di akhir kata."
+  - teks: "Untuk melatihnya, pisahkan dulu huruf bertasydid menjadi dua, lalu sambungkan tanpa jeda. Pada kata وَعَلَّمَ, kamu membaca لْ lalu لَ secara menyatu. Coba juga pada كَذَّبَ dengan menyambungkan ذْ dan ذَ. Di Latihan, kalau kata berakhir dengan fathah, kasrah, atau dammah, tetap bunyikan vokalnya."
     terjemahan_ai: false
     sumber:
       - "utama"
@@ -58,11 +58,11 @@ poin:
     sumber:
       - "utama"
       - "dalil"
-  - teks: "Jangan membaca huruf bertasydid seperti huruf tunggal. Kalau diringankan, satu hurufnya hilang. Bedakan bunyi عَلِمَ dengan عَلَّمَ, atau نَزَلَ dengan نَزَّلَ."
+  - teks: "Jangan membaca huruf bertasydid seperti huruf tunggal. Kalau dibaca begitu, satu dari dua hurufnya hilang. Bedakan bunyi عَلِمَ dengan عَلَّمَ, atau نَزَلَ dengan نَزَّلَ."
     terjemahan_ai: false
     sumber:
       - "rafii"
-  - teks: "Di video, pengajar memakai contoh huruf ن dan م yang bertasydid. Kedua huruf itu punya bunyi dengung khusus yang dibahas di bab tajwid, jadi Latihan ini memakai huruf lain. Di video juga disebut bahwa huruf tanpa tanda berarti sukun. Jangan jadikan itu patokan saat membaca mushaf. Di Mushaf Madinah, huruf bersukun yang bunyinya dibaca jelas tetap diberi tanda sukun."
+  - teks: "Di video ada ن bertasydid pada جَنَّة dan م bertasydid pada دَمِّرْ. Keduanya punya bunyi dengung khusus yang dibahas di bab tajwid, jadi belum ada di Latihan ini. Di video juga disebut bahwa huruf tanpa tanda berarti sukun. Jangan jadikan itu patokan saat membaca mushaf. Di Mushaf Madinah, huruf bersukun yang bunyinya dibaca jelas tetap diberi tanda sukun."
     terjemahan_ai: true
     sumber:
       - "utama"

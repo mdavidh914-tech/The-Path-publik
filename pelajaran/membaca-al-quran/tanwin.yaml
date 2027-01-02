@@ -43,7 +43,7 @@ poin:
     sumber:
       - "pedoman"
       - "utama"
-  - teks: "Fathatain ditulis di atas huruf, kasratain di bawahnya, dan dammatain di atasnya. Di sebagian mushaf, dammatain ditulis sebagai dammah dengan lengkungan kecil di atasnya."
+  - teks: "Fathatain dan dammatain ditulis di atas huruf, sedangkan kasratain di bawah huruf. Di sebagian mushaf, dammatain ditulis sebagai dammah dengan lengkungan kecil di atasnya."
     terjemahan_ai: true
     sumber:
       - "pedoman"

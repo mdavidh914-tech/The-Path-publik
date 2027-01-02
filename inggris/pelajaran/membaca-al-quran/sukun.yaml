@@ -1,4 +1,4 @@
-asal: 1d5d164feddeaa23552cad2bce0675c559665a219f63d4b9cb5394421072bbde
+asal: efe62843af3f76cc53cfb59ab2f7a425e0811f85f26ae15c6a0879a32d2fa8ec
 teks:
   judul: "Sukun"
   nama_huruf: "Sukun"
@@ -9,10 +9,12 @@ teks:
   sumber.3.ustadz: "Mahmud Abd al-Mun'im al-'Abd"
   sumber.3.judul: "Al-Rawdah al-Nadiyyah Sharh Matn al-Jazariyyah"
   sumber.4.ustadz: "Shaykh Dr. Ayman Rushdi Suwayd"
+  sumber.5.ustadz: "Lajnah Pentashihan Mushaf Al-Qur'an (Quran review board), Indonesian Ministry of Religious Affairs"
+  sumber.5.judul: "Guide to Reading the Mushaf for Deaf and Speech-Impaired People (title translated from Indonesian)"
   poin.1.teks: "Sukun is a mark showing that a letter is read without a vowel. There is no a, i or u sound after it."
   poin.2.teks: "The sukun mark is written above the letter, but it does not look the same in every printed mushaf. The Madinah mushaf uses the small head of the letter خ without its dot. Some other mushafs use a small circle, as in the video."
   poin.3.teks: "Read a letter with sukun joined to the letter before it. The word أَسْمَعُ is read أَسْ, then مَ, then عُ. Do not add a vowel after the letter with sukun, or أَسْ will sound like أَسَ."
-  poin.4.teks: "If the letter before وْ has a fathah, the sound is au, as in فَوْقَ. If the letter before يْ has a fathah, the sound is ai, as in حَيْثُ. Start with a clear a sound, then move into و or ي. As you practise, keep it from blending into o or e."
+  poin.4.teks: "If the letter before وْ has a fathah, the sound is au, as in فَوْقَ. If the letter before يْ has a fathah, the sound is ai, as in حَيْثُ. Start with a clear a sound, then move into و or ي."
   latihan.12.arti: "He is most knowing"
   latihan.13.arti: "the day he was born"
   latihan.14.arti: "listening or reasoning"

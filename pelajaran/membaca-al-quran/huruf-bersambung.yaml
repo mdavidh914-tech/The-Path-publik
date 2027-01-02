@@ -33,7 +33,7 @@ video:
   menit_awal: "0:26"
   menit_akhir: "1:46"
 poin:
-  - teks: "Huruf Arab ditulis dari kanan ke kiri dan disambung di dalam kata. Karena itu, bentuk huruf berubah menurut letaknya: sendiri ب, awal بـ, tengah ـبـ, dan akhir ـب."
+  - teks: "Huruf Arab ditulis dari kanan ke kiri dan disambung di dalam kata. Bentuk huruf bergantung pada sambungannya dengan huruf di kanan dan kirinya. Perhatikan empat bentuk ب: sendiri ب, awal بـ, tengah ـبـ, dan akhir ـب."
     terjemahan_ai: true
     sumber:
       - "utama"

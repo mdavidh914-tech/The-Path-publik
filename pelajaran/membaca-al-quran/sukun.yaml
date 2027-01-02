@@ -33,6 +33,12 @@ sumber:
     url: "https://www.youtube.com/watch?v=3DlFcmn64_I"
     menit_awal: "5:06"
     menit_akhir: "6:42"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "64"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
 video:
   id: "T6uDEwYdbv4"
   menit_awal: "7:22"
@@ -47,12 +53,13 @@ poin:
     sumber:
       - "thayyar"
       - "utama"
-  - teks: "Baca huruf bersukun menempel pada huruf sebelumnya. Kata أَسْمَعُ dibaca أَسْ, lalu مَ, lalu عُ. Jangan menambahkan vokal sesudah huruf bersukun sampai أَسْ terdengar seperti أَسَ."
+  - teks: "Baca huruf bersukun menempel pada huruf sebelumnya. Kata أَسْمَعُ dibaca أَسْ, lalu مَ, lalu عُ. Jangan menambahkan vokal sesudah huruf bersukun, karena أَسْ akan terdengar seperti أَسَ."
     terjemahan_ai: true
     sumber:
       - "utama"
+      - "pedoman"
       - "raudhah"
-  - teks: "Kalau huruf sebelum وْ berharakat fathah, bunyinya au, seperti pada فَوْقَ. Kalau huruf sebelum يْ berharakat fathah, bunyinya ai, seperti pada حَيْثُ. Mulai dari bunyi a yang jelas, baru masuk ke و atau ي. Saat berlatih, jaga agar bunyinya tidak melebur menjadi o atau e."
+  - teks: "Kalau huruf sebelum وْ berharakat fathah, bunyinya au, seperti pada فَوْقَ. Kalau huruf sebelum يْ berharakat fathah, bunyinya ai, seperti pada حَيْثُ. Mulai dari bunyi a yang jelas, baru masuk ke و atau ي."
     terjemahan_ai: true
     sumber:
       - "aiman"
