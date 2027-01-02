@@ -10,6 +10,11 @@ test("Pelajaran membaca terbagi habis ke Unit tanpa ganda", () => {
     ["dad", "lam", "nun", "ra"],
     ["dal", "dzal", "sad", "sin", "ta", "tha", "tsa", "zai", "zha"],
     ["ba", "fa", "mim", "wau"],
-    ["harakat-pendek"],
+    expect.arrayContaining(["harakat-pendek"]),
   ]);
+});
+
+test("harakat pendek sampai tanwin (urutan 29-33) berada di satu Unit", () => {
+  const unit = perUnit([29, 30, 31, 32, 33], (n) => n);
+  expect(unit).toEqual([{ nomor: 6, nama: "Menyambung dan membaca", inggris: "Joining and reading", isi: [29, 30, 31, 32, 33] }]);
 });

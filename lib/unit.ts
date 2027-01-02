@@ -7,7 +7,7 @@ export const unitHuruf = [
   { nama: "Tepi dan ujung lidah", inggris: "Sides and tip of the tongue", sampai: 15 },
   { nama: "Ujung lidah dan gigi seri", inggris: "Tip of the tongue and front teeth", sampai: 24 },
   { nama: "Bibir", inggris: "Lips", sampai: 28 },
-  { nama: "Harakat", inggris: "Vowel marks", sampai: 32 },
+  { nama: "Menyambung dan membaca", inggris: "Joining and reading", sampai: 33 },
 ];
 
 /** Unit yang belum punya Pelajaran tidak ikut; nomornya tetap. */
