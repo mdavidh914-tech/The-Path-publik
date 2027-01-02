@@ -1,0 +1,92 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Kata dan ayat Latihan hanya memakai fathah, kasrah, dan dammah.
+jalur: "membaca-al-quran"
+urutan: 30
+id: "huruf-bersambung"
+judul: "Huruf bersambung"
+huruf: "ب بـ ـبـ ـب"
+nama_huruf: "Empat bentuk huruf"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "How to READ ARABIC? - The alphabet - Lesson 1 - Arabic 101"
+    url: "https://www.youtube.com/watch?v=c-7SVieC_04"
+    menit_awal: "0:26"
+    menit_akhir: "9:46"
+  - id: "pelajaran2"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "How to READ ARABIC? - The alphabet - Lesson 2 - Arabic 101"
+    url: "https://www.youtube.com/watch?v=1AT7IMLcA58"
+    menit_awal: "6:02"
+    menit_akhir: "6:52"
+  - id: "pelajaran4"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "How to READ ARABIC? - The alphabet - Lesson 4 - Arabic 101"
+    url: "https://www.youtube.com/watch?v=LTwCmA6AjdI"
+    menit_awal: "4:15"
+    menit_akhir: "4:44"
+video:
+  id: "c-7SVieC_04"
+  menit_awal: "0:26"
+  menit_akhir: "1:46"
+poin:
+  - teks: "Dari kanan ke kiri, huruf Arab menyambung dalam kata. Satu huruf punya empat bentuk: sendiri ب, awal بـ, tengah ـبـ, dan akhir ـب."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Untuk mengenali huruf yang bersambung, lihat jumlah serta letak titiknya dan bagian kepalanya yang tetap. Huruf ب, ت, dan ث punya bentuk sambung yang sama dan hanya dibedakan oleh titiknya. Pada huruf seperti ج جـ ـجـ ـج, bentuk awal dan tengah hampir sama, sedangkan bentuk akhir mirip bentuk sendiri."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Ada enam huruf yang hanya menyambung ke huruf sebelumnya di sebelah kanan, dan tidak menyambung ke huruf sesudahnya di sebelah kiri: ا, د, ذ, ر, ز, dan و. Karena itu, satu kata bisa tampak terputus di tengah padahal masih satu kata. Contohnya bentuk akhir ـد atau ـر hanya menyambung dari kanan."
+    terjemahan_ai: true
+    sumber:
+      - "pelajaran2"
+      - "pelajaran4"
+  - teks: "Bandingkan kata yang sama saat hurufnya ditulis terpisah lalu tersambung. Huruf كَ تَ بَ menyambung semua menjadi كَتَبَ. Huruf وَ جَ دَ terputus sesudah وَ, lalu جَ dan دَ menyambung menjadi وَجَدَ."
+    terjemahan_ai: false
+    sumber:
+      - "utama"
+      - "pelajaran2"
+      - "pelajaran4"
+latihan:
+  - jenis: "huruf"
+    arab: "ب بـ ـبـ ـب"
+  - jenis: "huruf"
+    arab: "ج جـ ـجـ ـج"
+  - jenis: "huruf"
+    arab: "ع عـ ـعـ ـع"
+  - jenis: "huruf"
+    arab: "ه هـ ـهـ ـه"
+  - jenis: "kata"
+    arab: "جَعَلَ"
+  - jenis: "kata"
+    arab: "بَلَغَ"
+  - jenis: "kata"
+    arab: "شَهِدَ"
+  - jenis: "kata"
+    arab: "وَسِعَ"
+  - jenis: "kata"
+    arab: "تَرَكَ"
+  - jenis: "kata"
+    arab: "تَزِرُ"
+  - jenis: "kata"
+    arab: "أَذِنَ"
+  - jenis: "ayat"
+    arab: "أَحَدَ عَشَرَ"
+    rujukan: "12:4"
+    arti: "sebelas"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "صَبَرَ وَغَفَرَ"
+    rujukan: "42:43"
+    arti: "bersabar dan memaafkan"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "عَبَسَ وَبَسَرَ"
+    rujukan: "74:22"
+    arti: "berwajah masam dan cemberut"
+    arti_terjemahan_ai: false
