@@ -52,7 +52,7 @@ poin:
     sumber:
       - "utama"
       - "raudhah"
-  - teks: "Kalau huruf sebelum وْ berharakat fathah, bunyinya au, seperti pada فَوْقَ. Kalau huruf sebelum يْ berharakat fathah, bunyinya ai, seperti pada حَيْثُ. Mulai dari bunyi a yang jelas, baru masuk ke و atau ي. Jangan dilebur menjadi o atau e."
+  - teks: "Kalau huruf sebelum وْ berharakat fathah, bunyinya au, seperti pada فَوْقَ. Kalau huruf sebelum يْ berharakat fathah, bunyinya ai, seperti pada حَيْثُ. Mulai dari bunyi a yang jelas, baru masuk ke و atau ي. Saat berlatih, jaga agar bunyinya tidak melebur menjadi o atau e."
     terjemahan_ai: true
     sumber:
       - "aiman"
@@ -85,9 +85,9 @@ latihan:
     arti: "Dia lebih mengetahui"
     arti_terjemahan_ai: false
   - jenis: "ayat"
-    arab: "أَلَمْ نَشْرَحْ لَكَ"
-    rujukan: "94:1"
-    arti: "Bukankah Kami telah melapangkan"
+    arab: "يَوْمَ وُلِدَ"
+    rujukan: "19:15"
+    arti: "pada hari dia dilahirkan"
     arti_terjemahan_ai: false
   - jenis: "ayat"
     arab: "نَسْمَعُ أَوْ نَعْقِلُ"

@@ -33,15 +33,15 @@ video:
   menit_awal: "0:26"
   menit_akhir: "1:46"
 poin:
-  - teks: "Dari kanan ke kiri, huruf Arab menyambung dalam kata. Satu huruf punya empat bentuk: sendiri ب, awal بـ, tengah ـبـ, dan akhir ـب."
+  - teks: "Huruf Arab ditulis dari kanan ke kiri dan disambung di dalam kata. Karena itu, bentuk huruf berubah menurut letaknya: sendiri ب, awal بـ, tengah ـبـ, dan akhir ـب."
     terjemahan_ai: true
     sumber:
       - "utama"
-  - teks: "Untuk mengenali huruf yang bersambung, lihat jumlah serta letak titiknya dan bagian kepalanya yang tetap. Huruf ب, ت, dan ث punya bentuk sambung yang sama dan hanya dibedakan oleh titiknya. Pada huruf seperti ج جـ ـجـ ـج, bentuk awal dan tengah hampir sama, sedangkan bentuk akhir mirip bentuk sendiri."
+  - teks: "Untuk mengenali huruf yang bersambung, lihat jumlah dan letak titiknya. Huruf ب, ت, dan ث punya bentuk sambung yang sama dan hanya dibedakan oleh titiknya. Pada huruf seperti ج جـ ـجـ ـج, bentuk awal dan tengah hampir sama, sedangkan bentuk akhir mirip bentuk sendiri."
     terjemahan_ai: true
     sumber:
       - "utama"
-  - teks: "Ada enam huruf yang hanya menyambung ke huruf sebelumnya di sebelah kanan, dan tidak menyambung ke huruf sesudahnya di sebelah kiri: ا, د, ذ, ر, ز, dan و. Karena itu, satu kata bisa tampak terputus di tengah padahal masih satu kata. Contohnya bentuk akhir ـد atau ـر hanya menyambung dari kanan."
+  - teks: "Tidak semua huruf tersambung ke dua arah. Enam huruf tidak menyambung ke huruf sesudahnya: ا, د, ذ, ر, ز, dan و. Keenamnya hanya menyambung ke huruf di sebelah kanannya, misalnya ـد dan ـر, asalkan huruf itu bisa menyambung. Karena itu, satu kata bisa tampak terputus di tengah padahal masih satu kata."
     terjemahan_ai: true
     sumber:
       - "pelajaran2"

@@ -18,7 +18,7 @@ sumber:
     jenis: "kitab"
     ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
     judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
-    halaman: "20–21, 33, 63"
+    halaman: "20–21, 33–36, 63"
     url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
   - id: "penulisan"
     jenis: "video"
@@ -38,12 +38,17 @@ video:
   menit_awal: "1:42"
   menit_akhir: "3:17"
 poin:
-  - teks: "Tanwin adalah tanda harakat ganda di akhir kata. Bentuknya ada tiga: fathatain di atas huruf seperti بً (bunyinya seperti بَنْ), kasratain di bawah huruf seperti بٍ (bunyinya seperti بِنْ), dan dammatain di atas huruf seperti بٌ (bunyinya seperti بُنْ). Di sebagian mushaf, dammatain ditulis sebagai dammah dengan lengkungan kecil di atasnya."
+  - teks: "Tanwin ditulis sebagai harakat ganda di akhir kata. Bentuknya ada tiga: fathatain بً dibaca بَنْ, kasratain بٍ dibaca بِنْ, dan dammatain بٌ dibaca بُنْ."
     terjemahan_ai: true
     sumber:
       - "pedoman"
       - "utama"
-  - teks: "Sebenarnya, tanwin adalah bunyi nun sukun (نْ) di akhir kata yang kamu ucapkan, tetapi tidak ditulis. Tanda ganda tidak berarti satu huruf berharakat dua kali: tanda pertama adalah harakat huruf itu, dan tanda kedua menandakan bunyi نْ. Bunyi tanwin dibaca saat bacaan disambung."
+  - teks: "Fathatain ditulis di atas huruf, kasratain di bawahnya, dan dammatain di atasnya. Di sebagian mushaf, dammatain ditulis sebagai dammah dengan lengkungan kecil di atasnya."
+    terjemahan_ai: true
+    sumber:
+      - "pedoman"
+      - "utama"
+  - teks: "Tanwin adalah bunyi nun sukun (نْ) di akhir kata yang diucapkan, tetapi tidak ditulis. Tanda ganda tidak berarti satu huruf berharakat dua kali: tanda pertama adalah harakat huruf itu, dan tanda kedua menandakan bunyi نْ. Bunyi tanwin dibaca saat bacaan disambung, jadi di Latihan baca setiap kata seolah masih ada kata sesudahnya."
     terjemahan_ai: true
     sumber:
       - "utama"

@@ -1,4 +1,4 @@
-asal: 42b47f8e14e0a350f71ac15556401a40e74ad7e9f12ccb87d34a87267da71bcc
+asal: 5f36c0e830df3db95fdb58e39161debf3fe78dc0c1c54814838d316485813f93
 teks:
   judul: "Shaddah (doubled letters)"
   nama_huruf: "Shaddah"
@@ -10,11 +10,13 @@ teks:
   sumber.3.judul: "Fath al-'Aziz bi Sharh al-Wajiz"
   sumber.4.ustadz: "Al-Marighni"
   sumber.4.judul: "Dalil al-Hayran 'ala Mawrid al-Zam'an"
-  poin.1.teks: "The shaddah mark, also called tasydid, looks like two small curves above a letter, as in بَّ. It means one letter is read twice: the first has a sukun (no vowel) and the second has a fathah, kasrah or dammah."
-  poin.2.teks: "To practise, split the doubled letter into two, then join them with no pause. In وَعَلَّمَ, you read لْ and then لَ smoothly as one sound. Try the same in رَبُّكَ by joining بْ and بُ."
-  poin.3.teks: "Fathah and dammah sit above the shaddah mark, as in بَّ and بُّ. For kasrah, some printed mushafs place it right under the shaddah as in the video, while others place it under the letter. Both are read the same way, for example in وَبَشِّرِ."
-  poin.4.teks: "Do not read a letter with shaddah like a single letter. If you lighten it, one of its two letters is lost. Notice the difference between عَلِمَ and عَلَّمَ, or نَزَلَ and نَزَّلَ."
-  poin.5.teks: "In the video, the teacher uses examples with ن and م carrying a shaddah. Those two letters have a special nasal sound covered in the tajwid chapter, so in these exercises you practise with other letters first."
+  sumber.5.ustadz: "Musa'id al-Tayyar"
+  sumber.5.judul: "Al-Muharrar fi 'Ulum al-Qur'an"
+  poin.1.teks: "The shaddah mark, also called tasydid, looks like two small curves above a letter, as in بَّ. It means one letter is read twice: the first has a sukun (no vowel) and the second has a vowel. This practice uses fathah, kasrah and dammah."
+  poin.2.teks: "To practise, split the doubled letter into two, then join them with no pause. In وَعَلَّمَ, you read لْ and then لَ smoothly as one sound. Try the same in كَذَّبَ by joining ذْ and ذَ. In the exercises, still pronounce the vowel at the end of each word."
+  poin.3.teks: "Fathah and dammah sit above the shaddah mark, as in بَّ and بُّ. For kasrah, some printed mushafs place it right under the shaddah as in the video, while others place it under the letter. Both are read the same way, for example in نُزِّلَ."
+  poin.4.teks: "Do not read a letter with shaddah like a single letter. If you do, one of its two letters is lost. Notice the difference between عَلِمَ and عَلَّمَ, or نَزَلَ and نَزَّلَ."
+  poin.5.teks: "In the video, the teacher uses examples with ن and م carrying a shaddah. Those two letters have a special nasal sound covered in the tajwid chapter, so these exercises use other letters. The video also says that a letter with no mark has a sukun. Do not rely on that when you read a mushaf. In the Madinah mushaf, a letter with sukun that is pronounced clearly still carries the sukun mark."
   latihan.10.arti: "and rely upon Him"
   latihan.11.arti: "So exalt [Allāh] with praise of your Lord"
-  latihan.12.arti: "And [remember] when your Lord proclaimed"
+  latihan.12.arti: "and fear their Lord"

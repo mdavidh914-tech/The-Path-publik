@@ -18,7 +18,7 @@ sumber:
     jenis: "kitab"
     ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
     judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
-    halaman: "22, 64"
+    halaman: "22, 64, 67"
     url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
   - id: "rafii"
     jenis: "kitab"
@@ -30,24 +30,30 @@ sumber:
     jenis: "kitab"
     ustadz: "al-Marighni"
     judul: "Dalilul Hairan ‘ala Mauridizh Zham’an"
-    halaman: "366"
-    url: "https://app.turath.io/book/1484?page=381"
+    halaman: "365–366"
+    url: "https://app.turath.io/book/1484?page=380"
+  - id: "thayyar"
+    jenis: "kitab"
+    ustadz: "Musa'id ath-Thayyar"
+    judul: "Al-Muharrar fi ‘Ulumil Qur’an"
+    halaman: "294"
+    url: "https://app.turath.io/book/13896?page=279"
 video:
   id: "saHb0bcVa7k"
   menit_awal: "0:47"
   menit_akhir: "3:41"
 poin:
-  - teks: "Tanda tasydid, atau syaddah, bentuknya seperti dua lekukan kecil di atas huruf, misalnya pada بَّ. Artinya satu huruf dibaca dua kali: huruf pertama bersukun dan huruf kedua berharakat fathah, kasrah, atau dammah."
+  - teks: "Tanda tasydid, atau syaddah, bentuknya seperti dua lekukan kecil di atas huruf, misalnya pada بَّ. Artinya satu huruf dibaca dua kali: huruf pertama bersukun dan huruf kedua berharakat. Latihan ini memakai fathah, kasrah, dan dammah."
     terjemahan_ai: true
     sumber:
       - "utama"
       - "pedoman"
-  - teks: "Untuk melatihnya, pisahkan dulu huruf bertasydid menjadi dua, lalu sambungkan tanpa jeda. Pada kata وَعَلَّمَ, kamu membaca لْ lalu لَ secara menyatu. Coba juga pada رَبُّكَ dengan menyambungkan بْ dan بُ."
+  - teks: "Untuk melatihnya, pisahkan dulu huruf bertasydid menjadi dua, lalu sambungkan tanpa jeda. Pada kata وَعَلَّمَ, kamu membaca لْ lalu لَ secara menyatu. Coba juga pada كَذَّبَ dengan menyambungkan ذْ dan ذَ. Di Latihan, tetap bunyikan harakat di akhir kata."
     terjemahan_ai: false
     sumber:
       - "utama"
       - "pedoman"
-  - teks: "Fathah dan dammah diletakkan di atas tanda tasydid, seperti pada بَّ dan بُّ. Untuk kasrah, sebagian cetakan mushaf menuliskannya tepat di bawah tanda tasydid seperti di video, dan sebagian cetakan lain menuliskannya di bawah huruf. Keduanya dibaca sama, misalnya pada وَبَشِّرِ."
+  - teks: "Fathah dan dammah diletakkan di atas tanda tasydid, seperti pada بَّ dan بُّ. Untuk kasrah, sebagian cetakan mushaf menuliskannya tepat di bawah tanda tasydid seperti di video, dan sebagian cetakan lain menuliskannya di bawah huruf. Keduanya dibaca sama, misalnya pada نُزِّلَ."
     terjemahan_ai: true
     sumber:
       - "utama"
@@ -56,10 +62,12 @@ poin:
     terjemahan_ai: false
     sumber:
       - "rafii"
-  - teks: "Di video, pengajar memakai contoh huruf ن dan م yang bertasydid. Kedua huruf itu punya bunyi dengung khusus yang akan dibahas di bab tajwid, jadi di Latihan ini kamu berlatih dengan huruf lain lebih dulu."
-    terjemahan_ai: false
+  - teks: "Di video, pengajar memakai contoh huruf ن dan م yang bertasydid. Kedua huruf itu punya bunyi dengung khusus yang dibahas di bab tajwid, jadi Latihan ini memakai huruf lain. Di video juga disebut bahwa huruf tanpa tanda berarti sukun. Jangan jadikan itu patokan saat membaca mushaf. Di Mushaf Madinah, huruf bersukun yang bunyinya dibaca jelas tetap diberi tanda sukun."
+    terjemahan_ai: true
     sumber:
       - "utama"
+      - "pedoman"
+      - "thayyar"
 latihan:
   - jenis: "huruf"
     arab: "أَبَّ أَبِّ أَبُّ"
@@ -70,7 +78,7 @@ latihan:
   - jenis: "kata"
     arab: "كُلَّ"
   - jenis: "kata"
-    arab: "حَقَّ"
+    arab: "مَسَّ"
   - jenis: "kata"
     arab: "كَذَّبَ"
   - jenis: "kata"
@@ -78,7 +86,7 @@ latihan:
   - jenis: "kata"
     arab: "نُزِّلَ"
   - jenis: "kata"
-    arab: "أَشَدُّ"
+    arab: "أَيُّكُمْ"
   - jenis: "ayat"
     arab: "وَتَوَكَّلْ عَلَيْهِ"
     rujukan: "11:123"
@@ -90,7 +98,7 @@ latihan:
     arti: "Maka, bertasbihlah dengan memuji Tuhanmu"
     arti_terjemahan_ai: false
   - jenis: "ayat"
-    arab: "وَإِذْ تَأَذَّنَ رَبُّكُمْ"
-    rujukan: "14:7"
-    arti: "(Ingatlah) ketika Tuhanmu memaklumkan"
+    arab: "وَيَخْشَوْنَ رَبَّهُمْ"
+    rujukan: "13:21"
+    arti: "takut kepada Tuhannya"
     arti_terjemahan_ai: false

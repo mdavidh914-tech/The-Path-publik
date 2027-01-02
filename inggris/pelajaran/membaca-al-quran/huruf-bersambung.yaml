@@ -1,4 +1,4 @@
-asal: 14be8bc5783f302b4695020b4a21673afbb130198830a108ab2d7dca4c4574ba
+asal: 446528c88587445bbaee1cca45d9fc24f56ed68aa3a96e7357421d4d655e662c
 teks:
   judul: "Joined letters"
   nama_huruf: "Four letter forms"
@@ -8,9 +8,9 @@ teks:
   sumber.2.judul: "How to READ ARABIC? - The alphabet - Lesson 2 - Arabic 101"
   sumber.3.ustadz: "Arabic 101"
   sumber.3.judul: "How to READ ARABIC? - The alphabet - Lesson 4 - Arabic 101"
-  poin.1.teks: "From right to left, Arabic letters join inside a word. One letter has four forms: isolated ب, initial بـ, medial ـبـ, and final ـب."
-  poin.2.teks: "To recognize a joined letter, look at the number and place of its dots and the head part that stays the same. The letters ب, ت, and ث share the same joined shapes and differ only in their dots. For a letter like ج جـ ـجـ ـج, the initial and medial forms look almost the same, while the final form looks like the isolated one."
-  poin.3.teks: "Six letters only join to the letter before them on the right, and never to the letter after them on the left: ا, د, ذ, ر, ز, and و. Because of this, one word can look split in the middle even though it is still a single word. For example, the final form ـد or ـر only connects from the right."
+  poin.1.teks: "Arabic is written from right to left, and its letters join inside a word. This is why a letter changes shape with its position: isolated ب, initial بـ, medial ـبـ, and final ـب."
+  poin.2.teks: "To recognize a joined letter, look at the number and place of its dots. The letters ب, ت, and ث share the same joined shapes and differ only in their dots. For a letter like ج جـ ـجـ ـج, the initial and medial forms look almost the same, while the final form looks like the isolated one."
+  poin.3.teks: "Not every letter joins on both sides. Six letters never join to the letter after them: ا, د, ذ, ر, ز, and و. They only join to the letter on their right, as in ـد and ـر, and only if that letter can join. Because of this, one word can look split in the middle even though it is still a single word."
   poin.4.teks: "Compare the same word written with separate letters and then joined. The letters كَ تَ بَ all join together into كَتَبَ. The letters وَ جَ دَ break after وَ, then جَ and دَ join into وَجَدَ."
   latihan.12.arti: "eleven"
   latihan.13.arti: "is patient and forgives"
