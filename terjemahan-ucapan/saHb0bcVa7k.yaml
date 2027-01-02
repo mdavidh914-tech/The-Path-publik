@@ -40,18 +40,18 @@ potongan:
     selesai: 142
     teks: "Apa lagi yang perlu kita ketahui? Kata شَدَّة sendiri mengandung tanda tasydid, dan itu cukup menarik."
   - mulai: 142
-    selesai: 151
+    selesai: 156
     teks: "Huruf pertama dari keduanya harus bersukun, jadi bertanda lingkaran sempurna atau tanpa tanda sama sekali karena itu juga berarti sukun."
-  - mulai: 151
-    selesai: 166
-    teks: "Huruf kedua dari pasangan ganda itu bisa memakai salah satu dari tiga harakat pendek di pojok kiri atas: fathah, dammah, atau kasrah."
-  - mulai: 166
-    selesai: 178
-    teks: "Artinya, jika kamu menambahkan fathah pada tasydid, fathah diletakkan di atas tasydid seperti ini."
-  - mulai: 178
+  - mulai: 156
+    selesai: 169
+    teks: "Huruf kedua dari pasangan itu bisa memakai salah satu dari tiga harakat pendek di pojok kiri atas: fathah, dammah, atau kasrah."
+  - mulai: 169
     selesai: 184
-    teks: "Untuk dammah, letaknya juga sama, di atas tasydid."
+    teks: "Maksudnya, kalau kamu menambahkan fathah pada tasydid, fathah diletakkan di atas tasydid seperti ini."
   - mulai: 184
+    selesai: 189
+    teks: "Untuk dammah, letaknya juga sama."
+  - mulai: 189
     selesai: 196
     teks: "Untuk kasrah, kasrah diletakkan di bawah tasydid, bukan di bawah huruf, dan bunyinya tetap sama."
   - mulai: 196

@@ -20,6 +20,18 @@ sumber:
     judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
     halaman: "22, 64"
     url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+  - id: "rafii"
+    jenis: "kitab"
+    ustadz: "ar-Rafi'i"
+    judul: "Fathul ‘Aziz bi Syarhil Wajiz"
+    halaman: "3/326"
+    url: "https://app.turath.io/book/1142?page=1324"
+  - id: "dalil"
+    jenis: "kitab"
+    ustadz: "al-Marighni"
+    judul: "Dalilul Hairan ‘ala Mauridizh Zham’an"
+    halaman: "366"
+    url: "https://app.turath.io/book/1484?page=381"
 video:
   id: "saHb0bcVa7k"
   menit_awal: "0:47"
@@ -37,15 +49,13 @@ poin:
       - "pedoman"
   - teks: "Fathah dan dammah diletakkan di atas tanda tasydid, seperti pada بَّ dan بُّ. Untuk kasrah, sebagian cetakan mushaf menuliskannya tepat di bawah tanda tasydid seperti di video, dan sebagian cetakan lain menuliskannya di bawah huruf. Keduanya dibaca sama, misalnya pada وَبَشِّرِ."
     terjemahan_ai: true
-    perlu_dicek: true
     sumber:
       - "utama"
-      - "pedoman"
-  - teks: "Kesalahan yang sering terjadi adalah membaca huruf bertasydid seperti huruf tunggal tanpa menahan huruf pertama yang bersukun. Bedakan bunyi عَلِمَ dengan عَلَّمَ, atau نَزَلَ dengan نَزَّلَ. Kalau huruf bertasydid dibaca ringan seperti huruf tunggal, bunyi dan artinya bisa berubah."
+      - "dalil"
+  - teks: "Jangan membaca huruf bertasydid seperti huruf tunggal. Kalau diringankan, satu hurufnya hilang. Bedakan bunyi عَلِمَ dengan عَلَّمَ, atau نَزَلَ dengan نَزَّلَ."
     terjemahan_ai: false
-    perlu_dicek: true
     sumber:
-      - "pedoman"
+      - "rafii"
   - teks: "Di video, pengajar memakai contoh huruf ن dan م yang bertasydid. Kedua huruf itu punya bunyi dengung khusus yang akan dibahas di bab tajwid, jadi di Latihan ini kamu berlatih dengan huruf lain lebih dulu."
     terjemahan_ai: false
     sumber:

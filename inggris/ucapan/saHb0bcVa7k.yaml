@@ -1,4 +1,4 @@
-asal: 91018afde0114dd897cba4408e16021e5cc1919db6a39989dd8849f275a62756
+asal: af7865e8b48441c9b041dc335f683cfe97e2c1b3876aa3fa438c2c8ab6ccb6a8
 teks:
   potongan.1.teks: "Today we are going to learn a very important new mark."
   potongan.2.teks: "This mark is shaddah, and it looks like this."
@@ -13,11 +13,11 @@ teks:
   potongan.11.teks: "We make up for that by writing the letter twice. That is why جَنَّة, or any word with shaddah, is spelled with a double letter."
   potongan.12.teks: "You can see in the English spelling that the doubled letter is written twice."
   potongan.13.teks: "What else should we know? The word شَدَّة itself contains a shaddah, which is quite interesting."
-  potongan.14.teks: "The first of the two letters must have a sukun, shown by a small circle or no mark at all, since that also means sukun."
-  potongan.15.teks: "The second letter of the pair can take any of the three short vowels in the top-left corner: fathah, dammah, or kasrah."
-  potongan.16.teks: "This means when you add a fathah to a shaddah, you place the fathah on top of the shaddah like this."
-  potongan.17.teks: "For dammah, it goes in the same place, on top of the shaddah."
-  potongan.18.teks: "For kasrah, we place the kasrah under the shaddah rather than under the letter, which gives the same sound."
+  potongan.14.teks: "The first of the two letters must have a sukun, shown by a perfect circle or no mark at all, since that also means sukun."
+  potongan.15.teks: "The second letter of the pair can take any of the three short vowels in the top-left corner: fathah, dammah or kasrah."
+  potongan.16.teks: "This means that when you add a fathah to a shaddah, you place the fathah on top of the shaddah like this."
+  potongan.17.teks: "For dammah, it goes in the same place."
+  potongan.18.teks: "For kasrah, we place the kasrah under the shaddah, not under the letter, and the sound is the same."
   potongan.19.teks: "How does this look in a real word? A word made up of the letters د, م, and ر."
   potongan.20.teks: "It is read دَمِّرْ, دَمِّرْ."
   potongan.21.teks: "The kasrah for م is not placed under the letter م, but right underneath the shaddah mark."
