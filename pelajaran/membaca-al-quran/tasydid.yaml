@@ -1,0 +1,96 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Huruf ن dan م bertasydid sengaja tidak dipakai sebagai contoh karena hukum dengungnya dibahas di bab tajwid.
+jalur: "membaca-al-quran"
+urutan: 32
+id: "tasydid"
+judul: "Tasydid"
+huruf: "بَّ بِّ بُّ"
+nama_huruf: "Tasydid"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "What is the Shaddah - in LESS than 5 MINUTES - Lesson 2"
+    url: "https://www.youtube.com/watch?v=saHb0bcVa7k"
+    menit_awal: "0:47"
+    menit_akhir: "3:41"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "22, 64"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+  - id: "rafii"
+    jenis: "kitab"
+    ustadz: "ar-Rafi'i"
+    judul: "Fathul ‘Aziz bi Syarhil Wajiz"
+    halaman: "3/326"
+    url: "https://app.turath.io/book/1142?page=1324"
+  - id: "dalil"
+    jenis: "kitab"
+    ustadz: "al-Marighni"
+    judul: "Dalilul Hairan ‘ala Mauridizh Zham’an"
+    halaman: "366"
+    url: "https://app.turath.io/book/1484?page=381"
+video:
+  id: "saHb0bcVa7k"
+  menit_awal: "0:47"
+  menit_akhir: "3:41"
+poin:
+  - teks: "Tanda tasydid, atau syaddah, bentuknya seperti dua lekukan kecil di atas huruf, misalnya pada بَّ. Artinya satu huruf dibaca dua kali: huruf pertama bersukun dan huruf kedua berharakat fathah, kasrah, atau dammah."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Untuk melatihnya, pisahkan dulu huruf bertasydid menjadi dua, lalu sambungkan tanpa jeda. Pada kata وَعَلَّمَ, kamu membaca لْ lalu لَ secara menyatu. Coba juga pada رَبُّكَ dengan menyambungkan بْ dan بُ."
+    terjemahan_ai: false
+    sumber:
+      - "utama"
+      - "pedoman"
+  - teks: "Fathah dan dammah diletakkan di atas tanda tasydid, seperti pada بَّ dan بُّ. Untuk kasrah, sebagian cetakan mushaf menuliskannya tepat di bawah tanda tasydid seperti di video, dan sebagian cetakan lain menuliskannya di bawah huruf. Keduanya dibaca sama, misalnya pada وَبَشِّرِ."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "dalil"
+  - teks: "Jangan membaca huruf bertasydid seperti huruf tunggal. Kalau diringankan, satu hurufnya hilang. Bedakan bunyi عَلِمَ dengan عَلَّمَ, atau نَزَلَ dengan نَزَّلَ."
+    terjemahan_ai: false
+    sumber:
+      - "rafii"
+  - teks: "Di video, pengajar memakai contoh huruf ن dan م yang bertasydid. Kedua huruf itu punya bunyi dengung khusus yang akan dibahas di bab tajwid, jadi di Latihan ini kamu berlatih dengan huruf lain lebih dulu."
+    terjemahan_ai: false
+    sumber:
+      - "utama"
+latihan:
+  - jenis: "huruf"
+    arab: "أَبَّ أَبِّ أَبُّ"
+  - jenis: "huruf"
+    arab: "أَسَّ أَسِّ أَسُّ"
+  - jenis: "huruf"
+    arab: "أَلَّ أَلِّ أَلُّ"
+  - jenis: "kata"
+    arab: "كُلَّ"
+  - jenis: "kata"
+    arab: "حَقَّ"
+  - jenis: "kata"
+    arab: "كَذَّبَ"
+  - jenis: "kata"
+    arab: "زُيِّنَ"
+  - jenis: "kata"
+    arab: "نُزِّلَ"
+  - jenis: "kata"
+    arab: "أَشَدُّ"
+  - jenis: "ayat"
+    arab: "وَتَوَكَّلْ عَلَيْهِ"
+    rujukan: "11:123"
+    arti: "dan bertawakallah kepada-Nya"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "فَسَبِّحْ بِحَمْدِ رَبِّكَ"
+    rujukan: "15:98"
+    arti: "Maka, bertasbihlah dengan memuji Tuhanmu"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "وَإِذْ تَأَذَّنَ رَبُّكُمْ"
+    rujukan: "14:7"
+    arti: "(Ingatlah) ketika Tuhanmu memaklumkan"
+    arti_terjemahan_ai: false
