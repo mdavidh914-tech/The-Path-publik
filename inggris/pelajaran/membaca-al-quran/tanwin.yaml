@@ -1,4 +1,4 @@
-asal: 490438481f82b0d5b52ecd9d7d82d88f338b60e9ac0470feb20ff016666d599f
+asal: 53ab73000785611832e2f6b09322ca0a950df5cfb59e7ea09c16550e4cc55733
 teks:
   judul: "Tanwin"
   nama_huruf: "Tanwin (doubled vowel marks)"
@@ -7,6 +7,8 @@ teks:
   sumber.2.judul: "Guide to Reading the Mushaf for Deaf and Speech-Impaired People (title translated from Indonesian)"
   sumber.3.ustadz: "Arabic 101"
   sumber.3.judul: "Tanween EXPLAINED! in UNDER 5 minutes - Lesson 3"
+  sumber.4.ustadz: "Muhammad Hasan al-Himsi"
+  sumber.4.judul: "Al-Mukhtasar al-Mufid fi Ahkam al-Tajwid"
   poin.1.teks: "Tanwin is a doubled vowel mark at the end of a word. It has three forms: fathatain above the letter like بً (sounding like بَنْ), kasratain below the letter like بٍ (sounding like بِنْ), and dammatain above the letter like بٌ (sounding like بُنْ). In some mushafs, dammatain is written as a dammah with a small curve above it."
   poin.2.teks: "Tanwin is actually the sound of nun with sukun (نْ) at the end of a word that you pronounce, even though it is not written. The doubled mark does not mean one letter has two vowels at once: the first mark is the letter's vowel, and the second marks the نْ sound. Tanwin is read when you continue into the next word."
   poin.3.teks: "On words with tanwin fathah, you often see an ا at the end, such as حَسَنًا and قَوْمًا. This ا is not read long when you continue reading; it stays short like normal tanwin. You will learn how to stop on a word with tanwin in the tajwid chapter."

@@ -27,6 +27,12 @@ sumber:
     url: "https://www.youtube.com/watch?v=J5jEItBIYco"
     menit_awal: "0:54"
     menit_akhir: "1:37"
+  - id: "himshi"
+    jenis: "kitab"
+    ustadz: "Muhammad Hasan al-Himshi"
+    judul: "Al-Mukhtashar al-Mufid fi Ahkamit Tajwid"
+    halaman: "636"
+    url: "https://app.turath.io/book/38050?page=11"
 video:
   id: "oiySy5E_4Xw"
   menit_awal: "1:42"
@@ -45,7 +51,7 @@ poin:
     terjemahan_ai: true
     sumber:
       - "penulisan"
-      - "utama"
+      - "himshi"
   - teks: "Saat bacaan disambung ke kata sesudahnya, bunyi tanwin bisa berubah menurut huruf yang datang setelahnya. Di Latihan pelajaran ini, potongan ayat dipilih agar bunyi نْ pada tanwin terdengar jelas. Dengan ini bab huruf selesai; kata yang memuat mad dan hukum tajwid akan kamu pelajari di bab berikutnya."
     terjemahan_ai: false
     sumber:
