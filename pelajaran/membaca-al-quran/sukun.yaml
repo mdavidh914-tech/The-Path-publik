@@ -1,0 +1,96 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Bunyi au dan ai dijelaskan sebatas cara bunyinya; istilah dan panjang bacaannya dibahas di bab tajwid.
+jalur: "membaca-al-quran"
+urutan: 31
+id: "sukun"
+judul: "Sukun"
+huruf: "أَسْ"
+nama_huruf: "Sukun"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "ARABIC Short Vowels Explained - Lesson 1 - Arabic 101"
+    url: "https://www.youtube.com/watch?v=T6uDEwYdbv4"
+    menit_awal: "7:22"
+    menit_akhir: "7:36"
+  - id: "thayyar"
+    jenis: "kitab"
+    ustadz: "Musa'id ath-Thayyar"
+    judul: "Al-Muharrar fi ‘Ulumil Qur’an"
+    halaman: "294"
+    url: "https://app.turath.io/book/13896?page=279"
+  - id: "raudhah"
+    jenis: "kitab"
+    ustadz: "Mahmud Abdul Mun'im al-‘Abd"
+    judul: "Ar-Raudhatun Nadiyyah Syarh Matnil Jazariyyah"
+    halaman: "60"
+    url: "https://app.turath.io/book/17065?page=58"
+  - id: "aiman"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "3  صفة اللين : (الاتقان لتلاوة القران ) للشيخ ايمن سويد من ح 17"
+    url: "https://www.youtube.com/watch?v=3DlFcmn64_I"
+    menit_awal: "5:06"
+    menit_akhir: "6:42"
+video:
+  id: "T6uDEwYdbv4"
+  menit_awal: "7:22"
+  menit_akhir: "7:36"
+poin:
+  - teks: "Sukun adalah tanda bahwa huruf dibaca tanpa vokal. Tidak ada bunyi a, i, atau u sesudahnya."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Tanda sukun ditulis di atas huruf, tetapi bentuknya tidak sama di semua cetakan. Mushaf Madinah memakai kepala huruf خ kecil tanpa titik. Sebagian mushaf lain memakai lingkaran kecil, seperti di video."
+    terjemahan_ai: true
+    sumber:
+      - "thayyar"
+      - "utama"
+  - teks: "Baca huruf bersukun menempel pada huruf sebelumnya. Kata أَسْمَعُ dibaca أَسْ, lalu مَ, lalu عُ. Jangan menambahkan vokal sesudah huruf bersukun sampai أَسْ terdengar seperti أَسَ."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+      - "raudhah"
+  - teks: "Kalau huruf sebelum وْ berharakat fathah, bunyinya au, seperti pada فَوْقَ. Kalau huruf sebelum يْ berharakat fathah, bunyinya ai, seperti pada حَيْثُ. Mulai dari bunyi a yang jelas, baru masuk ke و atau ي. Jangan dilebur menjadi o atau e."
+    terjemahan_ai: true
+    sumber:
+      - "aiman"
+latihan:
+  - jenis: "huruf"
+    arab: "أَسْ"
+  - jenis: "huruf"
+    arab: "أَمْ"
+  - jenis: "huruf"
+    arab: "أَوْ"
+  - jenis: "huruf"
+    arab: "أَيْ"
+  - jenis: "kata"
+    arab: "أَلَمْ"
+  - jenis: "kata"
+    arab: "أَسْمَعُ"
+  - jenis: "kata"
+    arab: "يَعْلَمُ"
+  - jenis: "kata"
+    arab: "فَوْقَ"
+  - jenis: "kata"
+    arab: "حَيْثُ"
+  - jenis: "kata"
+    arab: "بَيْنَ"
+  - jenis: "kata"
+    arab: "عَلَيْهِ"
+  - jenis: "ayat"
+    arab: "هُوَ أَعْلَمُ"
+    rujukan: "53:32"
+    arti: "Dia lebih mengetahui"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "أَلَمْ نَشْرَحْ لَكَ"
+    rujukan: "94:1"
+    arti: "Bukankah Kami telah melapangkan"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "نَسْمَعُ أَوْ نَعْقِلُ"
+    rujukan: "67:10"
+    arti: "mendengarkan atau memikirkan"
+    arti_terjemahan_ai: false
