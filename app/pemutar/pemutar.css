@@ -121,7 +121,12 @@ figcaption, .hitung, .atribusi { color: var(--color-muted); font-size: .8em; }
   .pemutar.penuh :is(mark, .dalil-sumber, .hitung, figcaption) { font-size: var(--text-stage-support); }
   .pemutar.penuh .video { max-width: max(240px, (100cqh - 13em) * 16 / 9); }
 }
-/* Di HP pemutar mulai di bawah judul halaman; isi rata atas supaya langsung terbaca saat halaman dibuka. */
+/* Saat halaman dibuka, pemutar mulai di bawah judul halaman. Judulnya diringkas dan pembukanya rata atas, supaya teksnya tidak tertutup .kaki. */
+.halaman-isi:has(> .pemutar) { padding-top: var(--space-3); }
+.judul-halaman:has(+ .pemutar) { margin-bottom: var(--space-4); }
+.judul-halaman:has(+ .pemutar) :is(h1, p) { margin-block: 0; }
+.judul-halaman:has(+ .pemutar) h1 { font-size: var(--text-h2); }
+.pemutar:not(.penuh) .isi:has(> .huruf) { justify-content: flex-start; }
 @media (max-width: 639px) {
   .isi { justify-content: flex-start; }
 }
