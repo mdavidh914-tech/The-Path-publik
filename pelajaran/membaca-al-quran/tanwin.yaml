@@ -1,0 +1,86 @@
+# Ayat/kata disalin programatis persis dari Tanzil; arti ayat: Terjemahan Kemenag.
+# Contoh Latihan dipilih agar bebas mad, hamzah wasal, dan hukum tajwid; potongan ayat hanya memakai tanwin sebelum huruf tenggorokan.
+jalur: "membaca-al-quran"
+urutan: 33
+id: "tanwin"
+judul: "Tanwin"
+huruf: "بً بٍ بٌ"
+nama_huruf: "Tanwin"
+sumber:
+  - id: "utama"
+    jenis: "video"
+    ustadz: "Syaikh Dr. Aiman Rusydi Suwaid"
+    judul: "شرح وبيان التنوين | الدكتور أيمن سويد"
+    url: "https://www.youtube.com/watch?v=oiySy5E_4Xw"
+    menit_awal: "1:42"
+    menit_akhir: "3:17"
+  - id: "pedoman"
+    jenis: "kitab"
+    ustadz: "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama RI"
+    judul: "Pedoman Membaca Mushaf Al-Qur’an bagi Penyandang Disabilitas Sensorik Rungu Wicara"
+    halaman: "20–21, 33, 63"
+    url: "https://quran.kemenag.go.id/assets/files/Pedoman-Membaca-Mushaf-Al-Quran-Isyarat.pdf"
+  - id: "penulisan"
+    jenis: "video"
+    ustadz: "Arabic 101"
+    judul: "Tanween EXPLAINED! in UNDER 5 minutes - Lesson 3"
+    url: "https://www.youtube.com/watch?v=J5jEItBIYco"
+    menit_awal: "0:54"
+    menit_akhir: "1:37"
+video:
+  id: "oiySy5E_4Xw"
+  menit_awal: "1:42"
+  menit_akhir: "3:17"
+poin:
+  - teks: "Tanwin adalah tanda harakat ganda di akhir kata. Bentuknya ada tiga: fathatain di atas huruf seperti بً (bunyinya seperti بَنْ), kasratain di bawah huruf seperti بٍ (bunyinya seperti بِنْ), dan dammatain di atas huruf seperti بٌ (bunyinya seperti بُنْ). Di sebagian mushaf, dammatain ditulis sebagai dammah dengan lengkungan kecil di atasnya."
+    terjemahan_ai: true
+    sumber:
+      - "pedoman"
+      - "utama"
+  - teks: "Sebenarnya, tanwin adalah bunyi nun sukun (نْ) di akhir kata yang kamu ucapkan, tetapi tidak ditulis. Tanda ganda tidak berarti satu huruf berharakat dua kali: tanda pertama adalah harakat huruf itu, dan tanda kedua menandakan bunyi نْ. Bunyi tanwin dibaca saat bacaan disambung."
+    terjemahan_ai: true
+    sumber:
+      - "utama"
+  - teks: "Pada kata bertanwin fathah, kamu sering melihat huruf ا di belakangnya, misalnya حَسَنًا dan قَوْمًا. Huruf ا ini tidak dibaca panjang saat bacaan disambung; bacaannya tetap pendek seperti tanwin biasa. Cara berhenti pada kata bertanwin akan kamu pelajari di bab tajwid."
+    terjemahan_ai: true
+    sumber:
+      - "penulisan"
+      - "utama"
+  - teks: "Saat bacaan disambung ke kata sesudahnya, bunyi tanwin bisa berubah menurut huruf yang datang setelahnya. Di Latihan pelajaran ini, potongan ayat dipilih agar bunyi نْ pada tanwin terdengar jelas. Dengan ini bab huruf selesai; kata yang memuat mad dan hukum tajwid akan kamu pelajari di bab berikutnya."
+    terjemahan_ai: false
+    sumber:
+      - "pedoman"
+latihan:
+  - jenis: "huruf"
+    arab: "بً بٍ بٌ"
+  - jenis: "huruf"
+    arab: "دً دٍ دٌ"
+  - jenis: "huruf"
+    arab: "مً مٍ مٌ"
+  - jenis: "kata"
+    arab: "بَشَرٌ"
+  - jenis: "kata"
+    arab: "أَجَلٍ"
+  - jenis: "kata"
+    arab: "حَسَنًا"
+  - jenis: "kata"
+    arab: "عِلْمٍ"
+  - jenis: "kata"
+    arab: "خَيْرًا"
+  - jenis: "kata"
+    arab: "حَقٌّ"
+  - jenis: "ayat"
+    arab: "قَوْمًا غَيْرَكُمْ"
+    rujukan: "9:39"
+    arti: "kaum yang lain"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "أَحَقٌّ هُوَ"
+    rujukan: "10:53"
+    arti: "Benarkah ia (azab yang dijanjikan Allah) itu?"
+    arti_terjemahan_ai: false
+  - jenis: "ayat"
+    arab: "وَكُلٌّ أَتَوْهُ"
+    rujukan: "27:87"
+    arti: "Semuanya datang menghadap-Nya"
+    arti_terjemahan_ai: false
