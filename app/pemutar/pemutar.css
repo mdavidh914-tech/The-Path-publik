@@ -126,7 +126,7 @@ figcaption, .hitung, .atribusi { color: var(--color-muted); font-size: .8em; }
 .judul-halaman:has(+ .pemutar) { margin-bottom: var(--space-4); }
 .judul-halaman:has(+ .pemutar) :is(h1, p) { margin-block: 0; }
 .judul-halaman:has(+ .pemutar) h1 { font-size: var(--text-h2); }
-.pemutar:not(.penuh) .isi:has(> .huruf) { justify-content: flex-start; }
+.pemutar:not(.penuh) .isi:has(> .huruf, > .layar-amalan > .poin:only-child) { justify-content: flex-start; }
 @media (max-width: 639px) {
   .isi { justify-content: flex-start; }
 }
