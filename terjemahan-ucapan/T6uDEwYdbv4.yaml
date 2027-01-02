@@ -1,8 +1,8 @@
 video: T6uDEwYdbv4
 potongan:
-- mulai: 442
-  selesai: 450
-  teks: Ini tanda keempat yang akan kita pelajari, tanda kecil berbentuk bulat.
-- mulai: 450
-  selesai: 456
-  teks: Tanda bulat kecil ini berarti sukun atau tanpa vokal.
+  - mulai: 442
+    selesai: 450
+    teks: "Ini tanda keempat yang akan kita pelajari, tanda kecil berbentuk bulat."
+  - mulai: 450
+    selesai: 456
+    teks: "Tanda bulat kecil ini berarti sukun atau tanpa vokal."
