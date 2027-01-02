@@ -4,6 +4,11 @@
 
 Nomor versi mengikuti [Semantic Versioning](https://semver.org/lang/id/). Angka tengah naik kalau ada pelajaran atau fitur baru, angka terakhir untuk koreksi. Rencana berikutnya ada di [Milestones](https://github.com/mdavidh914-tech/The-Path/milestones?state=open).
 
+## [1.2.0](https://github.com/mdavidh914-tech/The-Path/releases/tag/v1.2.0) (2 Januari 2027)
+
+- Empat pelajaran baru: huruf bersambung, sukun, tasydid, dan tanwin, dalam bahasa Indonesia dan Inggris.
+- Saat pelajaran dibuka di laptop atau HP, teks pembukanya tidak lagi tertutup tombol bawah. Penjelasan yang panjang, seperti huruf ن, masih perlu digulir.
+
 ## [1.1.0](https://github.com/mdavidh914-tech/The-Path/releases/tag/v1.1.0) (30 Desember 2026)
 
 - Pelajaran baru: fathah, kasrah, dan dammah, dalam bahasa Indonesia dan Inggris.
@@ -30,6 +35,11 @@ Tahap ini dikerjakan sebelum repo dibuka. Nomornya diberikan belakangan, jadi ti
 # Changelog
 
 Version numbers follow [Semantic Versioning](https://semver.org). The middle number goes up for a new lesson or feature, the last one for corrections. Plans are in [Milestones](https://github.com/mdavidh914-tech/The-Path/milestones?state=open).
+
+## 1.2.0 (2 January 2027)
+
+- Four new lessons: joined letters, sukun, tashdid and tanwin, in Indonesian and English.
+- When a lesson opens on a laptop or phone, the buttons at the bottom no longer cover the opening text. Long explanations, such as the letter ن, still need scrolling.
 
 ## 1.1.0 (30 December 2026)
 
